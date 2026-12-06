@@ -257,10 +257,10 @@ const KEY='petitcafe-v1';
 const mk=()=>({name:'',goal:'',unlocked:['A1'],done:{},cups:{},streak:0,best:0,last:'',words:{},drawings:[],scenes:{},radio:{},sung:{},facts:{},songs:[],log:[],ok:0,total:0,sound:true,theme:'auto',speed:1});
 let S=mk();
 try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(mk(),JSON.parse(raw))}catch(e){}
-let CLOUD=false,sb=null,sbA=null,UID=null,SONGS=[],DRAW=[],pend=[],syncT=null,errShown=false;
+let NEEDROW=false,CLOUD=false,sb=null,sbA=null,UID=null,SONGS=[],DRAW=[],pend=[],syncT=null,errShown=false;
 let view='home',V={},homeLvl='A1',onbGoal=GOALS[0],KT=null,TOK=0;
 const cfgOK=()=>!!(CFG.SUPABASE_URL&&CFG.SUPABASE_KEY&&!/ВАШ/.test(CFG.SUPABASE_URL+CFG.SUPABASE_KEY)&&window.supabase);
-let booting=cfgOK();
+let booting=cfgOK()&&location.hash!=='#admin';
 
 function store(){try{localStorage.setItem(KEY,JSON.stringify(S));return true}catch(e){return false}}
 function save(){const ok=store();if(CLOUD){clearTimeout(syncT);syncT=setTimeout(sync,1500)}return ok}
@@ -282,6 +282,7 @@ function cloudState(){const c=Object.assign({},S);delete c.drawings;delete c.son
 function stats(){const tu=TG&&TG.initDataUnsafe&&TG.initDataUnsafe.user;return{name:S.name||null,goal:S.goal||null,state:cloudState(),level:topLevel().id,cups_total:sumCups(),streak:curStreak(),lessons_done:Object.keys(S.done).length,words:Object.keys(S.words).length,accuracy:acc(),last_active:S.last||null,tg_id:tu?tu.id:null,username:tu&&tu.username||null}}
 async function sync(){
   if(!CLOUD)return;
+  if(NEEDROW){if(!S.name)return;const ins=await sb.from('students').insert(Object.assign({id:UID},stats()));if(ins.error){if(!errShown){errShown=true;toast('Не удалось сохранить в облако — попробуем ещё раз')}return}NEEDROW=false}
   const acts=pend.splice(0);
   const r=await sb.from('students').update(stats()).eq('id',UID);
   if(r.error){pend=acts.concat(pend);if(!errShown){errShown=true;toast('Не удалось сохранить в облако — попробуем ещё раз')}return}
@@ -295,7 +296,8 @@ async function connect(){
     UID=session.user.id;
     let {data:row,error}=await sb.from('students').select('*').eq('id',UID).maybeSingle();
     if(error)throw error;
-    if(!row){const r=await sb.from('students').insert(Object.assign({id:UID},stats())).select().single();if(r.error)throw r.error;row=r.data}
+    if(!row&&!S.name){NEEDROW=true;row={unlocked:['A1']}}
+    else if(!row){const r=await sb.from('students').insert(Object.assign({id:UID},stats())).select().single();if(r.error)throw r.error;row=r.data}
     else if(row.state&&Object.keys(row.state).length){const keep={sound:S.sound,theme:S.theme};S=Object.assign(mk(),row.state,keep)}
     S.unlocked=row.unlocked&&row.unlocked.length?row.unlocked:['A1'];
     const sg=await sb.from('songs').select('*').order('created_at');SONGS=sg.data||[];
@@ -341,6 +343,7 @@ VIEWS.onb=()=>{const tu=TG&&TG.initDataUnsafe&&TG.initDataUnsafe.user;const nm=t
 VIEWS.home=()=>{
   const n=cupsToday(),st=curStreak(),fi=factIdx(),f=FACTS[fi],first=(S.name||'').trim().split(' ')[0],lv=LEVELS.find(l=>l.id===homeLvl)||LEVELS[0],due=dueWords().length,k=st===0?0:(st%10||10),tl=topLevel();
   return `${awning()}<p class="eyebrow">PARIS · 1er ARR.</p><h1>Bonjour${first?', '+esc(first):''} !</h1><p class="sub">Уровень ${tl.id} · ${tl.cafe}</p>
+${isOwner()?'<button class="card due" data-a="go" data-v="admin"><i class="ti ti-chart-bar" aria-hidden="true"></i><span><b>Кабинет владельца</b><br><span class="small">Статистика ваших учеников</span></span><i class="ti ti-chevron-right" aria-hidden="true"></i></button>':''}
 <section class="card">${cupRow(n,true)}<p class="small center" style="margin:6px 0 0">${n>=5?'Все 5 чашек выпиты — très bien !':`${n} из 5 чашек сегодня · одна чашка — 5 минут`}</p></section>
 <section class="card"><div class="lhead"><span>Carte de fidélité</span><span class="small">серия ${st} ${plural(st,'день','дня','дней')}</span></div><div class="stamps">${Array.from({length:10},(_,i)=>`<span class="stp ${i<k?'on':''}">${i<k?'<i class="ti ti-coffee"></i>':''}</span>`).join('')}</div></section>
 <button class="board" data-a="go" data-v="musee"><span class="blabel"><i class="ti ti-building-castle"></i> Fait historique du jour · ${f.y}</span><span class="bfr">${esc(f.fr)}</span><span class="bhint">${S.facts[fi]?'Уже в вашем музее ✓':'Нажмите, чтобы забрать факт в музей'}</span></button>
@@ -485,7 +488,8 @@ ${o?`<div class="card" style="margin-top:14px"><p class="small" style="margin:0"
 
 /* ---- Профиль ---- */
 function badges(){const facts=Object.keys(S.facts).length;return[{i:'coffee',t:'Первая чашка',ok:sumCups()>=1},{i:'cup',t:'25 чашек',ok:sumCups()>=25},{i:'trophy',t:'100 чашек',ok:sumCups()>=100},{i:'flame',t:'7 дней подряд',ok:(S.best||0)>=7},{i:'movie',t:'Киноман',ok:Object.keys(S.scenes).length>=2},{i:'microphone-2',t:'Первая песня',ok:Object.keys(S.sung).length>=1},{i:'brush',t:'Первый рисунок',ok:drawings().length>=1},{i:'building-bank',t:'Хранитель музея',ok:facts>=5}]}
-const showAdminBtn=()=>!cfgOK()||location.hash==='#admin';
+const isOwner=()=>{const u=TG&&TG.initDataUnsafe&&TG.initDataUnsafe.user;return !!u&&(CFG.OWNER_TG_IDS||[]).map(Number).includes(Number(u.id))};
+const showAdminBtn=()=>!cfgOK()||location.hash==='#admin'||isOwner();
 VIEWS.profil=()=>{const tl=topLevel();return `<div class="ava">${esc((S.name||'?').trim().charAt(0).toUpperCase())}</div><h2 class="center">${esc(S.name)}</h2><p class="sub">${tl.id} · ${tl.cafe}${S.goal?' · '+esc(S.goal):''}</p>
 <div class="stats">${[[sumCups(),'чашек всего'],[curStreak(),'дней подряд'],[Object.keys(S.words).length,'слов'],[drawings().length,'рисунков'],[acc()+'%','точность'],[Object.keys(S.facts).length,'фактов']].map(([n,l])=>`<div class="st"><b>${n}</b><span>${l}</span></div>`).join('')}</div>
 <h3 class="sec">Награды</h3><div class="badges">${badges().map(b=>`<span class="bdg ${b.ok?'':'off'}"><i class="ti ti-${b.i}"></i>${b.t}</span>`).join('')}</div>
@@ -544,7 +548,7 @@ async function openAdmin(){
   if(view==='admin')render();
 }
 async function loadList(){
-  const r=await sbA.from('students').select('id,name,username,goal,level,unlocked,cups_total,streak,lessons_done,words,accuracy,last_active,created_at').order('last_active',{ascending:false,nullsFirst:false});
+  const r=await sbA.from('students').select('id,name,username,goal,level,unlocked,cups_total,streak,lessons_done,words,accuracy,last_active,created_at').not('name','is',null).order('last_active',{ascending:false,nullsFirst:false});
   if(r.error){V.err='Не удалось загрузить учеников: '+r.error.message;V.mode='login'}
   else{V.list=r.data||[];V.mode='list';const since=new Date();since.setDate(since.getDate()-13);since.setHours(0,0,0,0);const ac=await sbA.from('activity').select('student_id,created_at').gte('created_at',since.toISOString()).order('created_at',{ascending:false}).limit(5000);V.act14=ac.data||[];const sg=await sbA.from('songs').select('*').order('created_at');if(sg.data)SONGS=sg.data}
   if(view==='admin')render();
