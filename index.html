@@ -277,7 +277,7 @@ const GASTON={
  greet:[['Bonjour ! Un petit café ?','Привет! Чашечку кофе?'],['Bon retour au café !','С возвращением в кафе!'],['On commence la leçon ?','Начнём урок?'],["Aujourd'hui, on apprend ensemble !",'Сегодня учимся вместе!'],['Le café est chaud, on y va ?','Кофе горячий — вперёд?']],
  ok:[['Très bien !','Очень хорошо!'],['Bravo !','Браво!'],['Magnifique !','Великолепно!'],['Parfait !','Идеально!'],['Excellent !','Отлично!'],['Super !','Супер!']],
  no:[['Presque !','Почти!'],["Ce n'est pas grave.",'Ничего страшного.'],['On réessaie ?','Попробуем ещё?'],['Courage !','Не сдавайся!']],
- done:[['Félicitations !','Поздравляю!'],['Tu progresses vite !','Ты быстро учишься!'],['Je suis fier de toi !','Я горжусь тобой!'],['Encore un café ?','Ещё чашечку?']],
+ done:[['Félicitations !','Поздравляю!'],['Tu progresses vite !','Ты быстро учишься!'],['Je suis fière de toi !','Я горжусь тобой!'],['Encore un café ?','Ещё чашечку?']],
  games:['On joue ?','Сыграем?'],board:['Allez, encore un café !','Давай, ещё чашечку!'],shop:['Mon café est ton café !','Моё кафе — твоё кафе!']};
 const SHOP=[
  {id:'wall-rose',slot:'wall',t:'Розовые обои',p:50,c:'#F4C0D1'},{id:'wall-mint',slot:'wall',t:'Мятные обои',p:50,c:'#C9E4D6'},{id:'wall-mustard',slot:'wall',t:'Горчичные обои',p:50,c:'#EFCB7B'},
@@ -351,7 +351,7 @@ async function connect(){
 let VOICE=null;
 function pickVoice(){const vs=speechSynthesis.getVoices();VOICE=vs.find(v=>/fr[-_]FR/i.test(v.lang))||vs.find(v=>/^fr/i.test(v.lang))||null}
 if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
-/* Записанный голос: audio/<хеш фразы>.mp3; если файла нет — голос телефона */
+/* Записанный голос (женский, siwis): audio/<хеш фразы>.mp3; если файла нет — голос телефона */
 const ahash=t=>{t=String(t).normalize('NFC').trim();let h=0x811c9dc5;for(const ch of t){h^=ch.codePointAt(0);h=Math.imul(h,0x01000193)>>>0}return ('0000000'+h.toString(16)).slice(-8)};
 const AU=new Audio();AU.preload='auto';let AUH=null;
 function ttsSpeak(text,r,h){if(!('speechSynthesis' in window)){toast('Озвучка недоступна на этом устройстве');return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='fr-FR';if(VOICE)u.voice=VOICE;u.rate=0.9*(r||1);u.onend=()=>{if(AUH===h){AUH=null;if(h.onend)h.onend()}};speechSynthesis.speak(u)}
@@ -376,10 +376,10 @@ function art(k){
 }
 function cupRow(n,steam){return `<div class="cuprow" aria-label="${n} из 5 чашек">${[0,1,2,3,4].map(i=>`<span class="cup ${i<n?'full':''}">${steam&&i===n&&n<5?'<b class="steam"><i></i><i></i><i></i></b>':''}<i class="ti ti-coffee" aria-hidden="true"></i></span>`).join('')}</div>`}
 function gaston(m,attrs){const st='stroke="#412402" stroke-width="3" fill="none" stroke-linecap="round"';
-  const eyes=m==='sad'?`<path d="M36 50q5 -4 10 0M54 50q5 -4 10 0" ${st}/>`:m==='happy'?`<path d="M36 53q5 -7 10 0M54 53q5 -7 10 0" ${st}/>`:'<circle cx="41" cy="51" r="3.5" fill="#412402"/><circle cx="59" cy="51" r="3.5" fill="#412402"/>';
+  const eyes=m==='sad'?`<path d="M36 50q5 -4 10 0M54 50q5 -4 10 0" ${st}/>`:m==='happy'?`<path d="M36 53q5 -7 10 0M54 53q5 -7 10 0" ${st}/>`:'<circle cx="41" cy="51" r="3.5" fill="#412402"/><circle cx="59" cy="51" r="3.5" fill="#412402"/><path d="M36 46l-3-3M64 46l3-3" stroke="#412402" stroke-width="2" stroke-linecap="round"/>';
   const mouth=m==='sad'?'<path d="M45 69q5 -4 10 0" stroke="#412402" stroke-width="2.5" fill="none" stroke-linecap="round"/>':'<path d="M44 65q6 6 12 0" stroke="#412402" stroke-width="2.5" fill="none" stroke-linecap="round"/>';
-  return `<svg ${attrs||''} viewBox="0 0 100 100" role="img" aria-label="Кот-бариста Гастон"><path d="M20 100c2-20 14-28 30-28s28 8 30 28z" fill="#633806"/><path d="M41 72l9 9 9-9z" fill="#FAEEDA"/><path d="M42 81h16l-3 5h-10z" fill="#791F1F"/><path d="M23 42L27 11L45 27Z" fill="#C9A46A"/><path d="M77 42L73 11L55 27Z" fill="#C9A46A"/><path d="M28 34L30 19L38 28Z" fill="#F4C0D1"/><path d="M72 34L70 19L62 28Z" fill="#F4C0D1"/><ellipse cx="50" cy="50" rx="28" ry="25" fill="#C9A46A"/><path d="M38 27q6 -5 10 2M62 27q-6 -5 -10 2" stroke="#854F0B" stroke-width="2" fill="none"/><ellipse cx="50" cy="62" rx="14" ry="10" fill="#FAEEDA"/>${eyes}<path d="M47 58h6l-3 3z" fill="#791F1F"/>${mouth}<path d="M31 59h-11M31 63h-10M69 59h11M69 63h10" stroke="#854F0B" stroke-width="1.5" stroke-linecap="round"/></svg>`}
-const gasHTML=(p,m,sm)=>`<button class="gas ${sm?'sm':''}" data-a="say" data-v="${esc(p[0])}" aria-label="Послушать Гастона">${gaston(m)}<span class="bub"><b>${esc(p[0])}</b><span>${esc(p[1])}</span></span></button>`;
+  return `<svg ${attrs||''} viewBox="0 0 100 100" role="img" aria-label="Кошка-бариста Колетт"><path d="M20 100c2-20 14-28 30-28s28 8 30 28z" fill="#633806"/><path d="M41 72l9 9 9-9z" fill="#FAEEDA"/><path d="M42 81h16l-3 5h-10z" fill="#791F1F"/><path d="M23 42L27 11L45 27Z" fill="#C9A46A"/><path d="M77 42L73 11L55 27Z" fill="#C9A46A"/><path d="M28 34L30 19L38 28Z" fill="#F4C0D1"/><path d="M72 34L70 19L62 28Z" fill="#F4C0D1"/><path d="M60 22l-9-7v14zM60 22l9-7v14z" fill="#D4537E"/><circle cx="60" cy="22" r="3" fill="#993556"/><ellipse cx="50" cy="50" rx="28" ry="25" fill="#C9A46A"/><path d="M38 27q6 -5 10 2M62 27q-6 -5 -10 2" stroke="#854F0B" stroke-width="2" fill="none"/><ellipse cx="50" cy="62" rx="14" ry="10" fill="#FAEEDA"/>${eyes}<path d="M47 58h6l-3 3z" fill="#791F1F"/>${mouth}<path d="M31 59h-11M31 63h-10M69 59h11M69 63h10" stroke="#854F0B" stroke-width="1.5" stroke-linecap="round"/></svg>`}
+const gasHTML=(p,m,sm)=>`<button class="gas ${sm?'sm':''}" data-a="say" data-v="${esc(p[0])}" aria-label="Послушать Колетт">${gaston(m)}<span class="bub"><b>${esc(p[0])}</b><span>${esc(p[1])}</span></span></button>`;
 function cafeSVG(){
   const has=id=>S.owned.includes(id)&&!S.hidden.includes(id),wi=SHOP.find(x=>x.id===S.wall),wall=wi?wi.c:'#FAEEDA';
   let s=`<svg viewBox="0 0 360 240" role="img" aria-label="Ваше кафе"><rect width="360" height="170" fill="${wall}"/>${Array.from({length:12},(_,i)=>`<rect x="${i*30+12}" y="0" width="6" height="170" fill="#FFFFFF" opacity=".2"/>`).join('')}<rect y="170" width="360" height="70" fill="#854F0B"/>${[1,2,3,4,5].map(i=>`<path d="M${i*64} 172v68" stroke="#633806" stroke-width="2"/>`).join('')}<rect y="166" width="360" height="6" fill="#633806"/>`;
