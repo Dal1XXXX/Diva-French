@@ -151,6 +151,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th{font-weight:500;colo
 td{padding:10px 6px;border-bottom:1px solid var(--ln);white-space:nowrap}.num{text-align:right}tr.click{cursor:pointer}tr.click:hover td{background:var(--card)}
 .bar{height:8px;background:var(--bg);border:1px solid var(--ln);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
 .warn{color:var(--no)}
+.ch{display:flex;align-items:stretch;gap:4px;height:150px;margin-top:10px}.chc{flex:1;display:flex;flex-direction:column;align-items:center;min-width:0}.chb{flex:1;width:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.chb i{display:block;width:100%;max-width:30px;background:var(--ac);border-radius:4px 4px 0 0;min-height:2px}.chv{font-size:11px;color:var(--mu);line-height:1.4}.chl{font-size:10px;color:var(--mu);height:15px;white-space:nowrap}
 .mets{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}
 code{font-size:13px;background:var(--card);padding:1px 4px;border-radius:4px;overflow-wrap:anywhere}
 </style>
@@ -514,15 +515,20 @@ function adminLocal(){return `<div class="card"><b>Режим предпросм
 ${songsAdminHTML()}
 <h3 class="sec">Данные</h3><div class="row"><button class="btn sm ghost" data-a="acopy"><i class="ti ti-copy"></i> Скопировать прогресс</button>${V.confirm?'<button class="btn sm" data-a="areset2">Да, удалить всё</button><button class="btn sm ghost" data-a="areset0">Отмена</button>':'<button class="btn sm ghost warn" data-a="areset">Сбросить прогресс</button>'}</div>`}
 const loginHTML=()=>`<form id="adminf" class="card" style="max-width:420px;margin:18px auto" novalidate><h3>Вход для владельца</h3><p class="small">Email и пароль пользователя, которого вы создали в Supabase → Authentication → Users.</p><label class="l" for="a_e">Email</label><input class="f" id="a_e" type="email" autocomplete="username"><label class="l" for="a_p">Пароль</label><input class="f" id="a_p" type="password" autocomplete="current-password">${V.err?`<p class="err">${esc(V.err)}</p>`:''}<button class="btn" type="submit">${V.busy?'Входим…':'Войти'}</button></form>`;
+function days14(rows){const out=[];for(let i=13;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);out.push({k:fmt(d),lab:pad(d.getDate())+'.'+pad(d.getMonth()+1),n:0,u:new Set()})}const ix={};out.forEach((o,i)=>{ix[o.k]=i});(rows||[]).forEach(r=>{const i=ix[fmt(new Date(r.created_at))];if(i!=null){out[i].n++;if(r.student_id)out[i].u.add(r.student_id)}});return out}
+function chart14(rows,title,uniq){const ds=days14(rows),vals=ds.map(d=>uniq?d.u.size:d.n),mx=Math.max(1,...vals),tot=uniq?new Set((rows||[]).map(r=>r.student_id)).size:vals.reduce((a,b)=>a+b,0);return `<div class="card"><div class="row" style="justify-content:space-between"><span class="small">${title}</span><span class="small">${uniq?'разных учеников':'всего'}: ${tot}</span></div><div class="ch">${ds.map((d,i)=>`<div class="chc" title="${d.lab}: ${vals[i]}"><div class="chb"><span class="chv">${vals[i]||''}</span><i style="height:${Math.round(vals[i]/mx*100)}%"></i></div><span class="chl">${i%2?d.lab:''}</span></div>`).join('')}</div></div>`}
+const SORTS=[['last','Последний визит'],['cups','Чашки'],['lessons','Уроки'],['acc','Точность'],['name','Имя']];
+function sortList(L){const s=V.sort||'last',k={cups:'cups_total',lessons:'lessons_done',acc:'accuracy'}[s];return L.slice().sort((a,b)=>s==='name'?String(a.name||'').localeCompare(String(b.name||''),'ru'):s==='last'?String(b.last_active||'').localeCompare(String(a.last_active||'')):(Number(b[k])||0)-(Number(a[k])||0))}
 function adminList(){const L=V.list||[],n=L.length,act=L.filter(r=>r.last_active===today()).length,avg=n?Math.round(L.reduce((a,r)=>a+(r.accuracy||0),0)/n):0,mx=Math.max(1,...LEVELS.map(l=>L.filter(r=>(r.level||'A1')===l.id).length));
 return `<div class="row" style="justify-content:space-between;margin-top:8px"><span class="small">Данные из Supabase</span><div class="row"><button class="btn sm ghost" data-a="arefresh"><i class="ti ti-refresh"></i> Обновить</button><button class="btn sm ghost" data-a="alogout">Выйти</button></div></div>
 <div class="mets">${[[n,'всего учеников'],[act,'активны сегодня'],[avg+'%','средняя точность'],[L.filter(r=>r.last_active&&dnum(today())-dnum(r.last_active)>=3).length,'не заходят 3+ дня']].map(([v,l])=>`<div class="st"><b>${v}</b><span>${l}</span></div>`).join('')}</div>
+${chart14(V.act14,'Активные ученики по дням (14 дней)',true)}${chart14(V.act14,'Действия учеников по дням: уроки, сцены, песни, рисунки',false)}
 <div class="card"><p class="small" style="margin:0 0 8px">Ученики по уровням</p>${LEVELS.map(l=>{const c=L.filter(r=>(r.level||'A1')===l.id).length;return `<div class="row" style="flex-wrap:nowrap;margin:4px 0"><span style="width:34px">${l.id}</span><span class="bar" style="flex:1"><i style="width:${Math.round(c/mx*100)}%"></i></span><span class="small" style="width:24px;text-align:right">${c}</span></div>`}).join('')}</div>
-${n?`<div class="scroll card" style="padding:4px 8px"><table><thead><tr><th>Ученик</th><th>Уровень</th><th class="num">Уроки</th><th class="num">Чашки</th><th class="num">Серия</th><th class="num">Точность</th><th>Был(а)</th></tr></thead><tbody>${L.map(r=>{const away=r.last_active?dnum(today())-dnum(r.last_active):99;return `<tr class="click" data-a="astudent" data-v="${esc(r.id)}"><td><b>${esc(r.name||'Без имени')}</b>${r.username?`<br><span class="small">@${esc(r.username)}</span>`:''}</td><td>${esc(r.level||'A1')}</td><td class="num">${Number(r.lessons_done)||0}</td><td class="num">${Number(r.cups_total)||0}</td><td class="num">${Number(r.streak)||0}</td><td class="num">${Number(r.accuracy)||0}%</td><td class="${away>=3?'warn':''}">${esc(lastSeen(r.last_active))}</td></tr>`}).join('')}</tbody></table></div><p class="small">Нажмите на ученика, чтобы открыть его карточку.</p>`:'<div class="card center"><p class="small" style="margin:0">Учеников пока нет. Как только кто-то откроет приложение в Telegram, он появится здесь.</p></div>'}
+${n?`<h3 class="sec">Ученики</h3><input class="search" id="aq" type="search" placeholder="Найти ученика по имени или @username" aria-label="Поиск ученика"><div class="row" style="margin:6px 0 10px"><span class="small">Сортировка:</span>${SORTS.map(([k,l])=>`<button class="tg ${(V.sort||'last')===k?'on':''}" data-a="asort" data-v="${k}">${l}</button>`).join('')}<button class="tg" data-a="acsv"><i class="ti ti-copy"></i> Копировать таблицу</button></div><div class="scroll card" style="padding:4px 8px"><table><thead><tr><th>Ученик</th><th>Уровень</th><th class="num">Уроки</th><th class="num">Чашки</th><th class="num">Серия</th><th class="num">Точность</th><th>Был(а)</th></tr></thead><tbody id="atb">${sortList(L).map(r=>{const away=r.last_active?dnum(today())-dnum(r.last_active):99;return `<tr class="click" data-a="astudent" data-v="${esc(r.id)}" data-k="${esc(((r.name||'')+' '+(r.username||'')).toLowerCase())}"><td><b>${esc(r.name||'Без имени')}</b>${r.username?`<br><span class="small">@${esc(r.username)}</span>`:''}</td><td>${esc(r.level||'A1')}</td><td class="num">${Number(r.lessons_done)||0}</td><td class="num">${Number(r.cups_total)||0}</td><td class="num">${Number(r.streak)||0}</td><td class="num">${Number(r.accuracy)||0}%</td><td class="${away>=3?'warn':''}">${esc(lastSeen(r.last_active))}</td></tr>`}).join('')}</tbody></table></div><p class="small">Нажмите на ученика, чтобы открыть его карточку.</p>`:'<div class="card center"><p class="small" style="margin:0">Учеников пока нет. Как только кто-то откроет приложение в Telegram, он появится здесь.</p></div>'}
 ${songsAdminHTML()}`}
 function adminDetail(){const c=V.cur,st=c.state||{},since=c.created_at?new Date(c.created_at).toLocaleDateString('ru-RU'):'—';
 return `<button class="btn sm ghost" style="margin-top:8px" data-a="aback"><i class="ti ti-arrow-left"></i> Все ученики</button><h2 style="margin-top:14px">${esc(c.name||'Без имени')}</h2><p class="small">${c.username?'@'+esc(c.username)+' · ':''}цель: ${esc(c.goal||'—')} · с нами с ${esc(since)}</p>
-${statsHTML(c)}${countsHTML(st)}
+${statsHTML(c)}${countsHTML(st)}${chart14(V.sact,'Активность по дням (14 дней)',false)}
 <h3 class="sec">Уроки</h3>${lessonsTable(st.done||{})}
 <h3 class="sec">Уровни</h3>${unlockHTML(c.unlocked||['A1'],'aunlock')}
 <h3 class="sec">Рисунки</h3>${V.dr.length?`<div class="gal">${V.dr.map(d=>`<figure><img src="${esc(d.img)}" alt="Рисунок: ${esc(d.fr)}"><figcaption>${esc(d.fr)}</figcaption></figure>`).join('')}</div>`:'<p class="small">Пока нет рисунков</p>'}
@@ -540,7 +546,7 @@ async function openAdmin(){
 async function loadList(){
   const r=await sbA.from('students').select('id,name,username,goal,level,unlocked,cups_total,streak,lessons_done,words,accuracy,last_active,created_at').order('last_active',{ascending:false,nullsFirst:false});
   if(r.error){V.err='Не удалось загрузить учеников: '+r.error.message;V.mode='login'}
-  else{V.list=r.data||[];V.mode='list';const sg=await sbA.from('songs').select('*').order('created_at');if(sg.data)SONGS=sg.data}
+  else{V.list=r.data||[];V.mode='list';const since=new Date();since.setDate(since.getDate()-13);since.setHours(0,0,0,0);const ac=await sbA.from('activity').select('student_id,created_at').gte('created_at',since.toISOString()).order('created_at',{ascending:false}).limit(5000);V.act14=ac.data||[];const sg=await sbA.from('songs').select('*').order('created_at');if(sg.data)SONGS=sg.data}
   if(view==='admin')render();
 }
 async function adminLogin(){
@@ -554,9 +560,10 @@ async function adminLogin(){
 }
 async function openStudent(id){
   V.mode='loading';render();
-  const[r,a,d]=await Promise.all([sbA.from('students').select('*').eq('id',id).single(),sbA.from('activity').select('what,created_at').eq('student_id',id).order('created_at',{ascending:false}).limit(40),sbA.from('drawings').select('fr,ru,img,created_at').eq('student_id',id).order('created_at',{ascending:false})]);
+  const since=new Date();since.setDate(since.getDate()-13);since.setHours(0,0,0,0);
+  const[r,a,d,w]=await Promise.all([sbA.from('students').select('*').eq('id',id).single(),sbA.from('activity').select('what,created_at').eq('student_id',id).order('created_at',{ascending:false}).limit(40),sbA.from('drawings').select('fr,ru,img,created_at').eq('student_id',id).order('created_at',{ascending:false}),sbA.from('activity').select('created_at').eq('student_id',id).gte('created_at',since.toISOString()).limit(1000)]);
   if(r.error){toast('Не удалось открыть карточку ученика');V.mode='list';render();return}
-  V.cur=r.data;V.acts=a.data||[];V.dr=d.data||[];V.mode='detail';if(view==='admin')render();
+  V.cur=r.data;V.acts=a.data||[];V.dr=d.data||[];V.sact=w.data||[];V.mode='detail';if(view==='admin')render();
 }
 const orderLv=u=>LEVELS.map(l=>l.id).filter(x=>u.includes(x));
 async function adminUnlock(lv){
@@ -686,6 +693,8 @@ const ACT={
   alogout:async()=>{await sbA.auth.signOut();V.mode='login';V.list=null;render()},
   astudent:id=>{openStudent(id)},
   aback:()=>{V.mode='list';render()},
+  asort:v=>{V.sort=v;render()},
+  acsv:()=>{const head=['Имя','Username','Уровень','Уроки','Чашки','Серия','Слов','Точность %','Последний визит'];const rows=sortList(V.list||[]).map(r=>[r.name||'',r.username?'@'+r.username:'',r.level||'A1',r.lessons_done||0,r.cups_total||0,r.streak||0,r.words||0,r.accuracy||0,r.last_active||'']);const csv=[head].concat(rows).map(x=>x.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n');if(!navigator.clipboard){toast('Копирование недоступно');return}navigator.clipboard.writeText(csv).then(()=>toast('Таблица скопирована — вставьте её в Google Таблицы или Excel'),()=>toast('Не удалось скопировать'))},
   aunlock:v=>{if(v!=='A1')adminUnlock(v)},
   adelsong:id=>{delSong(id)}
 };
@@ -697,6 +706,7 @@ document.addEventListener('submit',e=>{e.preventDefault();const id=e.target.id;
   else if(id==='songf')addSong()});
 document.addEventListener('input',e=>{
   if(e.target.id==='q'){const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#wl .wrow').forEach(r=>{r.hidden=!!q&&!r.dataset.k.includes(q)})}
+  if(e.target.id==='aq'){const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#atb tr').forEach(r=>{r.hidden=!!q&&!r.dataset.k.includes(q)})}
   if(e.target.id==='nm')$('#nmerr').hidden=true;
   if(e.target.closest&&e.target.closest('#songf')){const er=$('#s_err');if(er)er.hidden=true}});
 new MutationObserver(applyTheme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
