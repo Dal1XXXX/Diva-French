@@ -409,7 +409,7 @@ VIEWS.splash=()=>`${awning()}<div class="donebox"><p class="eyebrow">PARIS · 1e
 VIEWS.onb=()=>{const tu=TG&&TG.initDataUnsafe&&TG.initDataUnsafe.user;const nm=tu?[tu.first_name,tu.last_name].filter(Boolean).join(' '):'';return `${awning()}<p class="eyebrow">PARIS · 1er ARR.</p><h1>Bienvenue au petit café</h1><p class="sub">Французский за чашкой кофе: кино, песни, рисунки и истории.</p>
 <form id="onbf" class="card" novalidate><label class="l" for="nm">Как вас зовут?</label><input class="f" id="nm" value="${esc(nm)}" autocomplete="name" placeholder="Анна Каримова"><p class="err" id="nmerr" hidden>Введите имя, чтобы войти</p>
 <span class="l">Зачем вам французский?</span><div class="row" id="goals">${GOALS.map(g=>`<button type="button" class="tg ${g===onbGoal?'on':''}" data-a="goal" data-v="${esc(g)}">${g}</button>`).join('')}</div>
-<button class="btn" type="submit">Войти в кафе</button></form>${SKY}`};
+<button class="btn" type="submit">Войти в кафе</button><p class="small center" style="margin:10px 0 0">Нажимая «Войти в кафе», вы соглашаетесь с <a href="privacy.html" data-a="privacy" style="color:var(--ac)">политикой конфиденциальности</a>.</p></form>${SKY}`};
 
 VIEWS.home=()=>{
   const n=cupsToday(),st=curStreak(),fi=factIdx(),f=FACTS[fi],first=(S.name||'').trim().split(' ')[0],lv=LEVELS.find(l=>l.id===homeLvl)||LEVELS[0],due=dueWords().length,k=st===0?0:(st%10||10),tl=topLevel();
@@ -601,7 +601,8 @@ VIEWS.profil=()=>{const tl=topLevel();return `<div class="ava">${esc((S.name||'?
 <div class="set"><span>Звуки</span><button class="tg ${S.sound?'on':''}" data-a="sound">${S.sound?'Включены':'Выключены'}</button></div>
 <div class="set"><span>Тема</span><div class="row">${[['auto','Авто'],['light','Café crème'],['dark','Paris la nuit']].map(([k,l])=>`<button class="tg ${S.theme===k?'on':''}" data-a="theme" data-v="${k}">${l}</button>`).join('')}</div></div>
 <div class="set"><span>Прогресс хранится</span><span class="small">${CLOUD?'в облаке':'на этом устройстве'}</span></div>
-${showAdminBtn()?'<button class="btn ghost" data-a="go" data-v="admin"><i class="ti ti-chart-bar"></i> Кабинет владельца</button>':''}`};
+${showAdminBtn()?'<button class="btn ghost" data-a="go" data-v="admin"><i class="ti ti-chart-bar"></i> Кабинет владельца</button>':''}
+<p class="note"><a href="privacy.html" data-a="privacy" style="color:var(--mu)">Политика конфиденциальности</a></p>`};
 
 /* ---- Кабинет владельца ---- */
 const adminSongs=()=>V.mode==='local'?S.songs:SONGS;
@@ -800,6 +801,7 @@ const ACT={
   alogout:async()=>{await sbA.auth.signOut();V.mode='login';V.list=null;render()},
   astudent:id=>{openStudent(id)},
   aback:()=>{V.mode='list';render()},
+  privacy:()=>{const u=new URL('privacy.html',location.href.split('#')[0]).href;if(TG&&TG.openLink){try{TG.openLink(u);return}catch(e){}}location.href=u},
   qclaim:id=>{const q=QUESTS.find(x=>x.id===id);if(!q)return;const t=today();if(!S.qdone||S.qdone.d!==t)S.qdone={d:t,ids:[]};if(S.qdone.ids.includes(id)||qprog(q)<q.n)return;S.qdone.ids.push(id);S.coins=(S.coins||0)+20;let m='+20 монеток';if(S.qdone.ids.length===3){S.coins+=30;m='Все задания дня выполнены! +50 монеток'}logAct('Задание дня: '+q.t);ding(true);save();render();toast(m)},
   gmatch:()=>{const pool=shuffle(pairsPool()).slice(0,6);go('match',{cards:shuffle(pool.flatMap((w,i)=>[{id:i,txt:w[0],fr:true},{id:i,txt:w[1],fr:false}])),open:[],got:[],moves:0,lock:false})},
   mcard:i=>{i=Number(i);const c=V.cards[i];if(!c||V.lock||V.open.includes(i)||V.got.includes(c.id))return;V.open.push(i);if(c.fr)speak(c.txt);if(V.open.length<2){render();return}
