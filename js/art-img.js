@@ -10,7 +10,7 @@ const PEO='femme homme fille garcon grand-mere grand-pere lea hugo ines paul nin
 const n=v=>Math.round(v*10)/10,hum=k=>PEO.includes(k),raw=(k,c)=>A._?A._.raw(k,c):A.obj(k,c);let uid=0;
 function parse(str){const m=String(str).match(/^\s*([a-z-]+)\s*:\s*([\s\S]*)$/),bg=m?m[1]:'vide',it=[];
   (m?m[2]:String(str)).split(',').forEach(p=>{const w=p.trim().split(/\s+/).filter(Boolean);if(!w.length)return;const o={n:1,kids:[]};if(/^\d+$/.test(w[0]))o.n=Math.max(1,Math.min(8,+w.shift()));o.k=w.shift();if(!o.k||!(A.size[o.k]||hum(o.k)))return;
-    while(w.length){const x=w.shift();if(PREP.includes(x)){o.prep=x;o.ref=w.shift()}else if(hum(o.k)&&POSE.includes(x))o.pose=x;else if(hum(o.k)&&MOOD.includes(x))o.mood=x;else if(COL.includes(x))o.c=x}
+    while(w.length){const x=w.shift();if(PREP.includes(x)){o.prep=x;o.ref=w.shift()}else if(hum(o.k)&&POSE.includes(x))o.pose=o.pose==='assis'?'assis':x;else if(hum(o.k)&&MOOD.includes(x))o.mood=x;else if(COL.includes(x))o.c=x}
     it.push(o)});
   const base=[];it.forEach((o,i)=>{let q=null;if((A.size[o.k]||{}).at==='sky')o.prep=o.ref='';if(o.prep)for(let j=i-1;j>=0;j--)if(it[j].k===o.ref){q=it[j];break}
     if(q&&A.size[q.k]&&A.size[q.k].at==='sky'){q.over=o;base.push(o)}else if(q)q.kids.push(o);else base.push(o)});
@@ -31,10 +31,10 @@ function unit(o){
       R.forEach((q,i)=>{const c=S[i],sit=hum(c.k)&&SEATS.includes(o.k)&&['assis','lit'].includes(c.pose),cx=x-q.l*k,y=sit?y0+(window.PEOPLE&&PEOPLE.seat||36)*(c.f||1):y0;top+=at(cx,y,k,q.s);ext(cx,q,k,y);x+=ws[i]*k+4*k})}
     const U=by('sous');if(U.length)if(o.k==='parapluie'&&hum(U[0].k)){const R=row(U[0]),h=-R.t;return{s:R.s+at(16*f,-h*.6,f,raw(o.k,o.c).replace('~','')),l:Math.min(R.l,-34*f),r:Math.max(R.r,62*f),t:-h*.6-Z.h}}
       else{const R=U.map(row),ws=R.map(q=>q.r-q.l),sum=ws.reduce((a,b)=>a+b,0)+(R.length-1)*4,uw=(z.u?z.u[0]:z.w*.7)*f,uh=(z.u?z.u[1]:z.h*.4)*f,hh=Math.max(...R.map(q=>-q.t)),k0=Math.min(1,uw*1.12/sum,uh*1.1/hh),k=Math.max(.62,k0),low=k0<.62;let x=(z.ux||0)*f-sum*k/2;R.forEach((q,i)=>{const cx=x-q.l*k,g=at(cx,low?9:1,k,q.s);if(low)front+=g;else mid+=g;ext(cx,q,k);x+=ws[i]*k+4*k})}
-    const D=PLATE.includes(o.k)?[]:by('dans');D.forEach((c,ci)=>{const q=sizeOf(c),N=c.n;for(let i=0;i<N;i++){const s1=unit(c).s;let x,y,k;
+    const D=PLATE.includes(o.k)?[]:by('dans');D.forEach((c,ci)=>{const q=sizeOf(c),N=c.n;for(let i=0;i<N;i++){const s1=unit(c).s;let x,y,k,rot=0;
       if(z.in){const[ix,iy,iw,ih]=z.in,cw=z.cl?iw:iw/N;x=(z.wx?z.wx[(ci+i)%z.wx.length]:ix+(N>1?(i-(N-1)/2)*cw:0))*f;if(hum(c.k)&&z.cl){k=ih*f/(66*(c.f||1));y=iy*f+(q.h-66*(c.f||1))*k}else{k=Math.min(1,cw*f/q.w,ih*f/q.h);y=iy*f}}
-      else if(o.k==='voiture'){k=.44;x=(i?-22:8)*f;y=-8*f}else{k=Math.min(.95,z.w*.86*f/(q.w*Math.min(N,2)));x=(N>1?(i-(N-1)/2)*q.w*k*.8:0);y=-z.h*.42*f}
-      const g=at(x,y,k,s1);if(z.cl&&hum(c.k)){const id='ai'+(++uid);mid+=`<clipPath id="${id}"><path d="${z.cl}"${f!==1?` transform="scale(${f})"`:''}/></clipPath><g clip-path="url(#${id})">${g}</g>`}else mid+=g;if(!z.in)t=Math.min(t,y-q.h*k)}});
+      else if(o.k==='voiture'){k=.5/(c.f||1)*f;x=(i||ci?-19:12)*f;y=-75*f+q.h*k}else if(q.w>q.h*1.5){k=.8;x=(i-(N-1)/2)*Math.min(13,z.w*.7/N)*f;y=-(q.w*k*.45+4*f);rot=-62-i*7}else{k=Math.min(.95,z.w*.86*f/(q.w*Math.min(N,2)));x=(N>1?(i-(N-1)/2)*q.w*k*.8:0);y=Math.min(-z.h*.42*f,-z.h*.52*f+q.h*k*.38)}
+      const g=at(x,y,k,s1,rot),cl=o.k==='voiture'?'M-40-80h80v35h-80z':z.cl;if(cl&&hum(c.k)){const id='ai'+(++uid);mid+=`<clipPath id="${id}"><path d="${cl}"${f!==1?` transform="scale(${f})"`:''}/></clipPath><g clip-path="url(#${id})">${g}</g>`}else mid+=g;if(!z.in)t=Math.min(t,y-q.h*k)}});
   }
   by('derriere').forEach(c=>{const q=row(c),tall=-q.t>Z.h*1.25,x=tall?0:(Z.w/2+(q.r-q.l)*.08);back+=at(x,-9,1,q.s);ext(x,q,1,-9)});
   by('devant').forEach(c=>{const q=row(c),w=q.r-q.l,x=w<Z.w*.6?-Z.w*.14:Z.w*.36;front+=at(x,13,1,q.s);ext(x,q,1,13)});

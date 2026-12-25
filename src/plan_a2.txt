@@ -1,0 +1,221 @@
+@A2 | Le Marais | Маре
+# Place des Vosges | Новые знакомые
+words | Bonjour, on se connaît ? | Здравствуйте, мы знакомы? | Поздороваться и завязать разговор
+grammar | Être, avoir, aller, faire | Четыре глагола на все случаи | Сказать о себе самое главное
+words | Les habitués du café | Завсегдатаи кафе | Рассказать, кто чем занимается
+grammar | C'est Paul, il est boulanger | Это Поль, он пекарь | Представить человека и его профессию
+listen | Une table sous les arcades | Столик под аркадами | Понять, кто с кем знаком
+video | Qui est le patron ici ? | Кто здесь хозяин? | Проследить, как ищут хозяина кафе
+grammar | Trois façons de demander | Три способа спросить | Задать вопрос другу и незнакомцу
+read | Trente-six maisons et un jardin | Тридцать шесть домов и сад | Узнать главное о площади Вогезов
+write | Ma carte de fidélité | Карта постоянного гостя | Заполнить анкету и написать о себе
+talk | On se dit tu ? | Перейдём на «ты»? | Познакомиться и перейти на «ты»
+# Rue de Birague | Кофе на террасе
+words | Noisette, crème ou allongé ? | Какой вы пьёте кофе? | Заказать кофе по своему вкусу
+grammar | Le café, un café, du café | Кофе, чашка кофе, немного кофе | Выбрать артикль: le, un или du
+grammar | Nous prenons, ils boivent | Мы берём, они пьют | Сказать, кто что берёт и пьёт
+listen | Quatre amis, quatre cafés | Четыре друга, четыре кофе | Запомнить, кто что заказал
+words | L'addition, s'il vous plaît ! | Счёт, пожалуйста! | Понять цену, заплатить, оставить чаевые
+grammar | Il n'y a plus de croissants | Круассаны закончились | Сказать, чего нет или больше нет
+video | Un café sans café | Кофе без кофе | Понять, чего на самом деле хочет гость
+read | Comptoir, salle ou terrasse ? | Стойка, зал или терраса? | Узнать, как устроено парижское кафе
+listen | Une table pour sept et un chien | Столик на семерых и собаку | Понять, как бронируют столик
+write | Rendez-vous en terrasse | Встречаемся на террасе | Позвать друга в любимое кафе
+# Rue Saint-Antoine | Город и дорога
+words | Pardon, c'est par où ? | Простите, а как пройти? | Спросить дорогу и понять ответ | a2-n6
+grammar | Prenez la deuxième à droite | Вторая улица направо | Дать указание: идите, не ходите
+words | Ligne 1, direction La Défense | Первая линия, до Дефанса | Проехать на метро с пересадкой
+listen | Le GPS a toujours raison | Навигатор всегда прав | Проследить маршрут по подсказкам
+grammar | Du bureau au café | С работы в кафе | Сказать, откуда и куда иду
+grammar | Il faut, on peut, c'est interdit | Нужно, можно, нельзя | Понять правила и объяснить их | a2-n17
+read | Interdit aux pigeons | Голубям вход воспрещён | Разобраться в табличках сквера
+video | En vidéo : une balade dans le Marais | Видео: прогулка по Маре | Узнать улицы и дворики района
+write | Message au livreur | Сообщение курьеру | Объяснить, как найти мою дверь
+talk | Vous êtes perdus ? | Вы заблудились? | Подсказать дорогу туристам
+# Hôtel de Sully | Ночь в отеле
+words | Une chambre sur cour | Номер с окнами во двор | Заселиться в отель без приключений | a2-n5
+grammar | Je voudrais, vous pourriez | Не могли бы вы… | Вежливо попросить о чём угодно
+listen | La chambre 13 | Тринадцатый номер | Понять разговор у стойки отеля
+words | Rez-de-chaussée, premier étage | Почему первый этаж — второй | Назвать этаж, номер и время
+grammar | Se réveiller sans réveil | Проснуться без будильника | Рассказать о своём утре
+grammar | Vous avez bien dormi ? | Как спалось? | Рассказать о прошлом с глаголом avoir | a2-n1
+listen | Au petit déjeuner, on entend tout | За завтраком всё слышно | Узнать, кто как провёл ночь
+read | Un hôtel sans chambres | Отель без номеров | Узнать, что такое hôtel particulier
+video | Qui ronfle comme ça ? | Кто так храпит? | Найти виновника ночного шума
+write | Une demande un peu spéciale | Не совсем обычная просьба | Написать в отель вежливое письмо
+# Village Saint-Paul | Квартира и старые вещи
+words | Quarante mètres carrés | Сорок квадратных метров | Описать квартиру и мебель | a2-n12
+grammar | Bel appartement, vieux parquet | Красивая квартира, старый паркет | Поставить прилагательное на место
+listen | L'agent ne dit pas tout | Агент чего-то недоговаривает | Заметить, о чём молчит агент
+grammar | Notre cour, vos clés, leur chat | Наш двор, ваши ключи, их кот | Сказать, чьё это
+words | Trésors de brocante | Сокровища с барахолки | Описать форму, материал и возраст вещи
+grammar | Tasse à café, tasse de café | Чашка для кофе и чашка кофе | Выбрать à, de или en
+listen | Votre dernier prix ? | Ваша последняя цена? | Проследить, как торгуются за лампу
+read | « Cosy » veut dire petit | «Уютная» значит крошечная | Расшифровать объявления о жилье
+write | À vendre : fauteuil bavard | Продаётся болтливое кресло | Написать объявление о продаже
+talk | Je vous fais visiter ? | Показать вам квартиру? | Провести гостя по квартире
+# Hôtel de Sens | Вечер в кино
+words | Silence, on tourne ! | Тишина, снимаем! | Рассказать, кто и как снимает кино | a2-n11
+grammar | J'ai ri, j'ai eu peur | Было смешно и страшно | Рассказать о фильме: причастия-исключения
+words | Une comédie à pleurer | Комедия до слёз | Назвать жанр и своё впечатление
+listen | Le répondeur du cinéma | Автоответчик кинотеатра | Узнать время сеанса, зал, цену
+grammar | Déjà vu, pas encore fini | Уже видели, ещё не досмотрели | Сказать «уже», «ещё нет», «никогда»
+video | Ce n'est pas notre film | Это не наш фильм | Понять, как герои перепутали зал
+grammar | Il ne reste que deux places | Осталось только два места | Сказать «только» с ne… que
+read | Trois affiches, un seul billet | Три афиши, один билет | Выбрать фильм по описанию
+listen | À la sortie de la salle | На выходе из зала | Понять, кому понравился фильм
+write | Ma critique en soixante mots | Рецензия в шестьдесят слов | Написать короткий отзыв о фильме
+# Quai des Célestins | Выходные у Сены
+grammar | Elle est partie, il est resté | Она ушла, он остался | Рассказать, кто куда ходил | a2-n2
+words | Un dimanche sur les quais | Воскресенье на набережной | Назвать занятия у воды
+grammar | On s'est perdus, puis retrouvés | Потерялись и нашлись | Рассказать о приключениях: глаголы с se
+words | D'abord, ensuite, enfin | Сначала, потом, наконец | Рассказать о выходных по порядку | a2-n4
+listen | Le bateau de dix-huit heures | Катер в шесть вечера | Понять, кто остался на берегу
+grammar | Il y a une heure, depuis une heure | Час назад и уже час | Сказать, когда и как долго
+read | Six tickets dans une poche | Шесть чеков в кармане | Восстановить чужое воскресенье по чекам
+video | En vidéo : Paris au fil de la Seine | Видео: Париж с воды | Узнать мосты и берега Сены
+listen | Trois dimanches, un menteur | Три воскресенья, один врун | Угадать, кто всё выдумал
+write | Mon dimanche, heure par heure | Моё воскресенье по часам | Описать, как прошли выходные
+# Rue des Jardins-Saint-Paul | Детские воспоминания
+grammar | J'avais huit ans | Мне было восемь лет | Описать своё детство | a2-n3
+words | Dans la cour de récré | На школьном дворе | Рассказать о школе и играх
+listen | Louis interroge Odette | Луи расспрашивает Одетту | Узнать, каким было детство Одетты
+grammar | On ne joue plus aux billes | В шарики больше не играют | Сравнить «раньше» и «теперь»
+words | Beau-père, nièce et cousins | Отчим, племянница и кузены | Рассказать о большой семье
+grammar | Le ballon et la fenêtre | Мяч и окно | Отличить фон от события
+read | Un mur de huit cents ans | Стена, которой восемьсот лет | Узнать историю школьной площадки
+listen | La photo de classe | Фотография класса | Понять, кто кем стал
+talk | Tu jouais à quoi, toi ? | А твоя любимая игра? | Расспросить о детстве и рассказать
+write | L'odeur de mon enfance | Запах моего детства | Описать одно воспоминание
+# Rue François-Miron | Соседи и быт
+words | Digicode, palier, gardienne | Код, площадка, консьержка | Ориентироваться в парижском доме
+words | À qui le tour de vaisselle ? | Чья очередь мыть посуду? | Поделить домашние дела
+grammar | Le voisin qui chante à minuit | Сосед, который поёт в полночь | Соединить фразы: qui, que, où | a2-n19
+listen | Où est passée la clé ? | Куда делся ключ? | Проследить путь ключа по этажам
+grammar | Attends, je suis en train de… | Подожди, я как раз… | Сказать: только что, сейчас, вот-вот
+words | Au secours, une fuite ! | Спасите, потоп! | Вызвать мастера и объяснить поломку
+listen | Un plombier, peut-être demain | Сантехник, может быть, завтра | Понять, когда придёт мастер
+read | Le groupe de l'immeuble | Чат нашего дома | Разобраться в переписке соседей
+video | Vous auriez du sucre ? | Сахара не найдётся? | Понять, зачем соседу столько всего
+write | Un mot dans l'ascenseur | Записка в лифте | Предупредить соседей о вечеринке
+# Rue du Pont-Louis-Philippe | Письма и звонки
+words | Allô, ne quittez pas ! | Алло, не вешайте трубку! | Позвонить и оставить сообщение | a2-n18
+grammar | Tes lunettes ? Je les vois ! | Твои очки? Я их вижу! | Заменить слово на le, la, les | a2-n13
+listen | Vous avez trois messages | У вас три сообщения | Понять, кто звонил и зачем
+grammar | Tu m'écoutes ou pas ? | Ты меня слушаешь или нет? | Сказать «меня», «тебя», «нас», «вас»
+words | Timbre, enveloppe, arobase | Марка, конверт и «собака» | Отправить письмо бумажное и электронное
+grammar | Elle dit que, il demande si | Она говорит, он спрашивает | Передать чужие слова собеседнику
+read | Une lettre en retard de vingt ans | Письмо опоздало на двадцать лет | Понять письмо и его историю
+listen | Mauvais numéro, bonne personne | Не тот номер, тот человек | Понять неожиданный звонок
+write | Merci, mais je ne peux pas | Спасибо, но не получится | Вежливо отказаться и предложить другое
+talk | Tu fais quoi samedi ? | Что делаешь в субботу? | Договориться о встрече
+# Rue Vieille-du-Temple | Музыка по вечерам
+words | Guitare, basse, batterie | Гитара, бас, барабаны | Рассказать, кто на чём играет
+grammar | Et si on sortait ce soir ? | А не пойти ли нам куда-нибудь? | Предложить, чем заняться вечером
+words | Avoir le trac | Мандраж перед сценой | Рассказать о выступлении и волнении
+video | Karim prend le micro | Карим берёт микрофон | Понять, чего боится спокойный врач
+grammar | Chantez plus doucement ! | Пойте потише! | Сказать, как: тихо, серьёзно, быстро
+words | Dans le casque de Nina | В наушниках у Нины | Говорить о подкастах и радио
+listen | Paris les yeux fermés | Париж с закрытыми глазами | Узнать места по звукам города
+talk | Moi aussi, moi non plus | «Я тоже» и «я тоже нет» | Сравнить музыкальные вкусы
+read | Le 21 juin, tout le monde joue | 21 июня играют все | Узнать о Празднике музыки
+write | Chère voix du podcast | Дорогой голос из подкаста | Написать ведущей о выпуске
+# Rue des Rosiers | Праздники и подарки
+words | Sapin, bougies, feu d'artifice | Ёлка, свечи, фейерверк | Рассказать о любимом празднике | a2-n20
+grammar | Je lui offre quoi ? | Что ему подарить? | Сказать «ему», «ей», «им»
+words | Un bouquet qui parle | Букет со смыслом | Выбрать цветы и не ошибиться
+listen | Surtout pas de chrysanthèmes ! | Только не хризантемы! | Понять советы цветочника
+grammar | Quelque chose de rouge | Что-нибудь красное | Сказать «кто-то», «что-то», «ничего»
+words | Félicitations et bon courage ! | Поздравляю и держись! | Найти слова для любого случая
+read | Qui a la fève ? | Кому достался боб? | Узнать о «пироге королей»
+video | Encore un parapluie ! | Опять зонт! | Понять, почему все подарки одинаковы
+listen | Minuit moins une | Без одной минуты полночь | Узнать, кто что себе обещает
+write | Une carte de vœux | Новогодняя открытка | Поздравить и пожелать хорошего
+# Rue des Francs-Bourgeois | Покупки и стиль
+words | La taille au-dessus | На размер больше | Примерить, выбрать и заплатить | a2-n16
+grammar | Plus chic et moins cher | Красивее и дешевле | Сравнить две вещи | a2-n10
+words | À rayures, à pois, à fleurs | В полоску, в горошек, в цветочек | Описать одежду до мелочей
+grammar | Lequel ? Celui-là ! | Который? Вон тот! | Указать на нужную вещь
+listen | Dernier jour des soldes | Последний день распродажи | Понять объявления в магазине
+grammar | Le plus beau manteau de Paris | Самое красивое пальто Парижа | Сказать «самый» и «лучше всех»
+listen | Ça te va… presque | Тебе идёт… почти | Понять намёки в примерочной
+read | Quel acheteur êtes-vous ? | Какой вы покупатель? | Пройти тест из журнала
+talk | J'ai gardé le ticket | Чек у меня с собой | Обменять покупку в магазине
+write | Bleu sur la photo, vert en vrai | На фото синий, в жизни зелёный | Написать в магазин об ошибке
+# Musée Carnavalet | Париж сквозь века
+words | En 1612, au XVIIe siècle | Годы и века | Назвать год и век события
+grammar | Et soudain, une girafe ! | И вдруг — жираф! | Рассказать историю с неожиданным поворотом
+words | Les métiers disparus | Исчезнувшие профессии | Рассказать, кем работали раньше
+grammar | Tout Paris, toute la nuit | Весь Париж, всю ночь | Сказать «весь», «вся», «все»
+words | Ponts, remparts, réverbères | Мосты, стены, фонари | Описать город прошлого
+listen | Suivez Monsieur Blanc | Идите за месье Бланом | Понять экскурсию по музею
+video | En vidéo : le musée Carnavalet | Видео: музей Карнавале | Увидеть старый Париж в залах
+read | Monsieur Poubelle | Месье Пубель | Узнать, как появилось слово «poubelle»
+listen | Janvier 1910, Paris sous l'eau | Январь 1910: Париж под водой | Понять передачу о наводнении
+write | Une journée en 1900 | Один день в 1900 году | Описать прогулку по старому Парижу
+# Musée Picasso | Портреты и характеры
+words | Têtu comme une mule | Упрям как осёл | Описать характер друзей | a2-n9
+grammar | Rêveur, rêveuse | Мечтатель, мечтательница | Сказать то же о женщине
+words | Croquis d'un inconnu | Набросок незнакомца | Описать лицо, взгляд и улыбку
+grammar | Je vais vous dessiner | Сейчас я вас нарисую | Поставить местоимение при двух глаголах
+listen | Ne bougez plus ! | Не двигайтесь! | Понять, что просит художница
+grammar | Chaque détail compte | Важна каждая деталь | Сказать «каждый», «несколько», «ни один»
+read | Du cirque à l'atelier | С арены в мастерскую | Узнать историю художницы Сюзанны Валадон
+listen | Qui a mangé l'éclair ? | Кто съел эклер? | Узнать сладкоежку по описанию
+write | Portrait sans photo | Портрет без фотографии | Описать человека, которым восхищаюсь
+video | Un portrait trop ressemblant | Слишком похожий портрет | Понять, на что обиделся месье Блан
+# Rue de Turenne | Рабочие будни
+words | Réunion, dossier, pause-café | Совещание, бумаги, перерыв | Рассказать о рабочем дне
+grammar | J'arrête de dire oui | Перестаю говорить «да» | Связать глаголы через à и de
+words | Savoir tout faire | Мастер на все руки | Рассказать, что умею и могу
+read | Cherche assistant pour un chat | Кошке нужен помощник | Выбрать вакансию по душе
+grammar | Trois excuses pour un retard | Три причины опоздать | Назвать причину и следствие
+listen | L'entretien de Hugo | Юго на собеседовании | Понять вопросы работодателя
+grammar | Avant de signer | Прежде чем подписать | Сказать «чтобы», «без», «прежде чем»
+video | Quatre heures du matin | Четыре часа утра | Понять, справится ли новичок
+write | J'ai lu votre annonce | Пишу по вашему объявлению | Откликнуться на вакансию письмом
+talk | Je peux partir plus tôt ? | Можно уйти пораньше? | Отпроситься у начальника
+# Rue de Normandie | Поездка к морю
+words | Un aller-retour pour la mer | До моря и обратно | Купить билет и найти платформу | a2-n8
+grammar | Demain, nous partirons | Завтра мы уедем | Рассказать о планах поездки | a2-n7
+listen | Voie 7, départ imminent | Седьмой путь, отправление | Уловить главное в объявлениях
+words | Phares, falaises et marées | Маяки, скалы и приливы | Описать море и берег
+grammar | En Normandie, dans le Sud, à Nice | В Нормандии, на юге, в Ницце | Сказать, где это на карте
+grammar | Cette valise est la mienne | Этот чемодан мой | Сказать, чья вещь, одним словом
+video | En vidéo : le Mont-Saint-Michel | Видео: Мон-Сен-Мишель | Увидеть, как море окружает остров
+read | Le tour de France en dix minutes | Вокруг Франции за десять минут | Узнать, откуда имена улиц Маре
+listen | Le gardien du phare | Смотритель маяка | Понять рассказ о жизни у моря
+write | Carnet de route | Путевые заметки | Рассказать в блоге о поездке
+# Rue de Bretagne | Вкусная улица
+words | Une botte de radis | Пучок редиски | Купить ровно столько, сколько нужно
+grammar | J'y vais, j'en prends deux | Иду туда, беру две | Заменить место и количество | a2-n14
+listen | Un camembert pour ce soir | Камамбер на вечер | Понять, что спрашивает продавец сыра
+words | Éplucher, couper, mélanger | Почистить, нарезать, смешать | Понять и объяснить рецепт
+grammar | Moins de sel, plus d'amour | Меньше соли, больше любви | Сказать, чего больше и меньше
+grammar | Goûtez-la, salez-la, servez-la | Попробуйте, посолите, подавайте | Давать советы с местоимениями
+video | En vidéo : la vie d'une baguette | Видео: как рождается багет | Проследить путь от муки до корочки
+read | La tarte à l'envers | Пирог вверх дном | Узнать легенду о тарт-татене
+listen | SOS, sauce ratée ! | SOS, соус не удался! | Понять советы повара в эфире
+write | La recette de la famille | Семейный рецепт | Записать рецепт по шагам
+# Carreau du Temple | Здоровье и спорт
+words | J'ai mal partout | Всё болит | Объяснить врачу, что болит | a2-n15
+grammar | J'ai besoin de dormir | Мне нужно поспать | Сказать «нужно», «хочется», «боюсь»
+words | Escrime, danse ou sieste ? | Фехтование, танцы или сон? | Выбрать спорт по душе
+listen | Le coach n'est jamais fatigué | Тренер не знает усталости | Понять команды на тренировке
+grammar | Tu devrais te reposer | Тебе бы отдохнуть | Дать мягкий совет
+words | La croix verte au coin de la rue | Зелёный крест на углу | Купить лекарство в аптеке
+talk | Quelque chose contre le rhume | Что-нибудь от простуды | Объяснить аптекарю, что нужно
+listen | Respirez, toussez, souriez | Дышите, кашляйте, улыбайтесь | Понять врача на приёме
+read | Dix mille pas par jour ? | Десять тысяч шагов в день? | Отличить полезный совет от мифа
+write | Conseils à un couche-tard | Советы полуночнику | Посоветовать, как лучше спать
+# Square du Temple | Планы и погода
+words | Averses, éclaircies, arc-en-ciel | Ливни, просветы, радуга | Понять и пересказать прогноз
+grammar | S'il pleut, on ira au cinéma | Пойдёт дождь — пойдём в кино | Строить планы с «если»
+listen | Météo pour optimistes | Погода для оптимистов | Понять прогноз на выходные
+words | Ouvrir un café, adopter un chat | Открыть кафе, завести кота | Назвать свои мечты и планы
+grammar | Quand on aura le temps | Когда у нас будет время | Рассказать о будущем с «когда»
+read | L'horoscope des chats | Кошачий гороскоп | Понять шутливые предсказания
+grammar | Le, lui, y ou en ? | Le, lui, y или en? | Выбрать нужное местоимение
+write | Lettre à moi dans un an | Письмо себе через год | Рассказать, что изменится за год
+talk | Et vous, vos projets ? | А какие у вас планы? | Поделиться планами и мечтами
+video | La tasse à votre nom | Чашка с вашим именем | Узнать, что кафе приготовило гостю

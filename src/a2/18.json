@@ -1,0 +1,250 @@
+[
+{"id":"a2-18-01","type":"words","goal":"Купить ровно столько, сколько нужно",
+ "new":[
+  ["word","une botte de","пучок","Une botte de radis, s'il vous plaît.","Пучок редиски, пожалуйста."],
+  ["word","une livre de","полкило","Je voudrais une livre de fraises.","Мне полкило клубники.","fraise"],
+  ["word","une tranche de","ломтик","Une tranche de jambon pour le chat ? Non !","Ломтик ветчины коту? Нет!"],
+  ["word","une douzaine de","дюжина","Il me faut une douzaine d'œufs.","Мне нужна дюжина яиц.","oeuf"],
+  ["word","une barquette de","лоточек","Une barquette de framboises.","Лоточек малины."],
+  ["word","une poignée de","горсть","J'ajoute une poignée de noix.","Добавляю горсть орехов."],
+  ["word","un morceau de","кусок","Un gros morceau de fromage.","Большой кусок сыра.","fromage"]
+ ],
+ "tasks":[
+  ["pick","Au marché, les radis se vendent souvent en ___ .","Как продают редиску на рынке?",["botte","tranche","douzaine"],"Редиску связывают в пучки."],
+  ["pairs",[["une botte","пучок"],["une tranche","ломтик"],["une douzaine","дюжина"],["une poignée","горсть"],["une barquette","лоточек"],["une livre","полкило"]]],
+  ["img","marche: nina debout, panier droite nina, 3 carotte dans panier","Что на картинке?",["Nina est à côté d'un panier avec trois carottes.","Nina porte un panier avec trois pommes rouges.","Nina coupe trois carottes dans sa cuisine."],"Carotte — морковь; корзина стоит рядом."],
+  ["listen","Il me faut douze œufs, une douzaine.","Сколько яиц нужно?",["Двенадцать","Два","Десять"],"Douzaine — дюжина."],
+  ["gap","Une {tranche} de pain et un {morceau} de fromage, c'est mon déjeuner.","Ломоть хлеба и кусок сыра — мой обед.",["botte","barquette"],"Хлеб режут ломтиками, сыр берут куском."],
+  ["fix","Je voudrais une livre des tomates.","des","de","Мне полкило помидоров.","После меры — только de, без артикля."],
+  ["build","Vous mettez une poignée de noix.","Положите горсть орехов.",["des","du"],"Мера + de + продукт."],
+  ["dict","Une barquette de fraises, s'il vous plaît.","Лоточек клубники, пожалуйста.","Barquette de fraises: после меры de."],
+  ["tf","« Une livre de cerises » — это около полукилограмма вишни.",true,"В быту une livre — 500 граммов."],
+  ["pick","Le vendeur dit : « Et avec ceci ? »","Продавец спрашивает «Et avec ceci ?». Ответ:",["Ce sera tout, merci.","Avec un couteau, merci.","Oui, je suis Nina."],"Это значит «Что-нибудь ещё?»."],
+  ["order",["Bonjour, madame.","Je voudrais une botte de radis.","Et avec ceci ?","Ce sera tout.","Ça fait deux euros."],"Приветствие, заказ, «ещё?», ответ, цена."],
+  ["tr","Мне кусок сыра, пожалуйста.",["Un morceau de fromage, s'il vous plaît.","Je voudrais un morceau de fromage, s'il vous plaît.","Je voudrais un morceau de fromage."],"Un morceau de + без артикля."]
+ ]},
+{"id":"a2-n14","type":"grammar","goal":"Заменить место и количество",
+ "new":[
+  ["rule","Y — туда, там","Y заменяет место с à, chez, dans, sur. Стоит перед глаголом.",[["Tu vas au marché ? J'y vais.","Иду туда."],["Elle est à Paris ? Elle y est.","Она там."],["Je n'y vais pas.","Я туда не иду."]]],
+  ["rule","En — сколько-то этого","En заменяет «de + что-то». Число или меру после глагола повторяют.",[["Des pommes ? J'en veux.","Хочу."],["J'en prends deux.","Беру две (штуки)."],["Il y en a beaucoup.","Их много."],["Je n'en ai pas.","У меня их нет."]]]
+ ],
+ "tasks":[
+  ["pick","Tu vas à la boulangerie ? — Oui, j'___ vais.","Идёшь в булочную? — Да, иду.",["y","en","le"],"Место с à заменяет y."],
+  ["pick","Il reste des croissants ? — Oui, il y ___ a trois.","Остались круассаны? — Да, три.",["en","y","les"],"Количество чего-то — en: il y en a."],
+  ["gap","Des citrons ? J'{en} prends quatre. Le marché ? J'{y} vais à pied.","Лимоны? Возьму четыре. Рынок? Хожу туда пешком.",["le","les"],"En — о количестве, y — о месте."],
+  ["build","Je n'en veux pas, merci.","Не хочу, спасибо.",["y","le"],"En стоит между ne и глаголом."],
+  ["listen","J'en prends deux.","Что говорит покупатель?",["Берёт две штуки","Приходит в два часа","Берёт всё"],"En заменяет товар, deux — количество."],
+  ["pairs",[["J'y vais.","Я иду туда."],["J'en veux.","Я хочу (этого)."],["J'y suis.","Я там."],["J'en ai trois.","У меня их три."],["Il n'y en a plus.","Их больше нет."]]],
+  ["fix","Des œufs ? Oui, j'ai six.","j'ai","j'en ai","Яйца? Да, у меня их шесть.","Перед числом без существительного нужно en."],
+  ["tr","Я туда не хожу.",["Je n'y vais pas.","J'y vais pas."],"Y стоит перед глаголом, внутри отрицания."],
+  ["tf","В ответе « Oui, j'y vais » слово y может заменять « au cinéma ».",true,"Au cinéma — место с à."],
+  ["pick","Vous avez des frères ?","Как верно ответить?",["Oui, j'en ai un.","Oui, j'y ai un.","Oui, j'ai en un."],"En стоит перед глаголом, un — после."],
+  ["order",["Tu as du lait ?","Non, je n'en ai plus.","Tu vas au magasin ?","Oui, j'y vais tout de suite."],"Сначала молока нет, потом идут за ним."],
+  ["dict","Il y en a encore beaucoup.","Их ещё много.","Il y en a: три коротких слова подряд."]
+ ]},
+{"id":"a2-18-03","type":"listen","goal":"Понять, что спрашивает продавец сыра",
+ "new":[
+  ["word","le fromager","продавец сыра","Le fromager connaît tous ses fromages.","Сыровар за прилавком знает все свои сыры.","fromage"],
+  ["word","bien fait","зрелый (о сыре)","J'aime le camembert bien fait.","Я люблю зрелый камамбер."],
+  ["word","le chèvre","козий сыр","Ce chèvre est très frais.","Этот козий сыр очень свежий."],
+  ["word","goûter","пробовать","Vous voulez goûter ?","Хотите попробовать?"],
+  ["word","fort","крепкий, с резким вкусом","Ce fromage est trop fort pour moi.","Этот сыр для меня слишком резкий."]
+ ],
+ "audio":[
+  ["m","Bonjour, mademoiselle ! Qu'est-ce qu'il vous faut ?","Здравствуйте! Что вам нужно?"],
+  ["f","Bonjour, monsieur. Je voudrais un camembert, s'il vous plaît.","Здравствуйте. Мне камамбер."],
+  ["m","C'est pour quand ? Pour ce soir ou pour dimanche ?","На когда? На сегодня вечером или на воскресенье?"],
+  ["f","Pour ce soir. J'ai des amis à la maison.","На сегодня. У меня будут друзья."],
+  ["m","Alors, celui-ci. Il est bien fait. Est-ce que vous voulez autre chose ?","Тогда вот этот. Он уже зрелый. Что-нибудь ещё сегодня?"],
+  ["f","Un peu de chèvre, peut-être. Mon ami Karim n'aime pas les fromages forts.","Может, немного козьего. Мой друг Карим не любит резкие сыры."],
+  ["m","Goûtez celui-là. Il est très doux.","Попробуйте вот этот. Он очень мягкий."],
+  ["f","Il est délicieux ! J'en prends un.","Восхитительный! Беру один."],
+  ["m","Très bien. Et ne mettez pas le camembert au frigo !","Отлично. И не убирайте камамбер в холодильник!"]
+ ],
+ "tasks":[
+  ["@pick","Где происходит разговор?",null,["В сырной лавке","В ресторане","На кухне у друзей"],"Продавец предлагает сыры и даёт попробовать."],
+  ["@pick","Зачем пришла покупательница?",null,["Купить сыр к вечеру с друзьями","Вернуть испорченный камамбер","Заказать ужин на воскресенье"],"Pour ce soir: у неё гости, j'ai des amis."],
+  ["@tf","Le camembert est pour dimanche.",false,"Она отвечает: pour ce soir."],
+  ["@pick","Que demande le fromager au début ?","Что сначала спрашивает продавец про камамбер?",["pour quand il est","combien il coûte","où elle habite"],"C'est pour quand ? От этого зависит зрелость."],
+  ["@pick","Qui n'aime pas les fromages forts ?","Кто не любит резкие сыры?",["Karim","le fromager","la cliente"],"Имя звучит в словах mon ami Karim."],
+  ["@listen","Ne mettez pas le camembert au frigo !","Что советует продавец?",["Не класть сыр в холодильник","Не есть сыр на ночь","Не резать сыр заранее"],"Frigo — холодильник, ne … pas — запрет."],
+  ["pairs",[["le fromager","продавец сыра"],["bien fait","зрелый"],["doux","мягкий на вкус"],["fort","резкий"],["goûter","пробовать"]]],
+  ["gap","Vous voulez {goûter} ce chèvre ? Il est très {doux}.","Хотите попробовать этот козий? Он очень мягкий.",["goûtez","douce"],"После voulez — инфинитив; chèvre-сыр мужского рода."],
+  ["build","J'en prends un pour ce soir.","Возьму один на вечер.",["y","cette"],"En заменяет название товара."],
+  ["dict","Qu'est-ce qu'il vous faut ?","Что вам нужно?","Faut — от falloir."],
+  ["fix","Je voudrais un peu du chèvre.","du","de","Мне немного козьего сыра.","После un peu — только de."]
+ ]},
+{"id":"a2-18-04","type":"words","goal":"Понять и объяснить рецепт",
+ "new":[
+  ["word","éplucher","чистить от кожуры","J'épluche les pommes de terre.","Я чищу картошку.","couteau"],
+  ["word","couper","резать","Coupez l'oignon en petits morceaux.","Нарежьте лук мелкими кусочками."],
+  ["word","mélanger","перемешивать","Mélangez la farine et le sucre.","Смешайте муку и сахар.","cuillere"],
+  ["word","ajouter","добавлять","J'ajoute un peu de sel.","Добавляю немного соли."],
+  ["word","verser","наливать, высыпать","Versez le lait doucement.","Наливайте молоко потихоньку.","lait"],
+  ["word","faire cuire","готовить на огне, печь","Faites cuire dix minutes.","Готовьте десять минут."],
+  ["word","la poêle","сковорода","La poêle est chaude.","Сковорода горячая."],
+  ["word","la casserole","кастрюля","L'eau bout dans la casserole.","Вода кипит в кастрюле."]
+ ],
+ "tasks":[
+  ["pairs",[["éplucher","чистить"],["couper","резать"],["mélanger","перемешивать"],["ajouter","добавлять"],["verser","наливать"]]],
+  ["pick","Avant de manger une banane, on l'___ .","Что делают с бананом перед едой?",["épluche","verse","mélange"],"Кожуру снимают — éplucher."],
+  ["pick","Pour faire des crêpes, il faut une ___ .","Для блинов нужна…",["poêle","casserole","botte"],"Блины жарят на сковороде."],
+  ["listen","Ajoutez le sel à la fin.","Когда солить?",["В конце","В начале","Не солить вовсе"],"À la fin — в конце."],
+  ["order",["J'épluche les carottes.","Je les coupe en morceaux.","Je les mets dans la casserole.","Je les fais cuire.","Je les mange."],"Почистить, нарезать, положить, сварить, съесть."],
+  ["img","cuisine: paul cuisine, 3 oeuf droite paul, lait droite oeuf","Что на картинке?",["Paul cuisine avec des œufs et du lait.","Paul mange une soupe avec du pain.","Paul dort à côté d'une assiette vide."],"Cuisiner — готовить; рядом œufs и lait."],
+  ["gap","{Versez} le lait, puis {mélangez} bien.","Налейте молоко и хорошо перемешайте.",["Épluchez","Coupez"],"Молоко не чистят и не режут."],
+  ["build","Faites cuire la soupe vingt minutes.","Варите суп двадцать минут.",["depuis","à"],"Faire cuire — два глагола вместе."],
+  ["tf","« Une casserole » — это сковорода для блинов.",false,"Casserole — кастрюля; сковорода — la poêle."],
+  ["fix","La soupe cuisine dans la casserole.","cuisine","cuit","Суп варится в кастрюле.","Cuisiner — делает повар; еда сама cuit."],
+  ["dict","Coupez le pain en tranches.","Нарежьте хлеб ломтиками.","En tranches — на ломтики."],
+  ["tr","Я добавляю немного сахара.",["J'ajoute un peu de sucre.","J'ajoute un petit peu de sucre."],"Ajouter — добавить; un peu de."]
+ ]},
+{"id":"a2-18-05","type":"grammar","goal":"Сказать, чего больше и меньше",
+ "new":[
+  ["rule","Plus de, moins de, autant de","С существительными всегда de без артикля. Сравнение продолжают словом que.",[["plus de beurre","больше масла"],["moins de sel","меньше соли"],["autant de sucre que de farine","столько же сахара, сколько муки"],["plus de légumes qu'avant","больше овощей, чем раньше"]]],
+  ["rule","Trop de, assez de","Trop de — слишком много, assez de — достаточно.",[["trop de poivre","слишком много перца"],["assez d'eau","достаточно воды"],["pas assez de temps","мало времени"]]]
+ ],
+ "tasks":[
+  ["pick","La soupe de Hugo pique les yeux : il y a ___ poivre.","От супа Юго щиплет глаза: там слишком много перца.",["trop de","moins de","assez du"],"Избыток — trop de."],
+  ["gap","Mets {moins} de sel et {plus} de tomates, c'est meilleur.","Клади меньше соли и больше помидоров — так вкуснее.",["très","beaucoup"],"С de сочетаются moins и plus."],
+  ["pick","Trois œufs pour toi, trois pour moi : tu as ___ œufs que moi.","У нас поровну яиц.",["autant d'","plus d'","moins d'"],"Поровну — autant; перед гласной d'."],
+  ["pick","Paul mange ___ pain que Karim : deux baguettes contre une.","Поль ест больше хлеба, чем Карим.",["plus de","moins de","autant de"],"Две против одной — plus de."],
+  ["fix","Il y a trop du beurre dans ce gâteau.","du","de","В этом пироге слишком много масла.","После trop — de без артикля."],
+  ["listen","Il n'y a pas assez de sucre.","Что не так?",["Сахара маловато","Сахара слишком много","Сахара совсем нет"],"Pas assez — недостаточно."],
+  ["build","Je voudrais moins de crème que toi.","Мне бы сливок меньше, чем тебе.",["la","plus"],"Moins de … que — меньше, чем."],
+  ["pairs",[["plus de","больше"],["moins de","меньше"],["autant de","столько же"],["trop de","слишком много"],["assez de","достаточно"]]],
+  ["tf","Фраза « autant de lait que d'eau » значит «поровну молока и воды».",true,"Autant … que — одинаковое количество."],
+  ["tr","У меня мало времени, чтобы готовить.",["Je n'ai pas assez de temps pour cuisiner.","J'ai peu de temps pour cuisiner.","Je n'ai pas beaucoup de temps pour cuisiner."],"Peu de или pas assez de + существительное."],
+  ["img","cuisine: 3 tomate, 1 carotte droite tomate","Что на картинке?",["Il y a moins de carottes que de tomates.","Il y a plus de carottes que de tomates.","Il y a autant de carottes que de tomates."],"Морковка одна, помидоров три."],
+  ["dict","Plus d'amour et moins de sel.","Больше любви и меньше соли.","D'amour: перед гласной de сокращается."]
+ ]},
+{"id":"a2-18-06","type":"grammar","goal":"Давать советы с местоимениями",
+ "new":[
+  ["rule","Повелительное: местоимение после глагола","В утвердительном совете le, la, les идут после глагола через дефис.",[["Goûtez la sauce. Goûtez-la.","Попробуйте её."],["Salez-la.","Посолите её."],["Servez-les chauds.","Подавайте их горячими."],["Donne-moi la cuillère.","Дай мне ложку."]]],
+  ["rule","Запрет: местоимение перед глаголом","В отрицании всё возвращается на обычное место.",[["Ne la goûtez pas.","Не пробуйте её."],["Ne les coupez pas.","Не режьте их."],["Ne me regarde pas.","Не смотри на меня."]]]
+ ],
+ "tasks":[
+  ["pick","La sauce est prête ? ___ .","Соус готов? Попробуйте его.",["Goûtez-la","La goûtez","Goûtez-le"],"Sauce женского рода; местоимение после глагола."],
+  ["pick","Les crêpes sont trop chaudes : ___ tout de suite !","Блины горячие: не ешьте их сразу!",["ne les mangez pas","ne mangez-les pas","ne la mangez pas"],"В запрете les стоит перед глаголом."],
+  ["gap","Ce gâteau, coupez-{le}. Ces fraises, lavez-{les}.","Торт порежьте, клубнику помойте.",["la","lui"],"Gâteau — он (le), fraises — много (les)."],
+  ["fix","La soupe est fade : salez-le un peu.","salez-le","salez-la","Суп пресный: подсолите его.","La soupe — женский род: la."],
+  ["listen","Ne la mettez pas au four !","Что велят?",["Не ставить в духовку","Поставить в духовку","Достать из духовки"],"Ne … pas — запрет."],
+  ["build","Passe-moi le sel, s'il te plaît.","Передай мне соль, пожалуйста.",["me","je"],"После глагола me превращается в moi."],
+  ["conj","servir","impératif",[["(tu)","sers"],["(nous)","servons"],["(vous)","servez"]],"Повелительное берётся из настоящего без подлежащего."],
+  ["pairs",[["salez-la","посолите её"],["ne la salez pas","не солите её"],["servez-les","подавайте их"],["donne-moi","дай мне"],["regarde-le","посмотри на него"]]],
+  ["tr","Эти яблоки? Почистите их.",["Ces pommes ? Épluchez-les.","Les pommes ? Épluchez-les.","Ces pommes ? Épluche-les."],"Утвердительная форма: глагол-les."],
+  ["tf","Фраза « Ne goûtez-la pas » правильная.",false,"В отрицании: Ne la goûtez pas."],
+  ["order",["Lavez les tomates.","Coupez-les en deux.","Mettez-les dans la poêle.","Servez-les avec du pain."],"Помыть, нарезать, на сковороду, подать."],
+  ["dict","Goûtez-la avant de la servir.","Попробуйте, прежде чем подавать.","С инфинитивом la стоит перед ним: de la servir."]
+ ]},
+{"id":"a2-18-07","type":"video","goal":"Проследить путь от муки до корочки",
+ "yt":{"id":"WAuJcdSN0Eg","title":"Découvrez de A à Z, comment est produite votre baguette de pain 100% locale et artisanale.","author":"Val de Gascogne","hint":"Кооператив из Гаскони показывает всю цепочку: blé → farine → pain. Багет называется Petit Bonheur. Следите, что происходит на каждом этапе."},
+ "new":[
+  ["word","le blé","пшеница","Le blé pousse dans les champs.","Пшеница растёт в полях."],
+  ["word","la farine","мука","Il me faut de la farine.","Мне нужна мука."],
+  ["word","la pâte","тесто","La pâte est prête.","Тесто готово."],
+  ["word","le four","печь, духовка","Le four est très chaud.","Печь очень горячая."],
+  ["word","la croûte","корочка","J'aime la croûte dorée.","Я люблю золотистую корочку."]
+ ],
+ "tasks":[
+  ["@order",["le blé","la farine","le pain"],"Сначала зерно, потом мука, и только потом хлеб."],
+  ["@pick","Comment s'appelle la baguette de la vidéo ?","Как называется багет из ролика?",["Petit Bonheur","Petit Matin","Grand Soleil"],"Название означает «маленькое счастье»."],
+  ["@tf","По замыслу производителей, этот багет местный и ремесленный.",true,"« Locale et artisanale » — местный и сделанный по-ремесленному."],
+  ["pairs",[["pétrir","месить"],["reposer","отдыхать, расстаиваться"],["façonner","придавать форму"],["cuire","печь"],["le levain","закваска"]]],
+  ["gap","Versez la farine, ajoutez {de l'}eau et un peu {de} sel.","Насыпьте муку, добавьте воды и немного соли.",["du","des"],"Eau — «de l'»; после un peu всегда de."],
+  ["pick","La baguette sort du four. ___ chaude !","Багет только из печи. Ешьте его горячим!",["Mangez-la","Mangez-le","Mangez-lui"],"Baguette женского рода, прямое дополнение — la."],
+  ["conj","pétrir","présent",[["je","pétris"],["tu","pétris"],["il / elle","pétrit"],["nous","pétrissons"]],"Как finir : во множественном появляется -iss-."],
+  ["fix","Il faut beaucoup des œufs pour la brioche.","des","d'","Для бриоши нужно много яиц.","После beaucoup стоит de без артикля, перед гласной — d'."],
+  ["listen","Laissez reposer la pâte pendant une heure.","Что нужно сделать?",["Дать тесту час отдохнуть","Месить тесто целый час","Выпекать тесто один час"],"Reposer — отдыхать; тесто в это время поднимается."],
+  ["build","Mettez-la dans un four très chaud.","Поставьте его в очень горячую печь.",["le","à"],"La — это la baguette; «в печь» — dans un four."],
+  ["tr","В этом хлебе меньше соли.",["Il y a moins de sel dans ce pain.","Ce pain a moins de sel.","Ce pain contient moins de sel.","Dans ce pain, il y a moins de sel."],"Moins de + существительное без артикля."],
+  ["dict","La croûte est dorée et la mie est douce.","Корочка золотистая, а мякиш нежный.","Dorée — с -e: croûte женского рода."]
+ ]},
+{"id":"a2-18-08","type":"read","goal":"Узнать легенду о тарт-татене",
+ "new":[
+  ["word","la légende","легенда","C'est une jolie légende.","Это милая легенда."],
+  ["word","à l'envers","вверх дном, наоборот","Ton pull est à l'envers.","У тебя свитер наизнанку.","pull"],
+  ["word","renverser","переворачивать, опрокидывать","J'ai renversé mon café.","Мой кофе опрокинут.","tasse"],
+  ["word","raconter","рассказывать","Odette raconte une histoire.","Одетт рассказывает историю."],
+  ["word","brûler","гореть, подгорать","Attention, ça brûle !","Осторожно, горит!"]
+ ],
+ "text":{"title":"La tarte à l'envers : une légende","lines":[
+  ["Ce soir, au petit café, Odette raconte une légende très connue en France.","Сегодня вечером в кафе Одетт рассказывает известную во Франции легенду."],
+  ["Dans la petite ville de Lamotte-Beuvron, les sœurs Tatin avaient un hôtel.","В городке Ламот-Бёврон у сестёр Татен была гостиница."],
+  ["On raconte qu'un jour de chasse, la salle était pleine de clients très affamés.","Рассказывают, что однажды в охотничий день зал был полон очень голодных гостей."],
+  ["Une des sœurs voulait faire une tarte aux pommes.","Одна из сестёр хотела испечь яблочный пирог."],
+  ["Mais elle était pressée. Elle a mis les pommes au four sans la pâte !","Но она спешила и поставила яблоки в печь без теста!"],
+  ["Quand les pommes ont commencé à brûler, elle a posé la pâte dessus.","Когда яблоки начали подгорать, она положила тесто сверху."],
+  ["Après la cuisson, elle a renversé toute la tarte sur une grande assiette.","Когда пирог испёкся, она перевернула его на тарелку."],
+  ["Les clients ont adoré. Est-ce que c'est vrai ? Personne ne peut le prouver.","Гости были в восторге. Правда ли это? Доказать никто не может."],
+  ["Louis, lui, a une autre question : « Il en reste ? »","А у Луи другой вопрос: «Ещё осталось?»"]
+ ],"gl":{"chasse":"охота","affamés":"голодные","pressée":"спешила","dessus":"сверху","cuisson":"выпекание","prouver":"доказать"}},
+ "tasks":[
+  ["@pick","De quoi parle Odette ?","О чём рассказывает Одетт?",["de la naissance d'une tarte","d'une chasse très dangereuse","d'un hôtel à vendre"],"Речь о том, как появился пирог."],
+  ["@tf","Odette présente cette histoire comme une légende.",true,"Сказано: une légende, on raconte que…"],
+  ["@order",["Les clients arrivent, affamés.","Les pommes vont au four sans la pâte.","Les pommes commencent à brûler.","La sœur pose la pâte dessus.","Elle renverse la tarte."],"Следите за последовательностью действий в тексте."],
+  ["@pick","Qui avait un hôtel à Lamotte-Beuvron ?","Чья была гостиница?",["les sœurs Tatin","la famille d'Odette","les parents de Louis"],"Вторая строка текста."],
+  ["@pick","D'après la légende, où est la pâte pendant la cuisson ?","Где тесто по легенде во время выпекания?",["sur les pommes","sous les pommes","à côté du four"],"В тексте: la pâte dessus, то есть сверху."],
+  ["@tf","On peut prouver que tout s'est passé comme ça.",false,"Personne ne peut le prouver — это легенда."],
+  ["pairs",[["la légende","легенда"],["à l'envers","вверх дном"],["renverser","переворачивать"],["raconter","рассказывать"],["brûler","подгорать"]]],
+  ["gap","On {raconte} que la sœur a {renversé} la tarte.","Рассказывают, что сестра перевернула пирог.",["raconté","renverser"],"После on — спряжённый глагол, после a — причастие."],
+  ["build","Il n'en reste plus une miette.","Не осталось ни крошки.",["y","des"],"En заменяет «от пирога»."],
+  ["listen","La tarte est à l'envers.","Что с пирогом?",["Он вверх дном","Он подгорел","Он уже съеден"],"À l'envers — наоборот."],
+  ["fix","Elle a mis les pommes au four sans de pâte.","de","la","Она поставила яблоки в печь без теста.","После sans обычно не нужен de: sans la pâte."],
+  ["tr","Есть такая легенда.",["Il y a une légende.","Il y a une légende comme ça.","Il existe une légende."],"«Есть такая…» — il y a + un или une."]
+ ]},
+{"id":"a2-18-09","type":"listen","goal":"Понять советы повара в эфире",
+ "new":[
+  ["word","rater","не получиться, испортить","J'ai raté ma sauce.","У меня не вышел соус."],
+  ["word","des grumeaux","комочки","Il y a des grumeaux dans la pâte.","В тесте комки."],
+  ["word","le feu","огонь","Baissez le feu.","Убавьте огонь."],
+  ["word","le fouet","венчик","Mélangez avec un fouet.","Мешайте венчиком."],
+  ["word","sauver","спасать","On peut sauver ce plat.","Это блюдо можно спасти."]
+ ],
+ "audio":[
+  ["f","Vous écoutez « SOS cuisine », avec Nina. Aujourd'hui, Hugo nous appelle.","Вы слушаете «SOS, кухня» с Ниной. Сегодня нам звонит Юго."],
+  ["m","Nina, au secours ! Ma sauce blanche est pleine de grumeaux et mes invités arrivent dans une heure.","Нина, спасите! Мой белый соус весь в комках, а гости придут через час."],
+  ["f","Pas de panique. Notre chef Paul est avec nous. Paul ?","Без паники. С нами наш шеф Поль. Поль?"],
+  ["m","Hugo, d'abord, baissez le feu. Ensuite, prenez un fouet et mélangez très fort.","Юго, сначала убавьте огонь. Потом возьмите венчик и мешайте изо всех сил."],
+  ["m","Je n'ai pas de fouet !","У меня нет венчика!"],
+  ["m","Alors prenez une fourchette. Ajoutez un peu de lait froid, petit à petit.","Тогда вилку. Добавляйте понемногу холодное молоко."],
+  ["m","Ça marche ! Mais maintenant, elle sent le brûlé.","Получается! Но теперь пахнет горелым."],
+  ["f","Hugo, vous avez vraiment baissé le feu ?","Юго, вы точно убавили огонь?"],
+  ["m","Euh… Je vais commander des pizzas.","Э-э… Закажу-ка я пиццу."]
+ ],
+ "tasks":[
+  ["@pick","Что это за запись?",null,["Кулинарная передача со звонком слушателя","Разговор повара и официанта в ресторане","Реклама службы доставки пиццы"],"Передача и звонок: Hugo nous appelle."],
+  ["@pick","В чём беда Юго?",null,["В соусе комки, а гости уже скоро","Гости пришли, а еды нет","Молоко кончилось, и магазин закрыт"],"Звучат grumeaux и invités dans une heure."],
+  ["@tf","Hugo a un fouet dans sa cuisine.",false,"Он сам говорит: je n'ai pas de fouet."],
+  ["@pick","Que faut-il faire d'abord ?","Что сделать в первую очередь?",["baisser le feu","ajouter du lait","prendre une fourchette"],"Слово d'abord: baissez le feu."],
+  ["@pick","Comment ajouter le lait ?","Как добавлять молоко?",["petit à petit","tout d'un coup","après les pizzas"],"Petit à petit — понемногу."],
+  ["@tf","À la fin, Hugo veut commander des pizzas.",true,"Последняя реплика: je vais commander des pizzas."],
+  ["@listen","Elle sent le brûlé.","Что с соусом?",["Пахнет горелым","Стал слишком жидким","Совсем остыл"],"Brûlé — горелое."],
+  ["pairs",[["rater","не получиться"],["des grumeaux","комочки"],["le feu","огонь"],["le fouet","венчик"],["sauver","спасать"]]],
+  ["gap","{Baissez} le feu et {mélangez} avec un fouet.","Убавьте огонь и мешайте венчиком.",["Baisser","mélanger"],"Совет на «вы»: форма на -ez."],
+  ["build","Ajoutez un peu de lait froid.","Добавьте немного холодного молока.",["du","le"],"После un peu — de без артикля."],
+  ["fix","Je n'ai pas un fouet.","un","de","У меня нет венчика.","После pas вместо un — de."],
+  ["dict","Ma sauce est ratée.","Соус не получился.","Ratée: sauce женского рода, -ée."]
+ ]},
+{"id":"a2-18-10","type":"write","goal":"Записать рецепт по шагам",
+ "new":[
+  ["word","la recette","рецепт","C'est la recette de ma grand-mère.","Это бабушкин рецепт."],
+  ["word","la farine","мука","Il faut deux cents grammes de farine.","Нужно двести граммов муки."],
+  ["word","pour quatre personnes","на четверых","Une soupe pour quatre personnes.","Суп на четверых."],
+  ["word","Bon appétit","приятного аппетита","C'est prêt, bon appétit !","Готово, приятного аппетита!"]
+ ],
+ "compose":{"kind":"fiche","task":"Запишите для друга семейный рецепт: что нужно и что делать по шагам. Добавьте, почему вы это блюдо любите.","min":40,"max":90,"check":[["Продукты",["œufs","farine","lait","sucre","sel","beurre","tomates","pommes"]],["Количество",["de "]],["Действия",["mélangez","ajoutez","coupez","versez","faites","épluchez","mettez"]],["Порядок",["d'abord","ensuite","puis","enfin","à la fin"]],["Мнение",["j'aime","j'adore","c'est"]]],"self":["Указано ли, на сколько человек?","Есть ли «de» без артикля после мер?","Все ли советы в одной форме: на «vous»?","Есть ли слова порядка: d'abord, puis, enfin?"],"model":"Les crêpes de ma grand-mère, pour quatre personnes. Il faut trois œufs, deux cents grammes de farine, un demi-litre de lait et un peu de sel. D'abord, mélangez la farine et les œufs. Ensuite, versez le lait petit à petit. Enfin, faites cuire les crêpes dans une poêle chaude. J'adore cette recette : c'est le goût du dimanche.","modelRu":"Бабушкины блинчики на четверых. Нужно три яйца, двести граммов муки, пол-литра молока и немного соли. Сначала смешайте муку с яйцами. Потом понемногу влейте молоко. Наконец, пеките блинчики на горячей сковороде. Обожаю этот рецепт: это вкус воскресенья."},
+ "tasks":[
+  ["pick","Il faut deux cents grammes ___ farine.","Нужно двести граммов муки.",["de","de la","du"],"После граммов — de без артикля."],
+  ["pairs",[["la recette","рецепт"],["la farine","мука"],["d'abord","сначала"],["ensuite","потом"],["enfin","наконец"]]],
+  ["order",["D'abord, cassez les œufs.","Ajoutez la farine aux œufs et mélangez.","Versez le lait dans cette pâte.","Enfin, faites cuire les crêpes."],"Сначала яйца, к ним мука, в тесто — молоко, потом сковорода."],
+  ["build","C'est une recette pour quatre personnes.","Это рецепт на четверых.",["à","quatrième"],"На сколько человек — pour."],
+  ["gap","{Versez} le lait, puis {faites} cuire les crêpes.","Влейте молоко и пеките блины.",["faisez","Verser"],"От faire на «вы» — faites."],
+  ["fix","Mélangez les œufs, ajouter le sucre et versez le lait.","ajouter","ajoutez","Взбейте яйца, добавьте сахар и влейте молоко.","В одном рецепте форма одна: все глаголы на -ez."],
+  ["listen","Laissez la pâte au frigo une heure.","Что делать с тестом?",["Поставить на час в холодильник","Месить руками целый час","Печь в духовке один час"],"Laisser — оставить, au frigo — в холодильнике."],
+  ["tr","Приятного аппетита, всё готово!",["Bon appétit, tout est prêt !","C'est prêt, bon appétit !","Tout est prêt, bon appétit !"],"Prêt — готов."],
+  ["tf","В рецепте « un demi-litre de lait » — это пол-литра молока.",true,"Demi — половина."],
+  ["pick","Que dit-on avant de commencer à manger ?","Что говорят перед едой?",["Bon appétit !","Bonne nuit !","Bon courage !"],"Appétit — аппетит."],
+  ["dict","C'est la recette de ma mère.","Это мамин рецепт.","Принадлежность — через de."]
+ ]}
+]

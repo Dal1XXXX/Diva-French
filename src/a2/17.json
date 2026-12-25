@@ -1,0 +1,249 @@
+[
+{"id":"a2-n8","type":"words","goal":"Купить билет и найти платформу",
+ "new":[
+  ["word","un aller simple","билет в один конец","Un aller simple pour Dieppe, s'il vous plaît.","Один билет до Дьеппа, пожалуйста.","billet"],
+  ["word","un aller-retour","билет туда и обратно","Je prends un aller-retour.","Я беру туда и обратно."],
+  ["word","le guichet","касса на вокзале","Le guichet est à gauche.","Касса слева."],
+  ["word","la voie","путь (на вокзале)","Le train part voie 3.","Поезд отходит с третьего пути.","train"],
+  ["word","la correspondance","пересадка","Il y a une correspondance à Rouen.","В Руане пересадка."],
+  ["word","le départ","отправление","Le départ est à huit heures.","Отправление в восемь."],
+  ["word","l'arrivée","прибытие","L'arrivée est prévue à midi.","Прибытие по расписанию в полдень."],
+  ["word","complet","мест нет, всё занято","Le train de midi est complet.","На полуденный поезд мест нет."]
+ ],
+ "tasks":[
+  ["pick","Inès va à la mer samedi et rentre dimanche. Elle demande ___ .","Что ей нужно в кассе?",["un aller-retour","un aller simple","une correspondance"],"Туда и обратно — aller-retour."],
+  ["pairs",[["le guichet","касса"],["la voie","путь"],["le départ","отправление"],["l'arrivée","прибытие"],["la correspondance","пересадка"],["complet","мест нет"]]],
+  ["listen","Désolé, le train de neuf heures est complet.","Что говорит кассир?",["Мест на этот поезд нет","Поезд на девять отменён","Поезд опаздывает на час"],"Complet — всё занято."],
+  ["img","gare: ines debout, valise droite ines, train derriere ines","Что на картинке?",["Inès attend avec une valise devant le train.","Inès est assise dans le train avec un sac.","Inès achète un billet au guichet du métro."],"Devant le train — перед поездом; valise — чемодан."],
+  ["gap","Je voudrais un aller {simple} pour Dieppe. Le train part de quelle {voie} ?","Мне один билет в один конец до Дьеппа. С какого пути поезд?",["retour","guichet"],"Aller simple — в одну сторону; voie — путь."],
+  ["fix","Le train part du voie six.","du","de la","Поезд отходит с шестого пути.","Voie женского рода: de la voie."],
+  ["build","Il y a une correspondance à Rouen ?","В Руане есть пересадка?",["en","sont"],"Перед названием города — à."],
+  ["dict","Deux allers-retours, s'il vous plaît.","Два билета туда и обратно, пожалуйста.","Во множественном -s получают обе части."],
+  ["pick","Où est-ce qu'on achète son billet ?","Где покупают билет?",["Au guichet","Sur la voie","Dans la valise"],"Guichet — окошко кассы."],
+  ["order",["Inès arrive à la gare.","Elle achète son billet au guichet.","Elle cherche sa voie.","Elle monte dans le train.","Elle arrive à la mer."],"Вокзал, касса, платформа, поезд, море."],
+  ["tr","Когда отправление?",["Le départ est à quelle heure ?","À quelle heure est le départ ?","Quand est le départ ?","C'est quand, le départ ?"],"Départ — отправление; о времени спрашивают à quelle heure."],
+  ["tf","« Un aller simple » — это билет туда и обратно.",false,"Simple — только в одну сторону."],
+  ["listen","Changez à Rouen.","Что нужно сделать?",["Пересесть в Руане","Купить билет в Руане","Переночевать в Руане"],"Changer в поезде — делать пересадку."]
+ ]},
+{"id":"a2-n7","type":"grammar","goal":"Рассказать о планах поездки",
+ "new":[
+  ["rule","Futur simple","К инфинитиву прибавляют -ai, -as, -a, -ons, -ez, -ont. У глаголов на -re конечная e выпадает.",[["je partirai","я уеду"],["tu dormiras","ты будешь спать"],["elle arrivera","она приедет"],["nous prendrons","мы возьмём"],["vous visiterez","вы посетите"],["ils mangeront","они поедят"]]],
+  ["rule","Особые основы","Окончания те же, а основы нужно запомнить.",[["être → je serai","буду"],["avoir → j'aurai","у меня будет"],["aller → j'irai","пойду, поеду"],["faire → je ferai","сделаю"],["voir → je verrai","увижу"]]]
+ ],
+ "tasks":[
+  ["conj","partir","futur simple",[["je","partirai"],["tu","partiras"],["il / elle","partira"],["nous","partirons"],["vous","partirez"],["ils / elles","partiront"]],"Инфинитив целиком + окончание."],
+  ["pick","Demain, nous ___ le train de sept heures.","Завтра мы сядем на семичасовой поезд.",["prendrons","prenions","avons pris"],"Будущее: prendr- + -ons."],
+  ["pick","À la mer, Louis ___ des mouettes.","У моря Луи увидит чаек.",["verra","voira","vera"],"У voir особая основа verr- с двумя r."],
+  ["gap","Samedi, j'{irai} à Étretat et je {ferai} des photos.","В субботу поеду в Этрета и пофотографирую.",["allerai","fairai"],"Особые основы: aller → ir-, faire → fer-."],
+  ["listen","Vous serez là à midi ?","О чём спрашивают?",["Будете ли вы к полудню","Были ли вы там в полдень","Уходите ли вы в полдень"],"Serez — будущее от être."],
+  ["fix","Demain, il faira beau sur la côte.","faira","fera","Завтра на побережье будет хорошая погода.","Faire в будущем — fer-."],
+  ["build","Nous dormirons dans un petit hôtel.","Мы переночуем в маленькой гостинице.",["dormons","à"],"Инфинитив dormir + окончание -ons."],
+  ["pairs",[["je serai","я буду"],["j'aurai","у меня будет"],["j'irai","я поеду"],["je ferai","я сделаю"],["je verrai","я увижу"]]],
+  ["tf","Форма « nous prenderons » правильная.",false,"У prendre выпадает e: prendrons."],
+  ["order",["Ce soir, je préparerai ma valise.","Demain matin, je partirai tôt.","À midi, j'arriverai à la mer.","Le soir, je dormirai comme un bébé."],"Вечер накануне, утро, полдень, вечер."],
+  ["tr","Я позвоню тебе завтра.",["Je t'appellerai demain.","Demain, je t'appellerai.","Je te téléphonerai demain.","Demain, je te téléphonerai."],"Местоимение te встаёт перед глаголом."],
+  ["pick","Quand ___ -vous de vacances ?","Когда вы вернётесь из отпуска?",["rentrerez","rentrerai","rentreront"],"С vous окончание -ez."],
+  ["dict","Nous partirons très tôt.","Мы выедем очень рано.","Partirons: в середине слышно r."]
+ ]},
+{"id":"a2-17-03","type":"listen","goal":"Уловить главное в объявлениях",
+ "new":[
+  ["word","en provenance de","прибывающий из","Le train en provenance de Caen arrive.","Прибывает поезд из Кана.","train"],
+  ["word","à destination de","следующий до","Le train à destination du Havre part.","Отправляется поезд до Гавра."],
+  ["word","le retard","опоздание","Le train a vingt minutes de retard.","Поезд опаздывает на двадцать минут.","horloge"],
+  ["word","la voiture","вагон (а ещё машина)","Vous êtes dans la voiture cinq.","Вы в пятом вагоне."],
+  ["word","s'éloigner","отойти подальше","Éloignez-vous de la bordure du quai.","Отойдите от края платформы."]
+ ],
+ "audio":[
+  ["f","Votre attention, s'il vous plaît. Le train à destination de Dieppe partira de la voie sept.","Внимание. Поезд до Дьеппа отправится с седьмого пути."],
+  ["f","Départ prévu à dix heures douze. La voiture-bar se trouve au milieu du train.","Отправление в десять двенадцать. Вагон-бар — в середине состава."],
+  ["m","Le train en provenance de Rouen a un retard de quinze minutes. Nous vous prions de nous excuser.","Поезд из Руана опаздывает на пятнадцать минут. Приносим извинения."],
+  ["m","Les voyageurs pour la ville de Caen doivent changer à Rouen.","Пассажирам до Кана нужно пересесть в Руане."],
+  ["f","Une petite fille attend son grand-père à l'accueil, près du guichet numéro deux.","Маленькая девочка ждёт дедушку у стойки информации, возле кассы номер два."],
+  ["m","Départ imminent, voie sept. Éloignez-vous des portes, s'il vous plaît.","Отправление через мгновение, седьмой путь. Отойдите от дверей, пожалуйста."]
+ ],
+ "tasks":[
+  ["@pick","Где это звучит?",null,["На вокзале","В аэропорту","На автобусной остановке"],"Voie, train, quai — вокзальные слова."],
+  ["@pick","Что это такое?",null,["Несколько объявлений для пассажиров","Разговор пассажира с кассиром","Прогноз погоды по радио"],"Голоса обращаются ко всем: Votre attention."],
+  ["@tf","Le train de Rouen est à l'heure.",false,"У него retard de quinze minutes."],
+  ["@pick","De quelle voie part le train de Dieppe ?","С какого пути поезд до Дьеппа?",["de la voie 7","de la voie 2","de la voie 15"],"Дважды звучит voie sept."],
+  ["@pick","Кто ждёт у стойки информации?",null,["Маленькая девочка","Пожилой мужчина","Контролёр поезда"],"В объявлении: une petite fille — девочка."],
+  ["@listen","La voiture-bar se trouve au milieu du train.","Где вагон-бар?",["В середине поезда","В начале поезда","В конце поезда"],"Au milieu — посередине."],
+  ["pairs",[["à destination de","следующий до"],["en provenance de","прибывающий из"],["le retard","опоздание"],["la voiture","вагон"],["imminent","вот-вот"]]],
+  ["gap","Le train en {provenance} de Caen a dix minutes de {retard}.","Поезд из Кана опаздывает на десять минут.",["destination","départ"],"Откуда — provenance, опоздание — retard."],
+  ["dict","Le train partira voie sept.","Поезд отправится с седьмого пути.","Partira — будущее время."],
+  ["pick","« Éloignez-vous des portes » veut dire :","«Éloignez-vous des portes» значит:",["Отойдите от дверей","Закройте двери","Проходите в двери"],"Loin — далеко; s'éloigner — отойти."],
+  ["fix","Le train a quinze minutes en retard.","en","de","Поезд опаздывает на пятнадцать минут.","«Опаздывать на…» — avoir … de retard."]
+ ]},
+{"id":"a2-17-04","type":"words","goal":"Описать море и берег",
+ "new":[
+  ["word","le phare","маяк","Le phare est blanc et rouge.","Маяк бело-красный."],
+  ["word","la falaise","скала над морем, обрыв","On marche en haut de la falaise.","Мы идём по верху обрыва."],
+  ["word","la marée","прилив и отлив","La marée monte vite.","Вода быстро прибывает."],
+  ["word","la vague","волна","Les vagues sont grandes aujourd'hui.","Сегодня большие волны."],
+  ["word","la plage","пляж","La plage est presque vide.","Пляж почти пуст."],
+  ["word","le galet","галька, круглый камень","Louis ramasse des galets.","Луи собирает гальку."],
+  ["word","la mouette","чайка","Une mouette regarde mon sandwich.","Чайка смотрит на мой бутерброд.","oiseau"],
+  ["word","le port","порт, гавань","Les bateaux dorment dans le port.","Лодки спят в гавани.","bateau"]
+ ],
+ "tasks":[
+  ["pairs",[["le phare","маяк"],["la falaise","обрыв"],["la vague","волна"],["le galet","галька"],["la mouette","чайка"],["le port","гавань"]]],
+  ["img","plage: louis court, 2 oiseau, bateau derriere louis","Что на картинке?",["Louis court sur la plage près des mouettes.","Louis dort sur la plage avec un chien.","Louis nage dans le port près d'un phare."],"Court — бежит; на картинке две птицы и лодка."],
+  ["pick","La nuit, le ___ montre le chemin aux bateaux.","Ночью он показывает путь кораблям.",["phare","galet","port"],"Свет ночью даёт маяк."],
+  ["listen","La marée descend, on peut ramasser des coquillages.","Что происходит с водой?",["Она отходит","Она прибывает","Начинается шторм"],"Descend — опускается: отлив."],
+  ["gap","Les {vagues} sont fortes et une {mouette} crie.","Волны сильные, и кричит чайка.",["galets","phare"],"Vagues — во множественном, mouette — женского рода."],
+  ["pick","Sur la plage d'Étretat, il n'y a pas de sable, il y a des ___ .","На пляже Этрета не песок, а…",["galets","mouettes","vagues"],"Галька — galets."],
+  ["build","La mer est calme ce matin.","Сегодня утром море спокойное.",["calmes","le"],"Mer во французском женского рода: la mer."],
+  ["fix","Le mer est très belle ici.","Le","La","Море здесь очень красивое.","La mer — женский род, хоть по-русски и «оно»."],
+  ["dict","Le phare est sur la falaise.","Маяк стоит на обрыве.","Phare пишется через ph."],
+  ["order",["La marée est basse, Louis joue sur le sable.","L'eau commence à monter.","Les vagues arrivent près de son sac.","Louis prend son sac et court."],"Вода поднимается всё выше."],
+  ["tr","Мы гуляем по пляжу.",["On se promène sur la plage.","Nous nous promenons sur la plage.","On marche sur la plage.","Nous marchons sur la plage."],"Гулять по пляжу — sur la plage."],
+  ["tf","« La marée monte » значит, что вода прибывает.",true,"Monter — подниматься."]
+ ]},
+{"id":"a2-17-05","type":"grammar","goal":"Сказать, где это на карте",
+ "new":[
+  ["rule","en, au, à + место","En — перед регионами женского рода (и перед гласной), au — перед мужскими, à — перед городами.",[["en Normandie","в Нормандии"],["en Bretagne","в Бретани"],["en Alsace","в Эльзасе"],["au Pays basque","в Стране Басков"],["à Nice","в Ницце"]]],
+  ["rule","Стороны света","Dans le Nord, dans le Sud — о части страны. Au bord de — у кромки воды.",[["dans le Sud","на юге"],["dans l'Ouest","на западе"],["au bord de la mer","у моря"],["au bord de la Seine","на берегу Сены"]]]
+ ],
+ "tasks":[
+  ["pick","Paul a une cousine ___ Normandie.","У Поля двоюродная сестра в Нормандии.",["en","à","au"],"Normandie женского рода — en."],
+  ["pick","Cet été, Nina enregistre son podcast ___ Nice.","Этим летом Нина записывает подкаст в Ницце.",["à","en","au"],"Город — à."],
+  ["gap","Il fait chaud {dans} le Sud, mais à Lille, {dans} le Nord, il pleut.","На юге жарко, а на севере, в Лилле, дождь.",["en","au"],"Перед le Sud и le Nord нужно dans."],
+  ["pick","Karim passe une semaine ___ Pays basque.","Карим неделю в Стране Басков.",["au","en","à la"],"Pays — мужской род: au."],
+  ["pairs",[["en Bretagne","в Бретани"],["dans l'Est","на востоке"],["au bord de la mer","у моря"],["dans l'Ouest","на западе"],["à Marseille","в Марселе"]]],
+  ["fix","Nous avons une maison à Bretagne.","à","en","У нас дом в Бретани.","Бретань — регион, не город: en."],
+  ["build","Dieppe est au bord de la mer.","Дьепп стоит у моря.",["en","sur"],"Au bord de — на берегу."],
+  ["tf","Правильно сказать « en Nice ».",false,"Ницца — город: à Nice."],
+  ["listen","Mes parents habitent dans le Sud.","Где живут родители?",["На юге","На севере","В пригороде"],"Le Sud — юг."],
+  ["tr","Летом я еду в Нормандию.",["En été, je vais en Normandie.","L'été, je vais en Normandie.","Cet été, je vais en Normandie.","Je vais en Normandie en été."],"«В Нормандию» и «в Нормандии» — одинаково en."],
+  ["order",["On part de Paris.","On passe par Rouen.","On arrive à Dieppe.","On court vers la plage."],"Отъезд, по пути, прибытие, бегом к морю."],
+  ["dict","Ma tante habite en Alsace.","Моя тётя живёт в Эльзасе.","En Alsace: n связывается с гласной."]
+ ]},
+{"id":"a2-17-06","type":"grammar","goal":"Сказать, чья вещь, одним словом",
+ "new":[
+  ["rule","Le mien, le tien, le sien","Заменяют «мой + существительное». Род и число — по вещи, артикль обязателен.",[["mon sac → le mien","мой"],["ma valise → la mienne","моя"],["mes billets → les miens","мои"],["ta clé → la tienne","твоя"],["son chapeau → le sien","его, её"]]],
+  ["rule","Le nôtre, le vôtre, le leur","Для многих владельцев и вежливого «вы». В nôtre и vôtre пишется ô.",[["notre train → le nôtre","наш"],["votre place → la vôtre","ваша"],["leurs sacs → les leurs","их"]]]
+ ],
+ "tasks":[
+  ["pick","Cette valise est à moi. C'est ___ .","Этот чемодан мой.",["la mienne","le mien","ma mienne"],"Valise женского рода: la mienne."],
+  ["pick","Vos billets sont là ? Parce que ___ sont dans ma poche.","Ваши билеты тут? Мои — в кармане.",["les miens","les miennes","le mien"],"Billets — мужской род, много: les miens."],
+  ["pairs",[["le mien","мой"],["la tienne","твоя"],["les siens","его, её (много)"],["le nôtre","наш"],["la vôtre","ваша"]]],
+  ["gap","Mon sac est bleu, {le tien} est rouge. Ma clé est là, où est {la tienne} ?","Моя сумка синяя, твоя красная. Мой ключ тут, а где твой?",["les tiens","le mienne"],"Sac — он, clé — она."],
+  ["listen","Pardon, ce n'est pas votre place, c'est la nôtre.","Что говорят пассажиру?",["Это наше место","Это ваше место","Место свободно"],"La nôtre — наша."],
+  ["fix","Ton parapluie est noir, et la mien est jaune.","la","le","Твой зонт чёрный, мой жёлтый.","Parapluie мужского рода: le mien."],
+  ["build","Ce n'est pas mon sac, c'est le sien.","Это не моя сумка, это его.",["son","la"],"Sac — мужской род: le sien."],
+  ["tf","В « le vôtre » над o ставится значок ^.",true,"Vôtre с ô — местоимение, votre — перед существительным."],
+  ["order",["Hugo prend une guitare dans le train.","Une dame dit : « C'est la mienne ! »","Hugo regarde sous son siège.","Il trouve la sienne et rit."],"Перепутал, выяснил, нашёл свою."],
+  ["img","metro: hugo debout, guitare droite hugo, femme surpris","Что на картинке?",["La femme regarde : cette guitare est-elle la sienne ?","La femme dort, et Hugo cherche sa valise.","Hugo chante avec son micro dans la cuisine."],"Гитара стоит рядом с Юго, женщина удивлена."],
+  ["tr","Это мои ключи, а это твои.",["Ce sont mes clés, et ce sont les tiennes.","Ça, ce sont mes clés, et ça, ce sont les tiennes.","Voici mes clés et voici les tiennes.","C'est mes clés et ça, c'est les tiennes."],"Clé женского рода: les tiennes."],
+  ["dict","La mienne est plus lourde.","Мой тяжелее.","Mienne: двойное n."]
+ ]},
+{"id":"a2-17-07","type":"video","goal":"Увидеть, как море окружает остров",
+ "yt":{"id":"oh88PbMydGk","title":"Grandes Marées : le Mont-Saint-Michel redevient une île","author":"Normandie Tourisme","hint":"Прочитайте перед роликом: « Après dix ans de travaux, le Mont et sa baie retrouvent leur vraie nature. Quand le coefficient de marée dépasse 110, le Mont redevient une île pour quelques heures. »"},
+ "new":[
+  ["word","la marée","прилив и отлив","La marée monte vite ici.","Прилив здесь поднимается быстро."],
+  ["word","une île","остров","Nous passons une journée sur l'île.","Мы проводим день на острове."],
+  ["word","la baie","залив, бухта","La baie est très grande.","Залив очень большой."],
+  ["word","redevenir","снова становиться","La mer redevient calme.","Море снова становится спокойным."],
+  ["word","dépasser","превышать","Le train dépasse cette vitesse.","Поезд превышает эту скорость."]
+ ],
+ "tasks":[
+  ["@pick","Pendant les grandes marées, le Mont redevient…","Чем снова становится Мон во время больших приливов?",["une île","un port","un phare"],"Ответ есть в самом названии ролика."],
+  ["@tf","Гора остаётся островом всю неделю.",false,"« Pour quelques heures » — всего на несколько часов."],
+  ["@pick","Quel coefficient de marée faut-il dépasser ?","Какой коэффициент прилива нужно превысить?",["110","10","210"],"Cent dix. Чем больше коэффициент, тем сильнее прилив."],
+  ["@pick","Combien de temps ont duré les travaux autour du Mont ?","Сколько длились работы вокруг горы?",["dix ans","deux ans","cent ans"],"Найдите число перед « de travaux »."],
+  ["pairs",[["la marée haute","полная вода"],["la marée basse","отлив, малая вода"],["le sable","песок"],["une passerelle","пешеходный мост"],["une falaise","скала над морем"]]],
+  ["gap","Quand la mer {monte}, l'eau entoure le Mont ; quand elle {descend}, on voit le sable.","Когда море поднимается, вода окружает Мон-Сен-Мишель; когда отступает, виден песок.",["dort","ferme"],"Monter — подниматься, descendre — опускаться."],
+  ["conj","voir","futur simple",[["je","verrai"],["tu","verras"],["nous","verrons"],["ils / elles","verront"]],"У voir особая основа verr- с двумя r."],
+  ["fix","Demain, nous irons à Normandie.","à","en","Завтра мы поедем в Нормандию.","Регионы женского рода требуют en."],
+  ["listen","La marée sera haute à dix-neuf heures.","Что будет в 19:00?",["Полная вода","Отлив","Закрытие моста"],"Haute — высокая : море поднимется к этому часу."],
+  ["build","Nous attendrons la marée sur les remparts.","Мы подождём прилива на крепостных стенах.",["attendons","dans"],"Будущее время : attendr- + -ons."],
+  ["tr","Вечером гора снова станет островом.",["Ce soir, le Mont redeviendra une île.","Le soir, le Mont redeviendra une île.","Ce soir, le mont redeviendra une île.","Le Mont redeviendra une île ce soir."],"Redevenir в будущем : redeviendra, как viendra."],
+  ["order",["La mer est loin, on voit le sable.","La mer commence à monter.","L'eau entoure le Mont.","La mer redescend et le sable revient."],"Цикл прилива : далеко, ближе, вокруг горы, снова уходит."]
+ ]},
+{"id":"a2-17-08","type":"read","goal":"Узнать, откуда имена улиц Маре",
+ "new":[
+  ["word","le roi","король","Le roi Henri IV aimait les grands projets.","Король Генрих IV любил большие замыслы."],
+  ["word","rêver de","мечтать о","Je rêve de voyager.","Я мечтаю путешествовать."],
+  ["word","une province","провинция, область старой Франции","La Bretagne est une ancienne province.","Бретань — историческая провинция."],
+  ["word","porter le nom de","носить имя","Cette rue porte le nom d'une région.","Эта улица названа в честь области."]
+ ],
+ "text":{"title":"Le tour de France à pied","lines":[
+  ["Pas de train, pas de valise : aujourd'hui, Nina fait le tour de France en dix minutes.","Без поезда и чемодана: сегодня Нина объезжает Францию за десять минут."],
+  ["Elle part de la rue de Bretagne, près du marché. Là, elle achète une crêpe.","Она стартует с улицы Бретани, возле рынка. Там покупает блинчик."],
+  ["Puis elle tourne dans la rue de Saintonge et elle arrive rue de Poitou.","Потом сворачивает на улицу Сентонж и выходит на улицу Пуату."],
+  ["Un peu plus loin, voici la rue de Normandie. Il n'y a pas de vaches, mais il pleut.","Чуть дальше — улица Нормандии. Коров нет, зато идёт дождь."],
+  ["Pourquoi tous ces noms ? Le roi Henri IV rêvait d'une grande place de France.","Откуда все эти названия? Король Генрих IV мечтал о большой площади Франции."],
+  ["Les rues autour de la place devaient porter les noms des provinces.","Улицы вокруг площади должны были носить имена провинций."],
+  ["La place n'a jamais été construite, mais beaucoup de noms sont restés.","Площадь так и не построили, но многие названия остались."],
+  ["Nina rentre au café, fatiguée et heureuse. Elle dit à Colette : « J'ai vu toute la France ! »","Нина возвращается в кафе усталая и довольная и говорит Колетт: «Я видела всю Францию!»"],
+  ["Colette ouvre un œil et se rendort.","Колетт открывает один глаз и засыпает снова."]
+ ],"gl":{"loin":"далеко","devaient":"должны были","construite":"построена","se rendort":"снова засыпает","vaches":"коровы"}},
+ "tasks":[
+  ["@pick","De quoi parle le texte ?","О чём текст?",["D'une promenade dans des rues aux noms de provinces","D'un long voyage en train à travers la France","D'un marché où l'on vend des cartes de France"],"Нина гуляет пешком по улицам Маре."],
+  ["@tf","Nina prend le train pour faire son tour.",false,"Первая строка: pas de train."],
+  ["@order",["la rue de Bretagne","la rue de Saintonge","la rue de Poitou","la rue de Normandie"],"Следите за словами puis и un peu plus loin."],
+  ["@pick","Qu'est-ce que Nina achète ?","Что покупает Нина?",["une crêpe","une valise","un billet"],"Возле рынка: elle achète une crêpe."],
+  ["@pick","Qui rêvait d'une place de France ?","Кто мечтал о площади Франции?",["le roi Henri IV","la patronne du café","un marchand de crêpes"],"Искать по слову rêvait."],
+  ["@tf","La grande place de France existe aujourd'hui.",false,"Сказано прямо: la place n'a jamais été construite."],
+  ["pairs",[["le roi","король"],["rêver de","мечтать о"],["une province","провинция"],["construire","строить"],["rester","оставаться"]]],
+  ["gap","Cette rue {porte} le nom d'une {province}.","Эта улица названа в честь провинции.",["rêve","roi"],"Porter le nom de — носить имя."],
+  ["listen","Le roi rêvait d'une grande place.","О чём речь?",["О мечте короля","О доме короля","О поездке короля"],"Rêvait — мечтал, прошедшее длительное."],
+  ["build","Je rêve de voir la Bretagne.","Я мечтаю увидеть Бретань.",["à","en"],"Rêver de + инфинитив."],
+  ["fix","Nina habite dans le rue de Poitou.","le","la","Нина живёт на улице Пуату.","Rue — женский род."],
+  ["tr","Эта улица носит имя области.",["Cette rue porte le nom d'une région.","Cette rue porte le nom d'une province."],"Porter le nom de + кого или чего."]
+ ]},
+{"id":"a2-17-09","type":"listen","goal":"Понять рассказ о жизни у моря",
+ "new":[
+  ["word","le gardien","смотритель, сторож","Mon père était gardien de phare.","Мой отец был смотрителем маяка."],
+  ["word","la tempête","буря, шторм","La tempête a duré trois jours.","Буря длилась три дня."],
+  ["word","la lumière","свет","La lumière du phare tourne.","Свет маяка вращается.","lampe"],
+  ["word","un escalier","лестница","L'escalier est très long.","Лестница очень длинная."],
+  ["word","manquer à","не хватать кому-то, скучать","La mer me manque.","Я скучаю по морю."]
+ ],
+ "audio":[
+  ["f","Monsieur Yves, vous étiez gardien de phare. C'était comment ?","Мсье Ив, вы были смотрителем маяка. Каково это было?"],
+  ["m","C'était calme et bruyant à la fois. Il y avait le vent et les vagues, jour et nuit.","Тихо и шумно одновременно. Ветер и волны днём и ночью."],
+  ["f","Vous étiez tout seul ?","Вы были совсем один?"],
+  ["m","Non, nous étions deux. Mon collègue faisait la cuisine, et moi, je montais à la lumière.","Нет, нас было двое. Напарник готовил, а я поднимался к фонарю."],
+  ["m","Il y avait deux cents marches. Je montais l'escalier cinq fois par jour.","Ступенек было двести. Я поднимался по лестнице пять раз в день."],
+  ["f","Et pendant les tempêtes ?","А во время бурь?"],
+  ["m","On buvait du café et on jouait aux cartes. Le bateau ne pouvait pas venir.","Мы пили кофе и играли в карты. Катер не мог подойти."],
+  ["f","La mer vous manque ?","Скучаете по морю?"],
+  ["m","Un peu. Alors je dors avec la fenêtre ouverte.","Немного. Поэтому сплю с открытым окном."]
+ ],
+ "tasks":[
+  ["@pick","Кем работал Ив?",null,["Смотрителем маяка","Капитаном катера","Поваром на корабле"],"Gardien de phare — смотритель маяка."],
+  ["@pick","Что это за запись?",null,["Интервью с вопросами о прошлой работе","Объявление о штормовом предупреждении","Экскурсия по маяку для детей"],"Женщина спрашивает, мужчина вспоминает."],
+  ["@tf","Yves était seul dans le phare.",false,"Nous étions deux — их было двое."],
+  ["@pick","Qui faisait la cuisine ?","Кто готовил?",["son collègue","Yves lui-même","sa femme"],"Готовил напарник: mon collègue."],
+  ["@pick","Que faisaient-ils pendant les tempêtes ?","Чем занимались во время бурь?",["Ils jouaient aux cartes.","Ils pêchaient en bateau.","Ils dormaient toute la journée."],"Звучит: on jouait aux cartes."],
+  ["@tf","La mer manque un peu à Yves.",true,"На вопрос он отвечает: un peu."],
+  ["pairs",[["le gardien","смотритель"],["la tempête","буря"],["la lumière","свет"],["un escalier","лестница"],["une marche","ступенька"]]],
+  ["gap","Il y {avait} du vent et nous {buvions} beaucoup de café.","Было ветрено, и мы пили много кофе.",["avions","boivons"],"Описание прошлого — imparfait."],
+  ["fix","La mer je manque beaucoup.","je","me","Я скучаю по морю.","Местоимение me ставится перед глаголом: la mer me manque."],
+  ["dict","La mer me manque un peu.","Я немного скучаю по морю.","Кто скучает — это me."],
+  ["listen","Le bateau ne pouvait pas venir.","Что было с катером?",["Он не мог подойти","Он пришёл вовремя","Он утонул в бурю"],"Ne pouvait pas — не мог."],
+  ["tr","Было очень тихо.",["C'était très calme.","C'était très tranquille."],"Описание в прошлом — c'était."]
+ ]},
+{"id":"a2-17-10","type":"write","goal":"Рассказать в блоге о поездке",
+ "new":[
+  ["word","le carnet de route","путевой дневник","J'écris mon carnet de route dans le train.","Пишу путевой дневник в поезде.","cahier"],
+  ["word","le paysage","пейзаж, вид","Le paysage est magnifique.","Вид великолепный."],
+  ["word","se baigner","купаться","On s'est baignés malgré le froid.","Мы искупались, несмотря на холод."],
+  ["word","un souvenir","воспоминание, сувенир","Je garde un bon souvenir de Dieppe.","У меня от Дьеппа хорошие воспоминания."]
+ ],
+ "compose":{"kind":"journal","task":"Напишите заметку в блог о двух днях у моря: куда и как вы ездили, что видели и делали, что будете делать в следующий раз.","min":45,"max":100,"check":[["Место",["en ","à "]],["Прошедшее",["j'ai","nous avons","je suis","on a","nous sommes"]],["Море",["mer","plage","phare","falaise","vagues","port"]],["Впечатление",["c'était","il y avait","il faisait"]],["Будущее",["irai","reviendrai","prendrai","ferai","verrai","irons","reviendrons"]]],"self":["Ясно ли, где вы были?","Прошедшие действия — в passé composé, описания — в imparfait?","Есть ли хоть одна фраза в futur simple?","Правильно ли выбраны en и à?"],"model":"Samedi, j'ai pris le train et je suis allé en Normandie. À Étretat, j'ai marché sur les falaises. Il y avait du vent et la mer était verte. J'ai mangé une crêpe sur la plage, mais une mouette l'a goûtée aussi. C'était un beau week-end. La prochaine fois, je prendrai mon maillot et je me baignerai.","modelRu":"В субботу я сел на поезд и поехал в Нормандию. В Этрета я гулял по скалам. Было ветрено, и море было зелёным. Я съел блинчик на пляже, но его попробовала и чайка. Чудесные были выходные. В следующий раз возьму плавки и искупаюсь."},
+ "tasks":[
+  ["pick","Hier, nous ___ à la mer.","Вчера мы ездили к морю.",["sommes allés","avons allé","irons"],"Aller спрягается с être."],
+  ["pick","Le ciel ___ gris et les vagues faisaient du bruit.","Небо было серым, волны шумели.",["était","étaient","sera"],"Описание фона в прошлом — imparfait."],
+  ["pairs",[["le carnet de route","путевой дневник"],["le paysage","пейзаж"],["se baigner","купаться"],["un souvenir","воспоминание"]]],
+  ["gap","La prochaine fois, je {reviendrai} et je {verrai} le phare.","В следующий раз вернусь и увижу маяк.",["revenirai","voirai"],"Особые основы: venir → viendr-, voir → verr-."],
+  ["build","Le paysage était vraiment magnifique.","Вид был просто великолепный.",["magnifiques","la"],"Paysage — мужской род."],
+  ["fix","On s'a baignés dans la mer.","s'a","s'est","Мы искупались в море.","Возвратные глаголы спрягаются с être."],
+  ["order",["Samedi matin, départ de Paris.","À midi, arrivée à la mer.","L'après-midi, promenade sur les falaises.","Dimanche soir, retour à la maison."],"Дни и часы задают порядок."],
+  ["listen","J'ai gardé un galet comme souvenir.","Что оставлено на память?",["Камешек","Открытка","Ракушка"],"Galet — галька."],
+  ["tr","Был ветер, но было очень красиво.",["Il y avait du vent, mais c'était très beau.","Il faisait du vent, mais c'était très beau.","Il y avait du vent, mais c'était très joli.","Il y avait du vent, mais c'était magnifique."],"Обстановка и впечатление — imparfait: il y avait, c'était."],
+  ["tf","В путевой заметке фраза « il y avait du vent » описывает обстановку.",true,"Il y avait — imparfait, фон рассказа."],
+  ["dict","Je garde un bon souvenir de ce voyage.","От этой поездки остались хорошие воспоминания.","Souvenir: ou в первом слоге."]
+ ]}
+]

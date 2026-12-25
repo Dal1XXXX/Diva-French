@@ -1,0 +1,248 @@
+[
+{"id":"a2-20-01","type":"words","goal":"Понять и пересказать прогноз",
+ "new":[
+  ["word","une averse","ливень, короткий сильный дождь","Une averse, et je suis trempé.","Один ливень — и я насквозь мокрый.","pluie"],
+  ["word","une éclaircie","прояснение","Il y a une belle éclaircie.","Отличное прояснение."],
+  ["word","un arc-en-ciel","радуга","Regarde, un arc-en-ciel !","Смотри, радуга!"],
+  ["word","le brouillard","туман","Il y a du brouillard sur la Seine.","Над Сеной туман."],
+  ["word","un orage","гроза","L'orage arrive ce soir.","Вечером придёт гроза.","orage"],
+  ["word","couvert","пасмурный","Le ciel est couvert.","Небо затянуто.","nuage"],
+  ["word","la température","температура","La température monte.","Температура растёт."]
+ ],
+ "tasks":[
+  ["pairs",[["une averse","ливень"],["une éclaircie","прояснение"],["un arc-en-ciel","радуга"],["le brouillard","туман"],["un orage","гроза"],["couvert","пасмурный"]]],
+  ["pick","Après la pluie, le soleil revient et on voit un ___ .","После дождя в небе появляется…",["arc-en-ciel","brouillard","orage"],"Дождь плюс солнце дают радугу."],
+  ["pick","Je ne vois pas la tour Eiffel : il y a du ___ .","Башню не видно.",["brouillard","arc-en-ciel","soleil"],"Туман прячет всё."],
+  ["listen","Le ciel est couvert ce matin.","Какое сегодня утро?",["Пасмурное","Солнечное","Морозное"],"Couvert — небо закрыто облаками."],
+  ["img","quai: ines debout, parapluie rouge droite ines, pluie","Что на картинке?",["Inès est sous la pluie, près d'un parapluie rouge.","Inès est au soleil, près d'une valise rouge.","Inès dort sur un banc, près d'un chien."],"Pluie — дождь; parapluie — зонт."],
+  ["gap","Il y aura des {averses}, puis de belles {éclaircies}.","Пройдут ливни, потом хорошо прояснится.",["orage","brouillard"],"Des … -s: оба слова во множественном."],
+  ["fix","Il y a de brouillard sur la route.","de","du","На дороге туман.","О веществе и погоде: du brouillard."],
+  ["build","La température va monter demain.","Завтра потеплеет.",["de","montée"],"Aller + инфинитив — ближайшее будущее."],
+  ["tf","« Une averse » — это долгий моросящий дождь на весь день.",false,"Averse короткая и сильная."],
+  ["order",["Le ciel devient gris.","Une averse commence.","Une éclaircie arrive.","Un arc-en-ciel apparaît."],"Тучи, дождь, солнце, радуга."],
+  ["tr","Сегодня вечером будет гроза.",["Ce soir, il y aura un orage.","Il y aura un orage ce soir.","Ce soir, il va y avoir un orage."],"Il y aura — будет."],
+  ["dict","Regarde, il y a un arc-en-ciel !","Смотри, радуга!","Arc-en-ciel пишется через два дефиса."]
+ ]},
+{"id":"a2-20-02","type":"grammar","goal":"Строить планы с «если»",
+ "new":[
+  ["rule","Si + présent → futur","После si в условии — настоящее время, а в результате — будущее. По-русски оба будущие, по-французски нет.",[["S'il pleut, on ira au cinéma.","Пойдёт дождь — пойдём в кино."],["Si tu viens, je ferai des crêpes.","Придёшь — напеку блинов."],["On sortira s'il fait beau.","Выйдем, если будет ясно."],["Si tu as faim, mange !","Голоден — ешь!"]]],
+  ["word","sinon","иначе, а то","Dépêche-toi, sinon on ratera le film.","Поторопись, а то пропустим фильм."]
+ ],
+ "tasks":[
+  ["pick","Si Hugo ___ à l'heure, Odette sera très surprise.","Если Юго придёт вовремя, Одетт удивится.",["arrive","arrivera","arriverait"],"После si — настоящее время."],
+  ["pick","S'il fait beau dimanche, nous ___ un pique-nique.","Если в воскресенье будет ясно, устроим пикник.",["ferons","faisions","ferions"],"Во второй части — futur simple."],
+  ["gap","Si tu {viens}, je {ferai} un gâteau.","Придёшь — испеку торт.",["viendras","faisais"],"Si + présent, затем futur."],
+  ["fix","Si tu auras faim, on mangera des crêpes.","auras","as","Проголодаешься — поедим блинов.","После si о будущем — настоящее время."],
+  ["listen","Si tu veux, on ira à pied.","Что предлагают?",["Пойти пешком, если есть желание","Поехать на метро, раз поздно","Остаться, потому что идёт дождь"],"Si tu veux — если хочешь."],
+  ["build","Si je finis tôt, je t'appellerai.","Освобожусь пораньше — позвоню.",["finirai","te"],"Условие в настоящем, обещание в будущем."],
+  ["conj","aller","futur simple",[["j'","irai"],["tu","iras"],["il / elle","ira"],["nous","irons"],["vous","irez"],["ils / elles","iront"]],"Основа ir- без all-."],
+  ["pairs",[["s'il pleut","если пойдёт дождь"],["s'il fait beau","если будет ясно"],["sinon","а то"],["si tu veux","если хочешь"]]],
+  ["tf","Фраза « Si j'aurai le temps, je viendrai » правильная.",false,"После si не ставят futur: si j'ai le temps."],
+  ["order",["S'il fait beau, nous irons au parc.","Au parc, nous ferons un pique-nique.","Après le pique-nique, nous jouerons au ballon.","Si nous sommes fatigués, nous rentrerons."],"Сначала дорога, в конце усталость."],
+  ["tr","Если будет дождь, я останусь дома.",["S'il pleut, je resterai à la maison.","Je resterai à la maison s'il pleut.","S'il pleut, je resterai chez moi.","Je resterai chez moi s'il pleut."],"S'il pleut — настоящее, je resterai — будущее."],
+  ["dict","Prends ton parapluie, il pleuvra ce soir.","Возьми зонт, вечером будет дождь.","Il pleuvra — будущее от pleuvoir."]
+ ]},
+{"id":"a2-20-03","type":"listen","goal":"Понять прогноз на выходные",
+ "new":[
+  ["word","la météo","прогноз погоды","J'écoute la météo le matin.","Утром слушаю прогноз."],
+  ["word","ensoleillé","солнечный","Une journée ensoleillée.","Солнечный день.","soleil"],
+  ["word","un degré","градус","Il fait vingt degrés.","Двадцать градусов."],
+  ["word","prévoir","предвидеть, прогнозировать","On prévoit de la pluie.","Ожидается дождь."]
+ ],
+ "audio":[
+  ["f","Bonjour, les optimistes ! Voici la météo du week-end, avec le sourire.","Доброе утро, оптимисты! Прогноз на выходные с улыбкой."],
+  ["f","Samedi matin, il y aura du brouillard. C'est parfait pour les amateurs de films à mystère.","В субботу утром будет туман. Идеально для любителей загадочных фильмов."],
+  ["f","L'après-midi, quelques averses. Vos plantes et les escargots seront ravis.","Днём местами ливни. Растения и улитки будут в восторге."],
+  ["m","Et dimanche ? J'ai un pique-nique !","А воскресенье? У меня пикник!"],
+  ["f","Dimanche, le temps sera ensoleillé, avec vingt degrés à Paris.","В воскресенье солнечно, в Париже двадцать градусов."],
+  ["m","Formidable ! Aucun problème, alors ?","Чудесно! Значит, никаких проблем?"],
+  ["f","Presque. Si vous restez au parc après dix-huit heures, prenez un parapluie.","Почти. Если задержитесь в парке после шести вечера, берите зонт."],
+  ["m","Je prendrai aussi un gros pull. Et beaucoup de gâteau au chocolat.","Возьму ещё тёплый свитер. И побольше шоколадного пирога."]
+ ],
+ "tasks":[
+  ["@pick","Что это за запись?",null,["Шутливый прогноз на выходные","Разговор о поездке на море","Реклама зонтов и свитеров"],"Звучит: la météo du week-end."],
+  ["@pick","Для кого, по словам ведущей, этот прогноз?",null,["Для оптимистов","Для садоводов","Для туристов"],"Первые слова: Bonjour, les optimistes !"],
+  ["@tf","Dimanche, il fera vingt degrés à Paris.",true,"Vingt degrés — двадцать градусов."],
+  ["@pick","Quel temps fera-t-il samedi matin ?","Что будет в субботу утром?",["du brouillard","du soleil","un orage"],"Начало прогноза: samedi matin, du brouillard."],
+  ["@pick","Qu'est-ce que l'homme a prévu dimanche ?","Что у мужчины в воскресенье?",["un pique-nique","une séance de cinéma","un entretien"],"Он говорит: j'ai un pique-nique."],
+  ["@tf","Il faut prendre un parapluie dimanche matin.",false,"Зонт нужен после восемнадцати часов."],
+  ["pairs",[["la météo","прогноз"],["ensoleillé","солнечный"],["un degré","градус"],["prévoir","прогнозировать"],["ravi","в восторге"]]],
+  ["gap","Le temps {sera} ensoleillé, mais il y {aura} du vent.","Будет солнечно, но ветрено.",["serai","auras"],"Погода «будет»: le temps sera, il y aura."],
+  ["listen","On prévoit des orages dans le Sud.","Что ждут на юге?",["Грозы","Жару","Туман"],"Des orages — грозы."],
+  ["build","Si vous sortez, prenez un pull.","Будете выходить — возьмите свитер.",["sortirez","de"],"После si — настоящее время."],
+  ["fix","Il fait vingt degrés au Paris.","au","à","В Париже двадцать градусов.","Перед городом — à."],
+  ["dict","Vos plantes seront ravies.","Ваши растения будут в восторге.","Seront — будущее от être."]
+ ]},
+{"id":"a2-20-04","type":"words","goal":"Назвать свои мечты и планы",
+ "new":[
+  ["word","un projet","план, замысел","J'ai un grand projet.","У меня большой замысел."],
+  ["word","un rêve","мечта, сон","Mon rêve, c'est d'ouvrir un café.","Моя мечта — открыть кафе."],
+  ["word","ouvrir","открывать","Elle veut ouvrir une galerie.","Она хочет открыть галерею.","porte"],
+  ["word","adopter","взять (животное) к себе","Nous allons adopter un chat.","Мы хотим взять кота.","chat"],
+  ["word","faire le tour du monde","объехать весь мир","Il rêve de faire le tour du monde.","Он мечтает объехать весь мир.","avion"],
+  ["word","déménager","переезжать","Je vais déménager au printemps.","Весной я переезжаю."],
+  ["word","mettre de l'argent de côté","откладывать деньги","Je mets de l'argent de côté.","Я откладываю деньги."]
+ ],
+ "tasks":[
+  ["pick","Inès a un rêve : ___ une galerie de dessins.","Инес мечтает о своей галерее.",["ouvrir","adopter","déménager"],"Галерею открывают."],
+  ["pairs",[["un projet","замысел"],["un rêve","мечта"],["adopter","взять к себе"],["déménager","переезжать"],["ouvrir","открывать"]]],
+  ["listen","Je mets de l'argent de côté pour voyager.","Что делает человек?",["Копит на поездки","Тратит всё на поездки","Просит денег на билет"],"De côté — «в сторону», то есть откладывать."],
+  ["gap","Camille veut {faire} le tour du monde et Hugo veut {adopter} un chien.","Камиль хочет объехать мир, а Юго — взять собаку.",["ouvrir","fait"],"После veut — инфинитив."],
+  ["build","Mon rêve, c'est de vivre près de la mer.","Моя мечта — жить у моря.",["à","vis"],"Mon rêve, c'est de + инфинитив."],
+  ["img","atelier: ines dessine, chevalet droite ines, chat noir sous chevalet","Что на картинке?",["Inès dessine et un chat est sous le chevalet.","Inès adopte un chien devant une galerie fermée.","Inès prépare sa valise pour un long voyage."],"Chevalet — мольберт; кот под ним."],
+  ["fix","Nous allons déménageons en juin.","déménageons","déménager","Мы переезжаем в июне.","После allons — инфинитив."],
+  ["tr","У меня много планов.",["J'ai beaucoup de projets.","J'ai plein de projets."],"Beaucoup de + множественное без артикля."],
+  ["tf","« Déménager » значит «путешествовать».",false,"Это переезжать в другое жильё."],
+  ["order",["Camille a un rêve : voyager.","Elle met de l'argent de côté.","Elle achète son billet.","Elle part avec sa valise."],"Мечта, накопления, билет, отъезд."],
+  ["pick","« J'aimerais adopter un chat » veut dire :","Что значит эта фраза?",["Мне бы хотелось взять кота","Я уже взял кота","Мне пришлось отдать кота"],"J'aimerais — вежливое «хотелось бы»."],
+  ["dict","Un jour, j'ouvrirai mon café.","Когда-нибудь я открою своё кафе.","J'ouvrirai — будущее от ouvrir."]
+ ]},
+{"id":"a2-20-05","type":"grammar","goal":"Рассказать о будущем с «когда»",
+ "new":[
+  ["rule","Quand + futur, futur","После quand о будущем — будущее время в обеих частях. Это не si!",[["Quand j'aurai le temps, je lirai.","Когда будет время, почитаю."],["Quand tu seras là, on mangera.","Придёшь — поедим."],["Je t'écrirai quand j'arriverai.","Напишу, когда приеду."]]],
+  ["rule","Si или quand","Quand — это точно случится. Si — может случиться, а может и нет; после si настоящее.",[["Quand l'été viendra…","Когда придёт лето…"],["Si l'été est chaud…","Если лето будет жарким…"]]]
+ ],
+ "tasks":[
+  ["pick","Quand Louis ___ grand, il sera astronaute ou boulanger.","Когда Луи вырастет…",["sera","est","serait"],"Quand о будущем требует futur."],
+  ["pick","___ le film finira, nous rentrerons.","Фильм закончится — пойдём домой.",["Quand","Si","Parce que"],"Фильм точно кончится, а после si не бывает futur."],
+  ["gap","Quand nous {aurons} une grande cuisine, nous {inviterons} tous nos amis.","Будет большая кухня — позовём всех друзей.",["avons","invitons"],"В обеих частях будущее."],
+  ["fix","Quand tu arrives demain, je viendrai te chercher.","arrives","arriveras","Когда завтра приедешь, я тебя встречу.","После quand о будущем нужен futur."],
+  ["build","Je te raconterai tout quand on se verra.","Расскажу всё при встрече.",["si","voit"],"После quand — будущее: on se verra."],
+  ["listen","Quand j'aurai un jardin, j'aurai des poules.","Что известно о саде?",["Пока его нет","Он уже есть","Его недавно продали"],"J'aurai — сад ещё впереди."],
+  ["conj","avoir","futur simple",[["j'","aurai"],["tu","auras"],["il / elle","aura"],["nous","aurons"],["vous","aurez"],["ils / elles","auront"]],"Основа aur-."],
+  ["pairs",[["j'aurai","у меня будет"],["je serai","я буду"],["je viendrai","я приду"],["j'écrirai","я напишу"],["je pourrai","я смогу"]]],
+  ["tf","После si о будущем обычно ставят настоящее время, а после quand — будущее.",true,"Это главная разница двух союзов."],
+  ["tr","Когда у меня будет отпуск, я поеду в Ниццу.",["Quand j'aurai des vacances, j'irai à Nice.","Quand je serai en vacances, j'irai à Nice.","Quand j'aurai un congé, j'irai à Nice.","J'irai à Nice quand je serai en vacances."],"Quand + futur в обеих частях."],
+  ["order",["Quand le réveil sonnera, je me lèverai.","Quand je serai debout, je ferai du café.","Quand le café sera prêt, je le boirai.","Quand la tasse sera vide, je partirai."],"Звонок, кофе, чашка, выход."],
+  ["dict","Quand tu seras prêt, on partira.","Когда соберёшься, поедем.","Seras и partira — оба в будущем."]
+ ]},
+{"id":"a2-20-06","type":"read","goal":"Понять шутливые предсказания",
+ "new":[
+  ["word","un horoscope","гороскоп","Colette ne lit jamais son horoscope.","Колетт никогда не читает свой гороскоп."],
+  ["word","la chance","удача","Vous aurez de la chance.","Вам повезёт."],
+  ["word","une surprise","сюрприз","Une surprise vous attend.","Вас ждёт сюрприз.","cadeau"],
+  ["word","une sieste","тихий час, дневной сон","Une longue sieste au soleil.","Долгий сон на солнышке."],
+  ["word","ronronner","мурлыкать","Le chat ronronne.","Кот мурлычет."]
+ ],
+ "text":{"title":"L'horoscope des chats, par Colette","lines":[
+  ["Chat du canapé : cette semaine, vous aurez de la chance.","Диванный кот: на этой неделе вам повезёт."],
+  ["Quelqu'un oubliera un yaourt ouvert sur la table. Ne posez pas de questions.","Кто-то забудет на столе открытый йогурт. Не задавайте вопросов."],
+  ["Chat de fenêtre : un pigeon vous regardera mardi. Restez calme.","Оконный кот: во вторник на вас посмотрит голубь. Сохраняйте спокойствие."],
+  ["Si vous ouvrez la fenêtre, il partira, sinon il reviendra mercredi.","Откроете окно — улетит, а нет — вернётся в среду."],
+  ["Chat de café : une grande surprise vous attend vendredi soir.","Кофейный кот: в пятницу вечером вас ждёт большой сюрприз."],
+  ["Les clients parleront de cadeaux à voix basse. Faites semblant de dormir.","Посетители будут шептаться о подарках. Притворитесь спящим."],
+  ["Chat de boulangerie : vous serez couvert de farine jusqu'à dimanche.","Пекарный кот: до воскресенья вы будете весь в муке."],
+  ["Chat de livre : vous trouverez un roman ouvert. Dormez dessus, c'est très important.","Книжный кот: вам попадётся раскрытый роман. Поспите на нём, это очень важно."],
+  ["Chat fatigué : tout ira bien. Vous dormirez dix-huit heures, comme d'habitude.","Усталый кот: всё будет хорошо. Поспите восемнадцать часов, как обычно."],
+  ["Amour : quelqu'un vous donnera du jambon. Ronronnez un peu, pour être poli.","Любовь: вам дадут ветчины. Помурлычьте из вежливости."]
+ ],"gl":{"yaourt":"йогурт","semblant":"вид (faire semblant — притворяться)","voix basse":"вполголоса","poli":"вежливый","jusqu'à":"до","d'habitude":"обычно"}},
+ "tasks":[
+  ["@pick","Qu'est-ce que c'est ?","Что это за текст?",["un horoscope drôle pour les chats","une annonce pour trouver un chat","des conseils d'un vétérinaire"],"Заголовок: l'horoscope des chats."],
+  ["@pick","Que doit faire le chat de café vendredi ?","Что делать кофейному коту?",["faire semblant de dormir","regarder un pigeon","manger de la farine"],"Совет коту: faites semblant de dormir."],
+  ["@tf","Le pigeon viendra mardi.",true,"В тексте: un pigeon vous regardera mardi."],
+  ["@pick","Si le chat n'ouvre pas la fenêtre, que fera le pigeon ?","Окно закрыто — что сделает голубь?",["Il reviendra mercredi.","Il partira tout de suite.","Il mangera le yaourt."],"Слово sinon: il reviendra mercredi."],
+  ["@pick","Кто будет весь в муке?",null,["Пекарный кот","Диванный кот","Оконный кот"],"Boulangerie — пекарня."],
+  ["@tf","Le chat fatigué dormira peu cette semaine.",false,"Восемнадцать часов — это совсем не мало."],
+  ["pairs",[["la chance","удача"],["une surprise","сюрприз"],["une sieste","дневной сон"],["ronronner","мурлыкать"],["oublier","забывать"]]],
+  ["gap","Vous {aurez} de la chance et vous {serez} très content.","Вам повезёт, и вы будете довольны.",["avez","serai"],"С vous в будущем — -ez."],
+  ["build","Une surprise vous attend ce soir.","Вечером вас ждёт сюрприз.",["à","votre"],"Vous стоит перед глаголом."],
+  ["listen","Tout ira bien.","Что обещают?",["Всё будет хорошо","Всё было хорошо","Кто-то уйдёт"],"Ira — будущее от aller."],
+  ["fix","Vous aurez du chance vendredi.","du","de la","В пятницу вам повезёт.","Chance женского рода: de la chance."],
+  ["tr","Тебе повезёт.",["Tu auras de la chance."],"Повезти — avoir de la chance."]
+ ]},
+{"id":"a2-20-07","type":"grammar","goal":"Выбрать нужное местоимение",
+ "new":[
+  ["rule","Le, la, les или lui, leur","Le, la, les — кого? что? Lui, leur — кому? (после à).",[["Le film ? Je le verrai.","Посмотрю его."],["Nina ? Je lui écrirai.","Напишу ей."],["Mes amis ? Je les inviterai.","Приглашу их."],["Mes parents ? Je leur téléphonerai.","Позвоню им."]]],
+  ["rule","Y или en","Y — место или «à + вещь». En — «de + что-то» и количество.",[["À Nice ? J'y vais.","Еду туда."],["À ton projet ? J'y pense.","Думаю о нём."],["Du café ? J'en veux.","Хочу."],["De ton voyage ? Parles-en !","Расскажи о нём!"]]]
+ ],
+ "tasks":[
+  ["pick","Tu écriras à Odette ? — Oui, je ___ écrirai.","Напишешь Одетт?",["lui","la","y"],"«Писать кому-то» — écrire à quelqu'un, отсюда lui."],
+  ["gap","Mes parents ? Je {leur} téléphonerai. Mes photos ? Je {les} montrerai.","Родителям позвоню. Фото покажу.",["lui","en"],"Звонить кому — leur; показывать что — les."],
+  ["pick","Tu penses à tes vacances ? — Oui, j'___ pense.","Думаешь об отпуске?",["y","en","les"],"Penser à + вещь: y."],
+  ["fix","Hugo ? Je l'ai parlé hier.","l'ai","lui ai","Юго? Мы вчера поговорили с ним.","«Говорить с кем-то» — parler à quelqu'un, отсюда lui."],
+  ["pick","Tu verras ce film ? — Oui, je ___ verrai.","Посмотришь этот фильм?",["le","lui","en"],"Voir quelque chose — без предлога: le."],
+  ["pick","Tu as combien de cartes de fidélité ? — J'___ ai trois.","Сколько у тебя карт постоянного гостя?",["en","y","les"],"Количество — en."],
+  ["pairs",[["Je le vois.","Вижу его."],["Je lui parle.","Говорю с ним."],["J'y vais.","Иду туда."],["J'en viens.","Я оттуда."],["Je les aime.","Люблю их."]]],
+  ["build","Nous ne leur avons pas encore répondu.","Мы им ещё не ответили.",["les"],"Ne + местоимение + avoir + pas."],
+  ["listen","La tarte ? J'en prendrai deux parts.","Сколько кусков возьмут?",["Два","Один","Ни одного"],"En — «этого пирога», deux parts — два куска."],
+  ["tf","В ответе « Oui, je lui offre des fleurs » слово lui может значить и «ему», и «ей».",true,"Lui — общая форма для обоих родов."],
+  ["tr","Кофе? Я его не пью.",["Le café ? Je n'en bois pas.","Du café ? Je n'en bois pas."],"Не пить кофе вообще — de → en."],
+  ["dict","Je leur en donnerai demain.","Завтра дам им немного.","Сначала leur, потом en."]
+ ]},
+{"id":"a2-20-08","type":"write","goal":"Рассказать, что изменится за год",
+ "new":[
+  ["word","dans un an","через год","Dans un an, je parlerai mieux.","Через год я буду говорить лучше."],
+  ["word","changer","меняться, менять","Beaucoup de choses changeront.","Многое изменится."],
+  ["word","j'espère que","надеюсь, что","J'espère que tu vas bien.","Надеюсь, у тебя всё хорошо."],
+  ["word","continuer à","продолжать","Continue à dessiner.","Продолжай рисовать.","crayon"]
+ ],
+ "compose":{"kind":"lettre","task":"Напишите письмо себе, которое откроете через год: что вы делаете сейчас, что будет через год и один совет себе.","min":55,"max":120,"check":[["Обращение",["cher","chère","salut","bonjour","coucou"]],["Сейчас",["aujourd'hui","maintenant","en ce moment"]],["Будущее",["seras","auras","feras","iras","parleras","habiteras","sauras"]],["Надежда",["j'espère","quand","si "]],["Совет",["continue","n'oublie pas","tu devrais","essaie"]]],"self":["Есть ли хотя бы три глагола в futur simple?","После si стоит настоящее время?","Рассказано ли, что вы делаете сейчас?","Есть ли тёплый совет и подпись?"],"model":"Salut, toi ! Aujourd'hui, j'apprends le français et je bois un café au lait. Dans un an, tu parleras avec les gens sans avoir peur. J'espère que tu auras un nouveau carnet plein de dessins. Quand tu iras à Paris, tu commanderas une noisette sans hésiter. Si c'est difficile, respire et continue à apprendre. N'oublie pas de rire. À dans un an !","modelRu":"Привет, ты! Сейчас я учу французский и пью кофе с молоком. Через год ты будешь говорить с людьми без страха. Надеюсь, у тебя будет новый блокнот, полный рисунков. Когда поедешь в Париж, закажешь «нуазет» не задумываясь. Если будет трудно, выдохни и продолжай учиться. Не забывай смеяться. До встречи через год!"},
+ "tasks":[
+  ["pick","Dans un an, tu ___ mieux français.","Через год твой французский станет лучше.",["parleras","parlais","parlerais"],"Dans un an — будущее: -as."],
+  ["pairs",[["dans un an","через год"],["changer","меняться"],["j'espère que","надеюсь, что"],["continuer à","продолжать"]]],
+  ["gap","J'espère que tu {auras} du temps et que tu {feras} du sport.","Надеюсь, у тебя будет время и ты будешь заниматься спортом.",["aurais","fais"],"После j'espère que — будущее."],
+  ["build","N'oublie pas de rire chaque jour.","Не забывай смеяться каждый день.",["à","rit"],"Oublier de + инфинитив."],
+  ["fix","N'aie pas peur à te tromper.","à","de","Не бойся ошибаться.","Avoir peur de, не à."],
+  ["listen","Tu sauras faire des crêpes.","Что обещано?",["Умение печь блины","Приглашение на блины","Покупка сковороды"],"Sauras — будущее от savoir."],
+  ["tr","Через год я буду жить у моря.",["Dans un an, j'habiterai au bord de la mer.","Dans un an, je vivrai au bord de la mer.","J'habiterai au bord de la mer dans un an.","Je vivrai au bord de la mer dans un an."],"Через — dans; у моря — au bord de la mer."],
+  ["pick","Comment commencer une lettre à soi-même ?","Как начать письмо самому себе?",["Salut, toi !","Madame, Monsieur,","Veuillez agréer,"],"С собой можно на «ты»."],
+  ["tf","« Il y a un an » и « dans un an » значат одно и то же.",false,"Il y a — назад, dans — вперёд."],
+  ["order",["Salut, toi !","Aujourd'hui, j'apprends le français.","Dans un an, tu parleras avec aisance.","Continue, surtout.","À dans un an !"],"Привет, сегодня, будущее, совет, прощание."],
+  ["dict","J'espère que tu vas bien.","Надеюсь, у тебя всё хорошо.","J'espère: акценты смотрят в разные стороны не случайно."]
+ ]},
+{"id":"a2-20-09","type":"talk","goal":"Поделиться планами и мечтами",
+ "new":[
+  ["word","Qu'est-ce que tu vas faire cet été ?","Что будешь делать летом?","Alors, qu'est-ce que tu vas faire cet été ?","Ну, что будешь делать летом?"],
+  ["word","J'aimerais…","Мне бы хотелось…","J'aimerais apprendre la guitare.","Мне бы хотелось освоить гитару."],
+  ["word","Je compte…","Я рассчитываю, планирую…","Je compte partir en août.","Планирую уехать в августе."],
+  ["word","Ça dépend.","Смотря по обстоятельствам.","Ça dépend du temps.","Зависит от погоды."],
+  ["word","Bonne chance !","Удачи!","Tu passes un examen ? Bonne chance !","У тебя экзамен? Удачи!"]
+ ],
+ "tasks":[
+  ["say","Et toi, tu as des projets ?","А у тебя есть планы?"],
+  ["say","J'aimerais voir la mer en hiver.","Мне бы хотелось увидеть море зимой."],
+  ["say","Je compte apprendre à faire du pain.","Планирую научиться печь хлеб."],
+  ["say","Si tout va bien, je partirai en juin.","Если всё сложится, уеду в июне."],
+  ["say","Ça dépend de mon patron.","Это зависит от моего начальника."],
+  ["pick","Nina demande : « Tu vas faire quoi cet été ? »","Нина спрашивает про лето.",["Je compte aller en Bretagne.","J'allais souvent en Bretagne.","Je reviens de Bretagne."],"Вопрос о планах: je compte + инфинитив."],
+  ["order",["Nina : Tu as des projets ?","Karim : J'aimerais faire une randonnée.","Nina : Où ça ?","Karim : Ça dépend de mes vacances.","Nina : Alors, bonne chance !"],"Вопрос, мечта, уточнение, оговорка, пожелание."],
+  ["listen","J'aimerais bien venir, mais ça dépend.","Придёт ли человек?",["Пока неясно","Точно придёт","Точно не придёт"],"Ça dépend — зависит от обстоятельств."],
+  ["pairs",[["j'aimerais","мне бы хотелось"],["je compte","я планирую"],["ça dépend","смотря как"],["bonne chance","удачи"]]],
+  ["gap","J'aimerais {ouvrir} une librairie. Je compte {commencer} l'année prochaine.","Мне хотелось бы открыть книжный магазин. Планирую начать в следующем году.",["ouvre","commence"],"После j'aimerais и je compte — инфинитив."],
+  ["tr","Это зависит от погоды.",["Ça dépend du temps.","Ça dépend de la météo.","Cela dépend du temps."],"«Зависеть от» — dépendre de; de + le = du."],
+  ["fix","J'aimerais de visiter Nice.","de","bien","Мне бы очень хотелось побывать в Ницце.","После j'aimerais инфинитив без de."]
+ ]},
+{"id":"a2-20-10","type":"video","goal":"Узнать, что кафе приготовило гостю",
+ "new":[
+  ["word","graver","гравировать","On grave votre nom sur la tasse.","Ваше имя гравируют на чашке."],
+  ["word","un habitué","завсегдатай","Paul est un habitué du café.","Поль — завсегдатай кафе."],
+  ["word","l'étagère","полка","La tasse attend sur l'étagère.","Чашка ждёт на полке.","etagere"],
+  ["word","fier","гордый","Nous sommes fiers de vous.","Мы вами гордимся."]
+ ],
+ "scene":{"bg":"cafe","cast":["camille","odette","colette"],"lines":[
+  ["camille","Fermez les yeux ! Nous avons une surprise pour vous.","Закройте глаза! У нас для вас сюрприз.","joie"],
+  ["odette","Vous vous souvenez ? Le premier jour, vous avez demandé une noisette.","Помните? В первый день вы заказали «нуазет».","calme","entre"],
+  ["camille","Depuis, vous avez pris le métro, visité Étretat et soigné un rhume.","С тех пор вы ездили на метро, побывали в Этрета и вылечили простуду.","joie"],
+  ["odette","Vous avez appris à dire non, et même à renverser une tarte.","Вы научились говорить «нет» и даже переворачивать пирог.","joie"],
+  ["camille","Alors voici votre tasse. Votre nom est gravé dessus.","Так вот ваша чашка. На ней ваше имя.","joie","+tasse"],
+  ["odette","Quand vous reviendrez, elle vous attendra sur l'étagère.","Когда вернётесь, она будет ждать вас на полке.","calme"],
+  ["colette","Miaou.","Мяу.","calme","entre"],
+  ["camille","Colette dit que vous pouvez lui offrir du jambon.","Колетт говорит, что вам можно угостить её ветчиной.","pense"],
+  ["odette","C'est un très grand honneur. Elle ne le propose à personne.","Это огромная честь. Она никому такого не предлагает.","surprise"],
+  ["camille","Alors, à demain ? Il y aura du soleil et des croissants.","Ну что, до завтра? Будет солнце и круассаны.","joie"]
+ ]},
+ "tasks":[
+  ["@pick","Где происходит сцена и что случилось?",null,["В кафе гостю дарят именную чашку","В музее гостю показывают старую чашку","В пекарне гостя учат печь круассаны"],"Звучит voici votre tasse и имя на ней."],
+  ["@pick","Qu'est-ce que vous avez demandé le premier jour ?","Что заказывали в первый день?",["une noisette","une tisane","une tarte"],"Одетт вспоминает: vous avez demandé une noisette."],
+  ["@tf","La tasse attendra sur l'étagère.",true,"Одетт говорит: elle vous attendra sur l'étagère."],
+  ["@order",["la noisette","le métro","le rhume","la tasse"],"Следите за воспоминаниями по порядку."],
+  ["@pick","Quel honneur propose Colette ?","Какую честь оказывает Колетт?",["lui offrir du jambon","dormir sur son canapé","graver son nom"],"Камиль объясняет: lui offrir du jambon."],
+  ["@tf","Camille dit qu'il pleuvra demain.",false,"Обещано другое: du soleil et des croissants."],
+  ["pairs",[["graver","гравировать"],["un habitué","завсегдатай"],["l'étagère","полка"],["fier","гордый"],["soigner","лечить"]]],
+  ["gap","Quand vous {reviendrez}, la tasse vous {attendra}.","Когда вернётесь, чашка будет вас ждать.",["revenez","attendait"],"После quand о будущем — futur."],
+  ["pick","Colette ? Camille ___ donne du jambon.","Камиль даёт Колетт ветчину.",["lui","la","y"],"«Давать кому-то» — donner à quelqu'un, отсюда lui."],
+  ["build","Si vous voulez, on boira un café.","Хотите — выпьем кофе.",["voudrez","de"],"Si + présent, затем futur."],
+  ["fix","Hier, nous sommes bu un café sur la terrasse.","sommes","avons","Вчера мы выпили кофе на террасе.","Boire спрягается с avoir."],
+  ["tr","Я горжусь собой.",["Je suis fier de moi.","Je suis fière de moi.","Je suis très fier de moi.","Je suis très fière de moi."],"Être fier de + кто; о себе — moi."]
+ ]}
+]

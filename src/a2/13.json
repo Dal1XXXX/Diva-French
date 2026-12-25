@@ -1,0 +1,250 @@
+[
+{"id":"a2-n16","type":"words","goal":"Примерить, выбрать и заплатить",
+ "new":[
+  ["word","la taille","размер","Quelle est votre taille ?","Какой у вас размер?"],
+  ["word","essayer","примерять, пробовать","Je peux essayer ce pantalon ?","Можно примерить эти брюки?","pantalon"],
+  ["word","la cabine","примерочная","La cabine est au fond.","Примерочная в глубине."],
+  ["word","le prix","цена","Le prix est sur l'étiquette.","Цена на ярлыке."],
+  ["word","la caisse","касса","Payez à la caisse, s'il vous plaît.","Оплатите на кассе, пожалуйста."],
+  ["word","la monnaie","сдача, мелочь","Voici votre monnaie.","Вот ваша сдача."],
+  ["word","en solde","со скидкой","Les manteaux sont en solde.","Пальто со скидкой.","manteau"],
+  ["word","le panier","корзина","Mon panier est déjà plein.","Моя корзина уже полная.","panier"]
+ ],
+ "tasks":[
+  ["pairs",[["la taille","размер"],["la cabine","примерочная"],["la caisse","касса"],["la monnaie","сдача"],["le panier","корзина"]]],
+  ["pick","La robe est trop petite. Vous avez la taille ___ ?","Платье мало. Есть на размер больше?",["au-dessus","au-dessous","à côté"],"Нужен размер «выше», а не «ниже» и не «рядом»."],
+  ["listen","La cabine est au fond, à droite.","Где примерочная?",["В глубине, справа","У входа, слева","Рядом с кассой"],"Au fond — в глубине."],
+  ["img","magasin: femme debout, robe rouge gauche femme, panier devant femme","Что на картинке?",["Женщина стоит, перед ней корзина, рядом красное платье.","Женщина сидит в корзине, рядом красные брюки.","Женщина примеряет красную шляпу у кассы."],"Проверьте позу, вещь и предмет."],
+  ["build","Je peux essayer ce manteau ?","Можно примерить это пальто?",["cette","de"],"Manteau мужского рода; после peux — инфинитив без de."],
+  ["gap","Je {paie} à la {caisse} et je prends ma monnaie.","Плачу на кассе и беру сдачу.",["cabine","taille"],"Где платят?"],
+  ["fix","Combien coûte cette chapeau ?","cette","ce","Сколько стоит эта шляпа?","Chapeau по-французски «он»."],
+  ["tr","Какой у вас размер ?",["Quelle est votre taille ?","Vous faites quelle taille ?","Quelle taille faites-vous ?"],"Taille женского рода: quelle."],
+  ["order",["Je cherche un pull.","Je l'essaie dans la cabine.","Il me va bien.","Je paie à la caisse."],"Найти, примерить, убедиться, заплатить."],
+  ["tf","«En solde» значит, что вещь стоит дешевле обычного.",true,"Les soldes — сезонные распродажи."],
+  ["dict","Les chaussures sont en solde.","Туфли продаются со скидкой.","En solde — «со скидкой», здесь solde без s."],
+  ["pick","Vous payez comment ? — ___","Как будете платить?",["Par carte, s'il vous plaît.","En taille M, s'il vous plaît.","Dans la cabine, à droite."],"Comment здесь про способ оплаты."]
+ ]},
+{"id":"a2-n10","type":"grammar","goal":"Сравнить две вещи",
+ "new":[
+  ["rule","Plus, moins, aussi… que","Plus — более, moins — менее, aussi — так же. Прилагательное согласуется как обычно.",[["plus chic que","шикарнее, чем"],["moins cher que","дешевле, чем"],["aussi chaud que","такой же тёплый, как"],["Elle est plus grande que moi.","Она выше меня."]]],
+  ["rule","Meilleur и mieux","Bon → meilleur (какой?), bien → mieux (как?). Plus bon и plus bien не говорят.",[["un meilleur prix","цена получше"],["une meilleure idée","идея получше"],["Ça me va mieux.","Это мне идёт больше."]]]
+ ],
+ "tasks":[
+  ["pick","La veste coûte 40 euros, le manteau 90. La veste est ___ chère que le manteau.","Куртка стоит 40, пальто 90. Куртка ___ дорогая, чем пальто.",["moins","plus","aussi"],"Сравните два числа."],
+  ["pick","Ce pull est aussi chaud ___ l'autre.","Этот свитер такой же тёплый, как тот.",["que","de","comme"],"Вторая часть сравнения вводится одним и тем же словом."],
+  ["gap","Cette jupe est {plus} longue {que} la robe.","Эта юбка длиннее платья.",["très","de"],"Больше… чем."],
+  ["pick","Le bleu te va ___ que le vert.","Синий тебе идёт больше, чем зелёный.",["mieux","meilleur","plus bien"],"Как идёт? Это наречие."],
+  ["fix","Ici, les prix sont mieux qu'à côté.","mieux","meilleurs","Здесь цены лучше, чем по соседству.","Какие цены? Нужно слово от bon, а не от bien."],
+  ["pairs",[["plus petit","меньше по размеру"],["moins petit","не такой маленький"],["aussi petit","такой же маленький"],["meilleur","лучший, получше"],["mieux","лучше (как)"]]],
+  ["build","Les bottes sont moins chères que les baskets.","Сапоги дешевле кроссовок.",["cher","de"],"Bottes женского рода, множественное число."],
+  ["listen","Il est aussi élégant que son père.","Что сказано?",["Он такой же элегантный, как отец","Он элегантнее своего отца","Отец элегантнее, чем он"],"Aussi… que — равенство."],
+  ["tr","Это платье красивее.",["Cette robe est plus belle."],"Robe женского рода: belle."],
+  ["tf","В сравнении «Elle est plus grande que je» всё верно.",false,"После que нужна ударная форма местоимения."],
+  ["dict","Le noir est plus chic.","Чёрный цвет шикарнее.","Chic читается «шик»."],
+  ["gap","Les gants sont {aussi} beaux que le sac, mais ils sont {meilleur} marché.","Перчатки так же хороши, как сумка, но дешевле.",["mieux","autant"],"Bon marché — «дёшево», а «дешевле» строится от bon."]
+ ]},
+{"id":"a2-13-03","type":"words","goal":"Описать одежду до мелочей",
+ "new":[
+  ["word","à rayures","в полоску","Hugo porte un pull à rayures.","Юго носит свитер в полоску.","pull"],
+  ["word","à pois","в горошек","Camille a une robe à pois.","У Камий платье в горошек.","robe"],
+  ["word","à fleurs","в цветочек","Odette adore les jupes à fleurs.","Одетт обожает юбки в цветочек.","jupe"],
+  ["word","à carreaux","в клетку","Paul met une chemise à carreaux.","Поль надевает клетчатую рубашку.","chemise"],
+  ["word","uni","однотонный","Je préfère un tissu uni.","Я предпочитаю однотонную ткань."],
+  ["word","une manche","рукав","Les manches sont trop longues.","Рукава слишком длинные."],
+  ["word","une poche","карман","Ce manteau a quatre poches.","У этого пальто четыре кармана.","manteau"],
+  ["word","en laine / en coton","шерстяной / хлопковый","Une écharpe en laine.","Шерстяной шарф.","echarpe"]
+ ],
+ "tasks":[
+  ["pairs",[["à rayures","в полоску"],["à pois","в горошек"],["à carreaux","в клетку"],["à fleurs","в цветочек"],["uni","однотонный"]]],
+  ["pick","Le pantalon de Monsieur Blanc n'a aucun dessin. Il est ___.","На брюках месье Блана нет никакого рисунка.",["uni","à pois","à carreaux"],"Без рисунка — один цвет."],
+  ["pick","En hiver, il me faut une écharpe en ___.","Зимой мне нужен шерстяной шарф.",["laine","poche","manche"],"Материал, а не деталь одежды."],
+  ["listen","Elle porte une jupe noire à pois blancs.","Какая юбка?",["Чёрная в белый горошек","Белая в чёрный горошек","Чёрная в белую полоску"],"Первый цвет — юбка, второй — рисунок."],
+  ["gap","Une chemise {à} carreaux {en} coton.","Хлопковая рубашка в клетку.",["par","avec"],"Рисунок вводится через à, материал — через en."],
+  ["fix","Ce pull a des manches trop long.","long","longues","У этого свитера слишком длинные рукава.","Manche женского рода, и рукавов два."],
+  ["img","magasin: robe bleu, pull rouge droite robe, chapeau noir sur pull","Что на картинке?",["Синее платье, красный свитер и чёрная шляпа на нём.","Красное платье, синий свитер и шляпа под ним.","Синее платье в чёрной шляпе и красные брюки."],"Следите, какого цвета какая вещь и где шляпа."],
+  ["build","Je cherche une robe à fleurs.","Я ищу платье в цветочек.",["de","des"],"Рисунок: à + множественное без артикля."],
+  ["tr","В этом пальто есть карманы ?",["Ce manteau a des poches ?","Est-ce que ce manteau a des poches ?","Il y a des poches dans ce manteau ?","Est-ce qu'il y a des poches dans ce manteau ?"],"Poche — женского рода, во множественном des."],
+  ["tf","«Un pull à rayures» — это свитер в клетку.",false,"Rayure — это черта."],
+  ["dict","Les manches sont beaucoup trop courtes.","Рукава слишком уж короткие.","Trop courtes: конечное p в trop не читается."],
+  ["gap","Le manteau est {uni}, mais l'écharpe est {à} rayures.","Пальто однотонное, а шарф полосатый.",["unie","en"],"Manteau — он; рисунок идёт с à."]
+ ]},
+{"id":"a2-13-04","type":"grammar","goal":"Указать на нужную вещь",
+ "new":[
+  ["rule","Lequel ? — который?","Lequel заменяет «quel + существительное» и принимает его род и число.",[["quel sac ? → lequel ?","который?"],["quelle robe ? → laquelle ?","которая?"],["lesquels ?","которые? (м.)"],["lesquelles ?","которые? (ж.)"]]],
+  ["rule","Celui-ci, celui-là — этот, тот","Celui — он, celle — она, ceux и celles — они. -ci ближе, -là дальше.",[["celui-ci / celui-là","этот / тот"],["celle-ci / celle-là","эта / та"],["ceux-là","те (м.)"],["celles-là","те (ж.)"]]]
+ ],
+ "tasks":[
+  ["pick","J'aime bien cette jupe. — ___ ?","Мне нравится эта юбка. — Которая?",["Laquelle","Lequel","Lesquelles"],"Юбка одна и женского рода."],
+  ["pick","Tu veux quel chapeau ? — ___, le marron.","Какую шляпу хочешь? — Вон ту, коричневую.",["Celui-là","Celle-là","Ceux-là"],"Chapeau — мужской род, один."],
+  ["pairs",[["mes gants","lesquels ?"],["mon écharpe","laquelle ?"],["mon pantalon","lequel ?"],["mes bottes","lesquelles ?"]]],
+  ["gap","Quelles chaussures ? {Celles}-ci ou {celles}-là ?","Какие туфли? Эти или те?",["ceux","celle"],"Chaussures женского рода, их пара."],
+  ["listen","Je prends celui de gauche.","Что берёт покупатель?",["Один предмет, который слева","Несколько вещей слева","Один предмет, который справа"],"Celui — один; gauche — левая сторона."],
+  ["fix","Regarde ces deux sacs : lequelle est le plus joli ?","lequelle","lequel","Смотри на эти две сумки: какая красивее?","Sac мужского рода, да и такой формы нет."],
+  ["build","Laquelle de ces robes préférez-vous ?","Какое из этих платьев вы предпочитаете?",["lequel","des"],"Robe женского рода; lequel/laquelle + de."],
+  ["tr","Который ? Вон тот !",["Lequel ? Celui-là !"],"Без названной вещи берите мужской род."],
+  ["tf","«Celle-là» можно сказать о свитере (un pull).",false,"Род указательного слова зависит от вещи."],
+  ["order",["Je voudrais voir un manteau.","Lequel ?","Celui qui est dans la vitrine.","Ah, celui-là ! Il est déjà vendu."],"Просьба, уточнение, ответ, новость."],
+  ["dict","Laquelle vous plaît le plus ?","Которая вам нравится больше всего?","Laquelle пишется одним словом."],
+  ["pick","Ces gants sont trop grands. Je préfère ___ de Nina.","Эти перчатки велики. Мне больше нравятся перчатки Нины.",["ceux","celles","celui"],"Gants — мужской род, множественное число."]
+ ]},
+{"id":"a2-13-05","type":"listen","goal":"Понять объявления в магазине",
+ "new":[
+  ["word","les soldes","распродажа","Les soldes d'été commencent.","Начинаются летние распродажи."],
+  ["word","le rayon","отдел","Le rayon chaussures est au sous-sol.","Отдел обуви на цокольном этаже.","chaussures"],
+  ["word","la moitié prix","полцены","Les pulls sont à moitié prix.","Свитеры за полцены."],
+  ["word","fermer ses portes","закрываться","Le magasin ferme ses portes à vingt heures.","Магазин закрывается в двадцать часов."],
+  ["word","gratuit","бесплатно","Le deuxième article est gratuit.","Вторая вещь бесплатно."]
+ ],
+ "audio":[
+  ["f","Mesdames, messieurs, bonjour et bienvenue ! Aujourd'hui, c'est le dernier jour des soldes.","Дамы и господа, здравствуйте и добро пожаловать! Сегодня последний день распродажи."],
+  ["f","Au rez-de-chaussée, tous les sacs sont à moitié prix.","На первом этаже все сумки за полцены."],
+  ["f","Au premier étage, pour deux pulls achetés, le troisième est gratuit.","На втором этаже: купите два свитера — третий бесплатно."],
+  ["f","Le rayon chaussures est maintenant au sous-sol, à côté des cabines.","Отдел обуви теперь на цокольном этаже, рядом с примерочными."],
+  ["m","Un petit garçon, Louis, attend sa maman à la caisse numéro quatre.","Маленький мальчик Луи ждёт маму у кассы номер четыре."],
+  ["m","Il porte un pull à rayures et un chapeau beaucoup trop grand.","На нём свитер в полоску и слишком большая шляпа."],
+  ["f","Attention, le magasin ferme ses portes à dix-neuf heures. Merci et bons achats !","Внимание, магазин закрывается в девятнадцать часов. Спасибо и приятных покупок!"]
+ ],
+ "tasks":[
+  ["@pick","Где это можно услышать?",null,["В большом магазине","На вокзале","В музее"],"Отделы, кассы, этажи."],
+  ["@pick","Что особенного в этом дне?",null,["Это последний день распродажи","Это день открытия магазина","Сегодня магазин не работает"],"Dernier — последний."],
+  ["@tf","Pour avoir un pull gratuit, il faut en acheter deux.",true,"Третий — в подарок к двум."],
+  ["@pick","Qu'est-ce qui est à moitié prix ?","Что продают за полцены?",["les sacs","les pulls","les chaussures"],"Речь о первом объявлении, про нижний этаж."],
+  ["@pick","Où est le rayon chaussures ?","Где отдел обуви?",["au sous-sol","au premier étage","au rez-de-chaussée"],"Рядом с примерочными."],
+  ["pairs",[["le rayon","отдел"],["le sous-sol","цокольный этаж"],["à moitié prix","за полцены"],["gratuit","бесплатно"],["le dernier jour","последний день"]]],
+  ["@pick","Кто ждёт маму?",null,["Мальчик в большой шляпе у кассы","Девочка в платье в горошек","Мальчик у примерочных"],"Второй голос описывает, где он и что на нём."],
+  ["@listen","Le magasin ferme ses portes à dix-neuf heures.","Когда закрывается магазин?",["В 19 часов","В 9 часов утра","В 16 часов"],"Dix-neuf складывается из «десять» и «девять»."],
+  ["gap","{Tous} les sacs sont à {moitié} prix.","Все сумки за полцены.",["toute","demi"],"Sacs — мужской род, много; «полцены» — устойчивое выражение."],
+  ["build","Le deuxième article est gratuit.","Вторая вещь бесплатно.",["la","gratuite"],"Article мужского рода."],
+  ["dict","C'est le dernier jour des soldes.","Это последний день распродажи.","Des здесь — это de и les вместе."],
+  ["tr","Где отдел пальто ?",["Où est le rayon des manteaux ?","Où est le rayon manteaux ?","Où se trouve le rayon des manteaux ?","Le rayon des manteaux, c'est où ?"],"Rayon — отдел; пальто во множественном числе."]
+ ]},
+{"id":"a2-13-06","type":"grammar","goal":"Сказать «самый» и «лучше всех»",
+ "new":[
+  ["rule","Le plus, le moins — самый","Артикль + plus/moins + прилагательное, дальше de. Короткие beau, petit, grand стоят перед существительным.",[["le plus beau manteau de Paris","самое красивое пальто Парижа"],["la robe la plus chère","самое дорогое платье"],["les moins chers","самые дешёвые"]]],
+  ["rule","Le meilleur и le mieux","Bon → le meilleur (какой?), bien → le mieux (как?).",[["la meilleure boutique","лучший бутик"],["C'est Inès qui dessine le mieux.","Инес рисует лучше всех."]]]
+ ],
+ "tasks":[
+  ["pick","C'est le plus beau magasin ___ quartier.","Это самый красивый магазин квартала.",["du","de le","que le"],"После превосходной степени «где» вводится через de."],
+  ["pick","De toutes les robes, la rouge est ___ chère.","Из всех платьев красное самое дорогое.",["la plus","le plus","plus"],"Robe женского рода, а «самый» требует артикля."],
+  ["gap","Camille a {la} robe {la} plus originale.","У Камий самое необычное платье.",["le","les"],"Если прилагательное после существительного, артикль повторяется."],
+  ["fix","Paul fait le mieux pain de la rue.","mieux","meilleur","Поль печёт лучший хлеб на улице.","Какой хлеб? Mieux отвечает только на «как»."],
+  ["build","Ces bottes sont les moins chères du magasin.","Эти сапоги самые дешёвые в магазине.",["plus","cher"],"Moins chères — «самые дешёвые»."],
+  ["listen","C'est Odette qui s'habille le mieux.","Что сказано об Одетт?",["Она одевается лучше всех","Она одевается не хуже других","Она одевается дороже всех"],"Le mieux — лучше всех."],
+  ["pairs",[["le plus grand","самый большой"],["le moins grand","наименее большой"],["la meilleure","самая лучшая"],["le mieux","лучше всех"],["les plus beaux","самые красивые"]]],
+  ["tr","Это самое красивое пальто в Париже.",["C'est le plus beau manteau de Paris."],"Beau — перед существительным; «в Париже» — de Paris."],
+  ["tf","В «le plus beau chapeau» прилагательное стоит перед существительным.",true,"Beau сохраняет своё обычное место."],
+  ["gap","Voici {les} plus {belles} chaussures de la boutique.","Вот самые красивые туфли в бутике.",["la","beaux"],"Chaussures — женского рода и их пара: согласуйте оба слова."],
+  ["dict","C'est mon meilleur souvenir de Paris.","Это моё лучшее воспоминание о Париже.","С притяжательным словом артикль не нужен."],
+  ["pick","Quel est le film ___ étrange de la semaine ?","Какой фильм самый странный на этой неделе?",["le plus","la plus","plus de"],"Film — мужской род, артикль нужен ещё раз."]
+ ]},
+{"id":"a2-13-07","type":"listen","goal":"Понять намёки в примерочной",
+ "new":[
+  ["word","Ça te va bien.","Тебе идёт.","Ce bleu te va bien.","Этот синий тебе идёт."],
+  ["word","serré","тесный, узкий","Le pantalon est un peu serré.","Брюки немного узкие.","pantalon"],
+  ["word","large","широкий","La veste est trop large.","Куртка слишком широкая."],
+  ["word","franchement","честно говоря","Franchement, je préfère l'autre.","Честно говоря, мне больше нравится другое."],
+  ["word","un miroir","зеркало","Regarde-toi dans le miroir.","Посмотри на себя в зеркало.","miroir"]
+ ],
+ "audio":[
+  ["f","Alors, Karim, tu sors de cette cabine ?","Ну, Карим, ты выйдешь из примерочной?"],
+  ["m","J'arrive. Voilà. C'est pour le mariage de ma sœur. Qu'est-ce que tu en penses ?","Иду. Вот. Это на свадьбу сестры. Что скажешь?"],
+  ["f","La couleur est… intéressante. Vert pomme, c'est courageux.","Цвет… интересный. Яблочно-зелёный — это смело."],
+  ["m","La vendeuse dit que ça me va très bien.","Продавщица говорит, что мне очень идёт."],
+  ["f","La vendeuse est très gentille. La veste n'est pas un peu serrée ?","Продавщица очень добрая. А пиджак не тесноват?"],
+  ["m","Un peu. Je ne peux pas lever les bras. Ni respirer.","Немного. Не могу поднять руки. И дышать."],
+  ["f","Essaie la bleue, là. Elle est plus large et, franchement, plus discrète.","Примерь вон тот синий. Он посвободнее и, честно говоря, поскромнее."],
+  ["m","Tu as raison. Le jour du mariage, on doit regarder la mariée, pas moi.","Ты права. На свадьбе смотреть должны на невесту, а не на меня."]
+ ],
+ "tasks":[
+  ["@pick","Где идёт разговор?",null,["У примерочной в магазине","На свадьбе сестры","В кабинете врача"],"Карим выходит из кабины."],
+  ["@pick","Для чего Карим выбирает одежду?",null,["Для свадьбы сестры","Для новой работы","Для концерта в караоке"],"Он сам это объясняет, выйдя из кабины."],
+  ["@tf","La veste verte est trop large.",false,"Карим не может поднять руки."],
+  ["@pick","Что думает подруга о зелёном пиджаке?",null,["Он ей не нравится, но она говорит это мягко","Она в полном восторге от цвета","Ей совершенно всё равно"],"«Интересный» и «смело» — вежливые намёки."],
+  ["@pick","Quelle veste conseille-t-elle ?","Какой пиджак она советует?",["la bleue","la noire","la blanche"],"Слушайте «Essaie la…»."],
+  ["@listen","La vendeuse est très gentille.","Что она имеет в виду?",["Продавщица льстит и не говорит правду","Продавщица дала им скидку","Продавщица угостила их кофе"],"Это ответ на слова «продавщица говорит, что идёт»."],
+  ["pairs",[["serré","тесный"],["large","широкий"],["discret","скромный, неброский"],["courageux","смелый"],["la mariée","невеста"]]],
+  ["gap","La jupe est trop {serrée} et les manches sont trop {larges}.","Юбка слишком тесная, а рукава слишком широкие.",["serré","large"],"Согласуйте с юбкой и с рукавами."],
+  ["tr","Тебе это очень идёт.",["Ça te va très bien.","Cela te va très bien."],"Aller + кому: ça te va."],
+  ["build","Regarde-toi dans le miroir.","Посмотри на себя в зеркало.",["te","à"],"В повелении te превращается в toi."],
+  ["dict","Franchement, je préfère la bleue.","Честно говоря, мне больше нравится синий.","La bleue — без существительного: «синяя» вещь."]
+ ]},
+{"id":"a2-13-08","type":"read","goal":"Пройти тест из журнала",
+ "new":[
+  ["word","un acheteur / une acheteuse","покупатель / покупательница","Hugo est un acheteur pressé.","Юго — торопливый покупатель."],
+  ["word","dépenser","тратить","Elle dépense trop.","Она тратит слишком много."],
+  ["word","hésiter","колебаться","J'hésite entre deux sacs.","Выбираю между двумя сумками и не могу решиться."],
+  ["word","une vitrine","витрина","La robe est dans la vitrine.","Платье в витрине.","robe"],
+  ["word","la plupart du temps","чаще всего","La plupart du temps, je regarde seulement.","Чаще всего я только смотрю."]
+ ],
+ "text":{"title":"Test : quel acheteur êtes-vous ?","lines":[
+  ["Question 1. Vous voyez un très beau manteau dans une vitrine.","Вопрос 1. Вы видите в витрине очень красивое пальто."],
+  ["A : vous entrez et vous l'achetez tout de suite.","A: заходите и сразу покупаете."],
+  ["B : vous attendez les soldes.","B: ждёте распродажи."],
+  ["C : vous prenez une photo et vous demandez à vos amis.","C: фотографируете и спрашиваете друзей."],
+  ["Question 2. Au marché aux puces, vous trouvez une vieille lampe.","Вопрос 2. На блошином рынке вы находите старую лампу."],
+  ["A : elle est à vous en une minute.","A: через минуту она ваша."],
+  ["B : vous demandez un meilleur prix.","B: просите цену получше."],
+  ["C : vous hésitez une heure, puis elle est déjà vendue.","C: колеблетесь час, а потом её уже продали."],
+  ["Comptez vos réponses et lisez les résultats.","Посчитайте ответы и прочитайте результаты."],
+  ["Plus de A : vous êtes rapide comme l'éclair, mais votre porte-monnaie pleure.","Больше A: вы быстры как молния, но ваш кошелёк плачет."],
+  ["Plus de B : vous êtes le roi ou la reine des bonnes affaires.","Больше B: вы король или королева выгодных покупок."],
+  ["Plus de C : vous dépensez peu, parce que vous réfléchissez trop longtemps !","Больше C: вы тратите мало, потому что слишком долго думаете!"]
+ ],"gl":{"marché aux puces":"блошиный рынок","éclair":"молния","porte-monnaie":"кошелёк","pleure":"плачет","bonnes affaires":"выгодные покупки","réfléchissez":"размышляете"}},
+ "tasks":[
+  ["@pick","Что это за текст?",null,["Шутливый тест о привычках покупателей","Объявление о распродаже пальто","Каталог старых ламп"],"Есть вопросы, варианты и результаты."],
+  ["@pick","Где находят старую лампу?",null,["На блошином рынке","В витрине бутика","У друзей дома"],"Смотрите второй вопрос."],
+  ["@tf","Avec beaucoup de C, on dépense beaucoup d'argent.",false,"Прочитайте последнюю строку."],
+  ["@pick","Réponse B à la question 1 : que fait-on ?","Вариант B первого вопроса: что делают?",["on attend les soldes","on achète tout de suite","on appelle ses amis"],"Терпеливый покупатель не спешит."],
+  ["@pick","Кто «король выгодных покупок»?",null,["У кого больше всего B","У кого больше всего A","У кого больше всего C"],"Найдите слова bonnes affaires."],
+  ["@tf","La personne « A » réfléchit très longtemps.",false,"Её сравнивают с молнией."],
+  ["pairs",[["tout de suite","сразу"],["hésiter","колебаться"],["dépenser","тратить"],["une vitrine","витрина"],["peu","мало"]]],
+  ["gap","J'{hésite} {entre} le sac noir et le sac rouge.","Не могу выбрать между чёрной и красной сумкой.",["dépense","sur"],"Колебаться между двумя вещами."],
+  ["order",["Je vois une lampe.","Je demande le prix.","J'hésite une heure.","La lampe est déjà vendue."],"История покупателя типа C."],
+  ["tr","Я трачу слишком много.",["Je dépense trop.","Je dépense trop d'argent."],"Trop стоит после глагола."],
+  ["dict","La plupart du temps, je regarde seulement.","Чаще всего я только смотрю.","La plupart — t не читается."],
+  ["build","Elle demande toujours un meilleur prix.","Она всегда просит цену получше.",["plus","bon"],"«Получше» от bon — meilleur."]
+ ]},
+{"id":"a2-13-09","type":"talk","goal":"Обменять покупку в магазине",
+ "new":[
+  ["word","le ticket de caisse","кассовый чек","Vous avez le ticket de caisse ?","У вас есть чек?"],
+  ["word","échanger","обменять","Je voudrais échanger ce pull.","Я хотел бы обменять этот свитер.","pull"],
+  ["word","rembourser","вернуть деньги","Vous pouvez me rembourser ?","Вы можете вернуть мне деньги?"],
+  ["word","un trou","дырка","Il y a un trou dans la poche.","В кармане дырка."],
+  ["word","un avoir","кредит магазина (вместо денег)","On vous fait un avoir.","Мы оформим вам кредит на покупки."]
+ ],
+ "tasks":[
+  ["say","Bonjour, je voudrais échanger ce pull.","Здравствуйте, я хочу обменять этот свитер."],
+  ["say","Il y a un trou dans la manche.","В рукаве дырка."],
+  ["say","J'ai gardé le ticket, le voici.","Чек у меня сохранился, вот он."],
+  ["say","Vous pouvez me rembourser, s'il vous plaît ?","Вы можете вернуть мне деньги, пожалуйста?"],
+  ["say","Un avoir ? Bon, d'accord, merci.","Кредит на покупки? Ну ладно, спасибо."],
+  ["pick","Vous avez le ticket ? — ___","Чек у вас есть, и вы его отдаёте.",["Oui, le voilà.","Oui, la voilà.","Oui, les voilà."],"Ticket — мужской род, один."],
+  ["order",["Bonjour, je peux vous aider ?","Je voudrais échanger ces gants.","Vous avez le ticket ?","Oui, le voici.","Très bien, choisissez une autre paire."],"Приветствие, просьба, вопрос о чеке, чек, решение."],
+  ["listen","Désolée, on ne rembourse pas, mais on peut échanger.","Что отвечает продавщица?",["Деньги не вернут, но вещь обменяют","Деньги вернут, но обменять нельзя","Ничего сделать нельзя"],"Ne… pas стоит только при первом глаголе."],
+  ["tr","Я хочу обменять это платье.",["Je voudrais échanger cette robe.","Je veux échanger cette robe.","J'aimerais échanger cette robe."],"Robe женского рода: cette."],
+  ["pick","La taille ne va pas. Que demandez-vous ?","Размер не подошёл. О чём вы попросите?",["Je peux l'échanger ?","Je peux le garder ?","Je peux le payer ?"],"Нужна другая вещь вместо этой."],
+  ["build","J'ai acheté cette jupe samedi dernier.","Я купил эту юбку в прошлую субботу.",["suis","dernière"],"Acheter с avoir; samedi мужского рода."]
+ ]},
+{"id":"a2-13-10","type":"write","goal":"Написать в магазин об ошибке",
+ "new":[
+  ["word","une commande","заказ","Ma commande est arrivée lundi.","Мой заказ пришёл в понедельник."],
+  ["word","recevoir (j'ai reçu)","получать (я получил)","J'ai reçu un paquet étrange.","Пришла странная посылка."],
+  ["word","au lieu de","вместо","Un pull vert au lieu d'un pull bleu.","Зелёный свитер вместо синего."],
+  ["word","une erreur","ошибка","C'est sûrement une erreur.","Это наверняка ошибка."],
+  ["word","Cordialement","С уважением","Cordialement, Sacha Morel.","С уважением, Саша Морель."]
+ ],
+ "tasks":[
+  ["pick","J'ai commandé une écharpe bleue, mais j'ai ___ une écharpe verte.","Я заказывал синий шарф, а получил зелёный.",["reçu","recevoir","reçois"],"После ai нужно причастие."],
+  ["pairs",[["une commande","заказ"],["une erreur","ошибка"],["au lieu de","вместо"],["Cordialement","С уважением"],["un paquet","посылка"]]],
+  ["gap","J'ai reçu une jupe {au} lieu {d'}une robe.","Вместо платья пришла юбка.",["en","de"],"Au lieu de, перед гласной de → d'."],
+  ["fix","Sur la photo, le robe est bleue.","le","la","На фото платье синее.","Robe женского рода."],
+  ["build","Pouvez-vous échanger ce pull ?","Можете обменять этот свитер?",["cette","de"],"После pouvoir — инфинитив без предлога."],
+  ["tr","Это, наверное, ошибка.",["C'est sûrement une erreur.","C'est peut-être une erreur.","C'est sans doute une erreur."],"Erreur женского рода: une."],
+  ["order",["Madame, Monsieur,","J'ai commandé un manteau noir.","Mais j'ai reçu un manteau rose.","Pouvez-vous l'échanger ?","Cordialement,"],"Обращение, заказ, проблема, просьба, подпись."],
+  ["listen","La couleur n'est pas la même que sur la photo.","На что жалуется клиент?",["Цвет не такой, как на фото","Фото так и не пришло","Размер не такой, как в заказе"],"La même que — такая же, как."],
+  ["tf","«Madame, Monsieur» подходит для письма в магазин.",true,"Так пишут, когда не знают, кто прочтёт."],
+  ["dict","Ma commande est arrivée hier.","Мой заказ пришёл вчера.","Arriver с être, commande женского рода: arrivée."],
+  ["pick","Comment terminer une lettre à un magasin ?","Как закончить письмо в магазин?",["Cordialement","Gros bisous","Salut, toi"],"С незнакомыми — только вежливая формула."]
+ ],
+ "compose":{"kind":"lettre","task":"Напишите в интернет-магазин: что вы заказали, что получили вместо этого, о чём просите. Начните и закончите вежливо.","min":35,"max":90,"check":[["Обращение",["madame","monsieur","bonjour"]],["Что случилось",["j'ai commandé","j'ai reçu","au lieu"]],["Просьба",["pouvez-vous","je voudrais","j'aimerais","pourriez-vous"]],["Подпись",["cordialement","merci","bonne journée"]]],"self":["Согласованы ли цвета с родом вещи?","Есть ли j'ai перед commandé и reçu?","Всё ли письмо на vous?"],"model":"Madame, Monsieur, la semaine dernière, j'ai commandé un pull bleu. Sur la photo, il est magnifique. Mais j'ai reçu un pull vert, et il est beaucoup trop grand. Pouvez-vous l'échanger, s'il vous plaît ? Merci d'avance. Cordialement, Sacha Morel","modelRu":"Здравствуйте! На прошлой неделе я заказывал синий свитер. На фото он великолепен. Но мне пришёл зелёный, и он намного больше нужного. Не могли бы вы его обменять? Заранее спасибо. С уважением, Саша Морель"}}
+]

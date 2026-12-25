@@ -1,0 +1,245 @@
+[
+{"id":"a2-n12","type":"words","goal":"Описать квартиру и мебель",
+ "new":[
+  ["word","le mètre carré","квадратный метр","Le studio fait vingt mètres carrés.","В студии двадцать квадратных метров."],
+  ["word","la pièce","комната","L'appartement a deux pièces.","В квартире две комнаты."],
+  ["word","le salon","гостиная","Le canapé est dans le salon.","Диван в гостиной.","canape"],
+  ["word","la salle de bains","ванная","La salle de bains est petite.","Ванная маленькая."],
+  ["word","la cuisine","кухня","On mange dans la cuisine.","Мы едим на кухне.","frigo"],
+  ["word","l'étagère","полка","Mes livres sont sur l'étagère.","Мои книги на полке.","etagere"],
+  ["word","le miroir","зеркало","Il y a un miroir à l'entrée.","У входа висит зеркало.","miroir"],
+  ["word","partout","везде","Il y a des plantes partout.","Растения повсюду.","plante"]
+ ],
+ "tasks":[
+  ["img","salon: canape, chat noir sur canape, etagere droite canape","Что в гостиной?",["Un chat est sur le canapé, près de l'étagère.","Un chat est sous le canapé, près du miroir.","Un chien est sur le canapé, près de la table."],"Кот на диване, справа полка."],
+  ["pairs",[["la pièce","комната"],["le salon","гостиная"],["la salle de bains","ванная"],["l'étagère","полка"],["le miroir","зеркало"],["partout","везде"]]],
+  ["pick","Квартира в 40 « mètres carrés » — это…",null,["40 квадратных метров","40 метров в длину","4 комнаты"],"Carré — квадратный."],
+  ["listen","Mon appartement a trois pièces et une petite cuisine.","Что в квартире?",["Три комнаты и маленькая кухня","Три кухни и маленькая комната","Две комнаты и большая кухня"],"Trois pièces — три комнаты, кухню считают отдельно."],
+  ["gap","Il y a un {miroir} à l'entrée et des livres sur l'{étagère}.","У входа зеркало, а на полке книги.",["fenêtre","canapé"],"Entrée — вход; перед гласной l'."],
+  ["build","Chez moi, il y a beaucoup de plantes.","У меня дома много растений.",["des","Dans"],"Chez moi — «у меня дома»; после beaucoup — de."],
+  ["fix","La salon est petit mais très clair.","La","Le","Гостиная маленькая, но очень светлая.","Salon мужского рода, хотя «гостиная» — женского."],
+  ["pick","Где обычно стоит холодильник?",null,["dans la cuisine","dans la salle de bains","sur l'étagère"],"Cuisine — кухня."],
+  ["tr","Мой письменный стол стоит перед окном.",["Mon bureau est devant la fenêtre."],"Devant — перед."],
+  ["tf","«Une pièce» может значить и «комната», и «монета».",true,"Слово многозначное: по контексту — комната или монетка."],
+  ["dict","La salle de bains est au fond.","Ванная в глубине.","Bains — всегда с s в этом выражении."]
+ ]},
+{"id":"a2-05-02","type":"grammar","goal":"Поставить прилагательное на место",
+ "new":[
+  ["rule","До или после","Обычно прилагательное идёт после слова. Но короткие и частые — до: petit, grand, beau, joli, vieux, nouveau, bon, jeune.",[["une table ronde","круглый стол"],["un appartement clair","светлая квартира"],["une petite cuisine","маленькая кухня"],["un joli balcon","милый балкончик"]]],
+  ["rule","Beau, nouveau, vieux","Перед мужским словом на гласную или h: bel, nouvel, vieil. Женские формы: belle, nouvelle, vieille.",[["un bel appartement","красивая квартира"],["un vieil immeuble","старый дом"],["un nouvel ami","новый друг"],["une vieille lampe","старая лампа"]]]
+ ],
+ "tasks":[
+  ["pick","Инес любуется квартирой : « Quel ___ appartement ! »","«Какая красивая квартира!»",["bel","beau","belle"],"Appartement — мужского рода и начинается с гласной."],
+  ["pairs",[["un vieux fauteuil","старое кресло"],["un vieil escalier","старая лестница"],["une vieille clé","старый ключ"],["de vieux meubles","старая мебель"]]],
+  ["gap","C'est un {nouvel} immeuble avec une {belle} cour.","Это новый дом с красивым двором.",["nouveau","beau"],"Immeuble — гласная: nouvel; cour — женский род."],
+  ["build","J'ai une petite table ronde.","У меня маленький круглый стол.",["petit","rond"],"Petite — до слова, ronde — после."],
+  ["fix","C'est un vieux hôtel.","vieux","vieil","Это старый отель.","Перед немой h — vieil."],
+  ["listen","Elle a une jolie chambre claire.","Какая у неё комната?",["Милая и светлая","Большая и тёмная","Красивая, но старая"],"Jolie — милая, claire — светлая."],
+  ["pick","Выберите правильный порядок.",null,["un grand miroir rouge","un rouge grand miroir","un miroir grand rouge"],"Grand — до слова, цвет — после."],
+  ["tf","Цвета во французском обычно стоят перед существительным.",false,"Цвет идёт после: une porte bleue."],
+  ["img","salon: table, lampe rouge sur table, chat noir sous table","Что на картинке?",["une lampe rouge et un chat noir","une lampe noire et un chat rouge","une rouge lampe et un noir chat"],"Цвет стоит после слова и совпадает с ним."],
+  ["tr","Это старая красная лампа.",["C'est une vieille lampe rouge."],"Vieille — до, rouge — после."],
+  ["dict","Un bel escalier en bois.","Красивая деревянная лестница.","Bel перед гласной, звучит со связкой."]
+ ]},
+{"id":"a2-05-03","type":"listen","goal":"Заметить, о чём молчит агент",
+ "new":[
+  ["word","lumineux","светлый, солнечный","Le salon est très lumineux.","Гостиная очень светлая."],
+  ["word","le charme","шарм, обаяние","Cette maison a du charme.","В этом доме есть шарм."],
+  ["word","le loyer","арендная плата","Le loyer est cher.","Аренда дорогая."],
+  ["word","visiter","осматривать (жильё, музей)","Je visite un studio à midi.","В полдень смотрю студию."]
+ ],
+ "audio":[
+  ["m","Entrez, entrez ! Regardez ce salon : très lumineux, beaucoup de charme.","Входите, входите! Посмотрите на гостиную: очень светлая, столько шарма."],
+  ["f","Lumineux ? La fenêtre est toute petite.","Светлая? Окно же крошечное."],
+  ["m","Petite, mais très charmante. Et la cuisine est pratique : tout est à côté.","Маленькое, но очаровательное. А кухня удобная: всё под рукой."],
+  ["f","La cuisine est dans un placard.","Кухня помещается в шкафу."],
+  ["m","C'est moderne ! Et le quartier est très calme.","Это современно! И район очень тихий."],
+  ["f","Et ce bruit, c'est quoi ?","А что это за шум?"],
+  ["m","Quel bruit ? Ah, le métro. Il passe seulement toutes les trois minutes.","Какой шум? А, метро. Всего-то каждые три минуты."],
+  ["f","Je vois. Et le loyer ?","Понятно. А аренда?"],
+  ["m","Mille deux cents euros par mois.","Тысяча двести евро в месяц."],
+  ["f","Et l'ascenseur ?","А лифт?"],
+  ["m","L'ascenseur ? Au sixième étage, on fait du sport. C'est gratuit !","Лифт? На шестом этаже у вас будет спорт. И бесплатно!"]
+ ],
+ "tasks":[
+  ["@pick","Кто разговаривает?",null,["Агент и будущая квартирантка","Два соседа по дому","Мастер и хозяйка кафе"],"Он расхваливает, она спрашивает про loyer."],
+  ["@pick","Как агент описывает квартиру?",null,["Только хвалит","Честно перечисляет минусы","Советует не брать"],"Каждый недостаток он превращает в плюс."],
+  ["@tf","В квартире тихо: шума нет.",false,"Мимо каждые три минуты идёт метро."],
+  ["@pick","Où est la cuisine ?","Где кухня?",["dans un placard","dans le salon","sur le balcon"],"Слова гостьи: dans un placard."],
+  ["@pick","Что значит «on fait du sport» на шестом этаже?",null,["Лифта нет, ходить пешком","В доме есть спортзал","Рядом стадион"],"Агент уходит от вопроса об ascenseur."],
+  ["pairs",[["lumineux","светлый"],["le loyer","арендная плата"],["par mois","в месяц"],["le placard","встроенный шкаф"],["pratique","удобный"]]],
+  ["listen","Le loyer est de neuf cents euros par mois.","Сколько платить в месяц?",["900 евро","800 евро","1900 евро"],"Neuf cents — девятьсот."],
+  ["@order",["Свет в гостиной","Кухня","Шум метро","Цена и лифт"],"Гостиная, кухня, шум, деньги и лифт."],
+  ["gap","Le {loyer} est cher et il n'y a pas {d'}ascenseur.","Аренда дорогая, и лифта нет.",["de","un"],"Перед гласной pas de превращается в pas d'."],
+  ["tr","Эта квартира очень светлая.",["Cet appartement est très lumineux."],"Cet — перед мужским словом на гласную."],
+  ["dict","Je voudrais visiter le studio.","Я хотела бы посмотреть студию.","Жильё не «смотрят», а visitent."]
+ ]},
+{"id":"a2-05-04","type":"grammar","goal":"Сказать, чьё это",
+ "new":[
+  ["rule","Наш, ваш, их","Один предмет: notre, votre, leur — для обоих родов. Много: nos, vos, leurs.",[["notre cour / nos clés","наш двор / наши ключи"],["votre chat / vos chats","ваш кот / ваши коты"],["leur porte / leurs portes","их дверь / их двери"]]],
+  ["rule","Leur или son","Son, sa, ses — один хозяин. Leur, leurs — хозяев несколько.",[["Paul cherche son chien.","Поль ищет свою собаку."],["Les Morel cherchent leur chien.","Морели ищут свою собаку."],["Ils aiment leurs voisins.","Они любят своих соседей."]]]
+ ],
+ "tasks":[
+  ["pick","Консьержка говорит семье Морель : « Voilà ___ clés. »","«Вот ваши ключи».",["vos","votre","leur"],"Обращаются к самим Морелям, а ключей несколько."],
+  ["gap","Nous aimons {notre} cour et {nos} voisins.","Мы любим наш двор и наших соседей.",["notres","leur"],"Двор один — notre, соседей много — nos."],
+  ["fix","Les étudiants rangent sa chambre commune.","sa","leur","Студенты убирают свою общую комнату.","Хозяев несколько, комната одна: leur."],
+  ["pairs",[["mon chat","мой кот"],["son chat","его или её кот"],["notre chat","наш кот"],["leur chat","их кот"],["vos chats","ваши коты"]]],
+  ["listen","Leurs fenêtres donnent sur notre jardin.","Что выходит в сад?",["Их окна — в наш сад","Наши окна — в их сад","Его окно — в наш сад"],"Leurs — их, notre — наш."],
+  ["build","Est-ce que c'est votre vélo dans la cour ?","Это ваш велосипед во дворе?",["vos","sur"],"Велосипед один: votre."],
+  ["pick","Juliette et Marc promènent ___ deux chiens.","Жюльетт и Марк выгуливают двух своих собак.",["leurs","leur","ses"],"Двое хозяев и две собаки: leurs."],
+  ["tf","«Leur» перед «maison» меняется на «leure», потому что maison женского рода.",false,"Leur не имеет женской формы."],
+  ["pick","Одетт про соседку: « Elle adore ___ plantes. »","«Она обожает свои растения».",["ses","leurs","sa"],"Хозяйка одна, растений много: ses."],
+  ["tr","Это наш дом, а вот их машина.",["C'est notre maison et voilà leur voiture.","C'est notre immeuble et voilà leur voiture."],"Notre и leur — в единственном числе."],
+  ["dict","Vos voisins ont vendu leur appartement.","Ваши соседи продали квартиру.","Leur без s: квартира одна, связки со звуком [z] нет."]
+ ]},
+{"id":"a2-05-05","type":"words","goal":"Описать форму, материал и возраст вещи",
+ "new":[
+  ["word","la brocante","барахолка","J'adore les brocantes du dimanche.","Обожаю воскресные барахолки."],
+  ["word","en bois","из дерева","C'est une boîte en bois.","Это деревянная коробка."],
+  ["word","en métal","из металла","La lampe est en métal.","Лампа металлическая.","lampe"],
+  ["word","en verre","из стекла","Un vase en verre bleu.","Ваза из синего стекла."],
+  ["word","rond","круглый","Un miroir rond.","Круглое зеркало.","miroir"],
+  ["word","carré","квадратный","Une table carrée.","Квадратный стол.","table"],
+  ["word","ancien","старинный","Une montre ancienne.","Старинные часы.","montre"],
+  ["word","neuf, neuve","новёхонький, не бывший в деле","Il est presque neuf.","Он почти новый."]
+ ],
+ "tasks":[
+  ["pick","Ножки и крышка стола — из дерева. Это стол…",null,["en bois","en verre","en métal"],"Bois — древесина."],
+  ["pairs",[["en bois","из дерева"],["en verre","из стекла"],["rond","круглый"],["carré","квадратный"],["ancien","старинный"]]],
+  ["img","marche: table, horloge sur table, lampe droite table","Что на прилавке?",["Une horloge sur la table et une lampe à côté","Une lampe sur la table et un miroir à côté","Une montre sous la table et une valise à côté"],"Horloge — настольные или настенные часы, справа лампа."],
+  ["listen","C'est un vieux plateau rond en métal.","Что за вещь?",["Старый круглый металлический поднос","Новая квадратная деревянная доска","Старая круглая стеклянная тарелка"],"Plateau — поднос, métal — металл."],
+  ["gap","La montre est {ancienne}, mais le bracelet est {neuf}.","Часы старинные, а ремешок новый.",["ancien","neuve"],"Montre женского рода, bracelet мужского."],
+  ["pick","«Neuf» на ценнике у стула — это…",null,["новый, не бывший в деле","старинный, с историей","сделанный из дерева"],"О вещи neuf значит «не бывший в деле»; как число это «девять»."],
+  ["build","Je cherche une petite boîte en bois.","Я ищу маленькую деревянную коробку.",["de","petit"],"Материал — через en, после слова."],
+  ["fix","C'est un table carrée.","un","une","Это квадратный стол.","Table женского рода, carrée это подсказывает."],
+  ["tr","Это старинное круглое зеркало.",["C'est un miroir rond ancien.","C'est un miroir ancien et rond.","C'est un vieux miroir rond."],"Форма и возраст — вокруг miroir."],
+  ["tf","«Une brocante» — это место, где продают старые вещи.",true,"Там и ищут сокровища за пару евро."],
+  ["dict","Cet objet a au moins cent ans.","Этому предмету минимум сто лет.","Au moins — «по крайней мере»."]
+ ]},
+{"id":"a2-05-06","type":"grammar","goal":"Выбрать à, de или en",
+ "new":[
+  ["rule","Для чего: à","Tasse à café — чашка, предназначенная для кофе. Неважно, пустая она или нет.",[["une tasse à café","кофейная чашка"],["une cuillère à soupe","столовая ложка"],["un sac à dos","рюкзак"]]],
+  ["rule","С чем внутри и из чего","De — что внутри сейчас: une tasse de café. En — из чего сделано: une tasse en verre.",[["une tasse de thé","чашка чая"],["un verre de lait","стакан молока"],["un sac en papier","бумажный пакет"]]]
+ ],
+ "tasks":[
+  ["pick","На барахолке Нина берёт пустую посуду: « Une jolie tasse ___ café. »","«Милая кофейная чашка».",["à","de","au"],"Пустая, для кофе — назначение: à."],
+  ["pick","Колетт смотрит, как Камиль несёт полную чашку: « Une tasse ___ café bien chaud. »","«Чашка горячего кофе».",["de","à","en"],"Внутри кофе прямо сейчас — de."],
+  ["gap","Un sac {en} cuir et un verre {à} vin.","Кожаная сумка и винный бокал.",["avec","au"],"Материал — en, назначение — à."],
+  ["pairs",[["un verre d'eau","стакан воды"],["un verre à eau","стакан для воды"],["un verre en plastique","пластиковый стакан"],["une boîte à thé","чайница"],["une boîte en métal","металлическая коробка"]]],
+  ["listen","Il me faut une brosse à dents.","Что нужно?",["Зубная щётка","Зубная паста","Щётка для волос"],"Brosse à dents — щётка для зубов."],
+  ["tf","«Un verre de vin» — это пустой бокал для вина.",false,"Это бокал с вином; пустой — un verre à vin."],
+  ["build","J'achète une vieille boîte à bijoux.","Я покупаю старую шкатулку для украшений.",["de","vieux"],"Для украшений — à bijoux."],
+  ["fix","Je voudrais une cuillère de soupe propre.","de","à","Мне бы чистую столовую ложку.","Прибор называют по назначению: cuillère à soupe."],
+  ["pick","Что сделано из дерева?",null,["une chaise en bois","une chaise à bois","une chaise au bois"],"Из чего сделано — en."],
+  ["tr","Чашка чая и чайная ложка, пожалуйста.",["Une tasse de thé et une cuillère à café, s'il vous plaît.","Une tasse de thé et une petite cuillère, s'il vous plaît.","Une tasse de thé et une cuillère à thé, s'il vous plaît."],"Содержимое — de, назначение — à; чайная ложка по-французски — cuillère à café."],
+  ["dict","Un moulin à café très ancien.","Очень старая кофемолка.","Moulin à café — мельница для кофе."]
+ ]},
+{"id":"a2-05-07","type":"listen","goal":"Проследить, как торгуются за лампу",
+ "new":[
+  ["word","vendre","продавать","Je vends une vieille radio.","Продаю старое радио."],
+  ["word","trop cher","слишком дорого","C'est trop cher pour moi.","Для меня это слишком дорого."],
+  ["word","le dernier prix","окончательная цена","Quel est votre dernier prix ?","Ваша последняя цена?"],
+  ["word","marcher","работать (о приборе)","La radio marche très bien.","Радио отлично работает."]
+ ],
+ "audio":[
+  ["f","Monsieur, elle coûte combien, la lampe verte ?","Месье, сколько стоит зелёная лампа?"],
+  ["m","Quarante euros. C'est une lampe très ancienne, regardez bien.","Сорок евро. Это очень старинная лампа, посмотрите хорошенько."],
+  ["f","Quarante ? C'est trop cher. Elle marche ?","Сорок? Слишком дорого. Она работает?"],
+  ["m","Bien sûr ! Enfin… avec une nouvelle ampoule.","Конечно! Ну… с новой лампочкой."],
+  ["f","Et le fil est un peu vieux. Je vous donne quinze euros.","И провод староват. Даю пятнадцать евро."],
+  ["m","Quinze ! Elle appartient à ma grand-mère.","Пятнадцать! Она принадлежит моей бабушке."],
+  ["f","Alors votre grand-mère n'est pas très contente de vous.","Тогда бабушка вами не очень довольна."],
+  ["m","Trente euros, et c'est mon dernier prix.","Тридцать евро, и это моя последняя цена."],
+  ["f","Vingt-cinq, et j'achète aussi le petit miroir à trois euros.","Двадцать пять, и заодно беру зеркальце за три евро."],
+  ["m","D'accord. Vingt-huit euros en tout. Vous êtes terrible !","Идёт. Всего двадцать восемь евро. Вы ужасный покупатель!"]
+ ],
+ "tasks":[
+  ["@pick","Где это происходит?",null,["На барахолке","В магазине электроники","В музее"],"Старая лампа, торг, бабушка."],
+  ["@pick","Что делают собеседники?",null,["Торгуются","Чинят лампу","Ссорятся из-за зеркала"],"Цены идут вниз: 40, 30, 25."],
+  ["@tf","Лампа сразу работает без всяких доделок.",false,"Нужна новая ampoule."],
+  ["@pick","Quel est le premier prix de la lampe ?","Первая цена лампы?",["quarante euros","quatorze euros","trente euros"],"Самая первая названная сумма."],
+  ["@order",["Quarante","Quinze","Trente","Vingt-cinq"],"Цена продавца, встречная, уступка, новое предложение."],
+  ["@pick","Сколько она платит за всё?",null,["28 евро","25 евро","33 евро"],"Двадцать пять за лампу плюс три за зеркало."],
+  ["listen","Vous me la faites à dix euros ?","Что имеют в виду?",["Отдадите за десять евро?","Сделаете десять штук?","Подождёте десять минут?"],"Разговорная формула торга."],
+  ["pairs",[["vendre","продавать"],["acheter","покупать"],["l'ampoule","лампочка"],["le fil","провод"],["en tout","всего"]]],
+  ["gap","C'est {trop} cher : quel est votre {dernier} prix ?","Слишком дорого: ваша последняя цена?",["très","dernière"],"Trop — «слишком», prix мужского рода."],
+  ["build","Elle ne marche pas sans ampoule.","Без лампочки она не работает.",["avec","de"],"Marcher — о приборах «работать»."],
+  ["tr","Я даю вам двадцать евро.",["Je vous donne vingt euros.","Je vous propose vingt euros."],"Vous стоит перед глаголом."]
+ ]},
+{"id":"a2-05-08","type":"read","goal":"Расшифровать объявления о жилье",
+ "new":[
+  ["word","à louer","сдаётся","Studio à louer au Marais.","Сдаётся студия в Маре."],
+  ["word","cosy","уютный (в объявлениях)","Un studio très cosy.","Очень уютная студия."],
+  ["word","la kitchenette","мини-кухня","Il y a une kitchenette.","Есть мини-кухня."],
+  ["word","les charges","коммунальные платежи","Les charges sont comprises.","Коммунальные включены."],
+  ["word","meublé","с мебелью","Un appartement meublé.","Квартира с мебелью.","canape"]
+ ],
+ "text":{"title":"Trois annonces et leur traduction","lines":[
+  ["Annonce 1 : « Studio cosy de neuf mètres carrés, lit sous le plafond. »","Объявление 1: «Уютная студия 9 м², кровать под потолком»."],
+  ["Traduction : on ne peut pas s'asseoir dans le lit.","Перевод: сидеть в кровати не получится."],
+  ["Annonce 2 : « Deux pièces plein de charme, au sixième étage, à rénover. »","Объявление 2: «Двухкомнатная, полная шарма, шестой этаж, под ремонт»."],
+  ["Traduction : pas d'ascenseur, et la douche ne marche pas.","Перевод: лифта нет, и душ не работает."],
+  ["Annonce 3 : « Grand salon lumineux avec vue, quartier animé. »","Объявление 3: «Большая светлая гостиная с видом, оживлённый район»."],
+  ["Traduction : la vue donne sur un bar ouvert toute la nuit.","Перевод: окна выходят на бар, открытый всю ночь."],
+  ["Conseil de Karim, locataire depuis cinq ans : visitez toujours le soir.","Совет Карима, квартиросъёмщика с пятилетним стажем: всегда смотрите жильё вечером."],
+  ["Demandez si les charges sont comprises dans le loyer.","Спросите, входят ли коммунальные в арендную плату."],
+  ["Ouvrez les fenêtres, écoutez le bruit, essayez l'eau chaude.","Откройте окна, послушайте шум, проверьте горячую воду."],
+  ["Et méfiez-vous du mot « cosy » : il veut presque toujours dire « petit ».","И не доверяйте слову «cosy»: оно почти всегда значит «маленький»."],
+  ["Moi, j'habite dans un studio très cosy : je cuisine assis sur mon lit.","Сам я живу в очень «уютной» студии: готовлю, сидя на кровати."]
+ ],"gl":{"le plafond":"потолок","s'asseoir":"сесть","à rénover":"требует ремонта","animé":"оживлённый","méfiez-vous de":"остерегайтесь","le locataire":"квартиросъёмщик"}},
+ "tasks":[
+  ["@pick","Что делает этот текст?",null,["Шутливо переводит язык объявлений","Рекламирует три квартиры","Учит делать ремонт"],"После каждого объявления — «перевод»."],
+  ["@pick","Combien mesure le premier studio ?","Какова площадь первой студии?",["9 m²","19 m²","6 m²"],"В первом объявлении: neuf mètres carrés."],
+  ["@tf","Во второй квартире душ в порядке.",false,"По «переводу», душ не работает."],
+  ["@pick","Что на самом деле с «видом» из третьей квартиры?",null,["Видно ночной бар","Видно парк","Окон нет вовсе"],"Перевод гласит: la vue donne sur un bar."],
+  ["@pick","Quand faut-il visiter, selon Karim ?","Когда смотреть жильё, по совету Карима?",["le soir","à midi","tôt le matin"],"Совет Карима: visitez toujours le soir."],
+  ["@tf","Слово «cosy» в объявлении часто намекает на тесноту.",true,"Последняя строка: cosy почти всегда значит petit."],
+  ["pairs",[["à louer","сдаётся"],["meublé","с мебелью"],["les charges","коммунальные"],["la vue","вид"],["à rénover","под ремонт"]]],
+  ["gap","Les {charges} sont comprises dans le {loyer}.","Коммунальные входят в аренду.",["vue","lit"],"Charges — платежи, loyer — аренда."],
+  ["build","Ce studio meublé est à louer.","Эта меблированная студия сдаётся.",["meublée","Cette"],"Studio мужского рода."],
+  ["fix","La douche ne marchent pas.","marchent","marche","Душ не работает.","Душ один: глагол в единственном числе."],
+  ["tr","Здесь есть горячая вода?",["Il y a de l'eau chaude ici ?","Est-ce qu'il y a de l'eau chaude ici ?","Il y a de l'eau chaude ?"],"Eau женского рода: chaude."]
+ ]},
+{"id":"a2-05-09","type":"write","goal":"Написать объявление о продаже",
+ "new":[
+  ["word","à vendre","продаётся","Vélo à vendre.","Продаётся велосипед.","velo"],
+  ["word","le fauteuil","кресло","Le fauteuil est très confortable.","Кресло очень удобное."],
+  ["word","confortable","удобный, мягкий","Un canapé confortable.","Удобный диван.","canape"],
+  ["word","l'état","состояние","La lampe est en bon état.","Лампа в хорошем состоянии."],
+  ["word","grincer","скрипеть","La porte grince un peu.","Дверь слегка скрипит.","porte"]
+ ],
+ "tasks":[
+  ["pick","Вещь почти без следов использования. В объявлении пишут:",null,["en très bon état","à rénover","hors service"],"État — состояние, très bon — отличное."],
+  ["pairs",[["à vendre","продаётся"],["en bon état","в хорошем состоянии"],["confortable","удобный"],["grincer","скрипеть"],["le fauteuil","кресло"]]],
+  ["gap","À vendre : {vieux} fauteuil {en} bois.","Продаётся старое деревянное кресло.",["vieil","à"],"Fauteuil начинается с согласной: vieux."],
+  ["build","Il grince seulement quand on s'assoit.","Он скрипит, только когда садятся.",["si","à"],"Quand — «когда»."],
+  ["pick","Что в объявлении помогает покупателю решить?",null,["le prix et l'état","le prénom du chat","la météo du jour"],"Цена и состояние — главное."],
+  ["fix","La fauteuil est vert et confortable.","La","Le","Кресло зелёное и удобное.","Fauteuil — мужского рода."],
+  ["listen","Je le vends parce que je déménage.","Почему продают?",["Из-за переезда","Оно сломано","Надоел цвет"],"Déménager — переезжать."],
+  ["tr","Цена — тридцать евро, можно поторговаться.",["Le prix est de trente euros, à discuter.","Trente euros, prix à discuter."],"À discuter — «торг уместен»."],
+  ["dict","Il est un peu bavard.","Оно немного болтливое.","Fauteuil мужского рода, поэтому il."],
+  ["tf","«Prix à discuter» значит, что торговаться можно.",true,"Discuter — обсуждать: цену обсудим."],
+  ["tr","Мне оно очень нравится, но у меня мало места.",["Je l'aime beaucoup, mais j'ai peu de place."],"Peu de — мало, без артикля."]
+ ],
+ "compose":{"kind":"message","task":"Напишите объявление о продаже старой вещи с характером: что это, из чего, в каком состоянии, цена и почему продаёте.","min":35,"max":80,"check":[["Заголовок «продаётся»",["à vendre","je vends"]],["Материал или форма",["en bois","en métal","en verre","rond","carré"]],["Состояние",["état","neuf","neuve","ancien","vieux","vieille"]],["Цена",["euros","€","prix"]],["Причина",["parce que","car "]]],"self":["Прилагательные на месте: vieux перед словом, цвет после?","Совпадает ли род с существительным?","Указана ли цена?"],"model":"À vendre : vieux fauteuil vert en bois, très confortable et un peu bavard. Il est en bon état, mais il grince quand on s'assoit. Il adore les longues soirées et les chats. Je le vends parce que mon nouvel appartement est trop petit. Prix : quarante euros, à discuter.","modelRu":"Продаётся старое зелёное деревянное кресло, очень удобное и немного болтливое. Состояние хорошее, но скрипит, когда на него садятся. Обожает долгие вечера и кошек. Продаю, потому что моя новая квартира слишком мала. Цена сорок евро, торг уместен."}},
+{"id":"a2-05-10","type":"talk","goal":"Провести гостя по квартире",
+ "new":[
+  ["word","Faites comme chez vous.","Чувствуйте себя как дома.","Entrez et faites comme chez vous.","Входите и чувствуйте себя как дома."],
+  ["word","Je vous fais visiter ?","Показать вам квартиру?","Vous avez cinq minutes ? Je vous fais visiter ?","Есть пять минут? Показать квартиру?"],
+  ["word","Par ici.","Сюда.","Le salon, c'est par ici.","В гостиную — сюда."],
+  ["word","Ce n'est pas grand, mais…","Небольшая, зато…","Ce n'est pas grand, mais c'est chez moi.","Небольшая, зато своя."]
+ ],
+ "tasks":[
+  ["say","Entrez, faites comme chez vous !","Входите, чувствуйте себя как дома!"],
+  ["pick","Гость говорит : « C'est charmant chez vous ! » Ответ хозяина :",null,["Merci, c'est gentil !","Non, c'est à quel nom ?","Oui, l'addition !"],"На комплимент благодарят."],
+  ["say","Je vous fais visiter ?","Показать вам квартиру?"],
+  ["listen","Attention à la tête, le plafond est bas.","О чём предупреждают?",["Низкий потолок","Скользкий пол","Злая кошка"],"Plafond — потолок, bas — низкий."],
+  ["say","Par ici, c'est le salon.","Сюда, здесь гостиная."],
+  ["order",["Bonjour ! Entrez, je vous en prie.","Merci. Oh, quelle belle entrée !","Je vous fais visiter ?","Avec plaisir."],"Приветствие, комплимент, предложение, согласие."],
+  ["say","Et voici ma petite cuisine.","А вот моя маленькая кухня."],
+  ["gap","Ce n'est {pas} grand, mais c'est {très} calme.","Небольшая, зато очень тихая.",["de","beaucoup"],"Перед прилагательным — très, а не beaucoup."],
+  ["say","Vous prenez un thé sur le balcon ?","Выпьете чаю на балконе?"],
+  ["pick","«Je vous en prie» на пороге значит:",null,["Прошу вас, проходите","Умоляю, уходите","Я вам должен"],"Вежливое приглашение или «пожалуйста»."],
+  ["tr","Это мой любимый уголок.",["C'est mon coin préféré.","Voici mon coin préféré."],"Coin — уголок, préféré — после."]
+ ]}
+]

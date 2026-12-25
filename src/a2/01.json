@@ -1,0 +1,249 @@
+[
+{"id":"a2-01-01","type":"words","goal":"Поздороваться и завязать разговор",
+ "new":[
+  ["word","enchanté","очень приятно (при знакомстве)","Enchanté, je m'appelle Karim.","Очень приятно, меня зовут Карим."],
+  ["word","se connaître","быть знакомыми","On se connaît, non ?","Мы ведь знакомы, да?"],
+  ["word","le quartier","квартал, район","J'adore ce quartier.","Обожаю этот район."],
+  ["word","le voisin, la voisine","сосед, соседка","Odette est ma voisine.","Одетт — моя соседка."],
+  ["word","par ici","где-то здесь, поблизости","Vous habitez par ici ?","Вы живёте где-то поблизости?"],
+  ["word","nouveau, nouvelle","новый, новая","Je suis nouveau dans le quartier.","Я здесь недавно."],
+  ["word","souvent","часто","Je viens souvent ici.","Я часто сюда прихожу.","tasse"],
+  ["word","pas encore","ещё нет","Je ne connais pas encore la place.","Я пока не знаю эту площадь."]
+ ],
+ "tasks":[
+  ["pick","Под аркадами вам улыбается человек, которого вы где-то уже видели. Что спросить?",null,["Excusez-moi, on se connaît ?","Excusez-moi, c'est combien ?","Excusez-moi, il est quelle heure ?"],"Вопрос о знакомстве строится на глаголе se connaître."],
+  ["pairs",[["enchanté","очень приятно"],["le quartier","район"],["par ici","поблизости"],["la voisine","соседка"],["pas encore","ещё нет"]]],
+  ["listen","Non, je suis nouveau par ici.","Что отвечает мужчина?",["Он здесь недавно","Он живёт здесь давно","Он ищет соседа"],"Nouveau — «новенький», par ici — «в этих краях»."],
+  ["gap","Vous {habitez} par ici ? Moi, je {viens} souvent dans ce café.","Вы живёте поблизости? Я часто хожу в это кафе.",["connais","habite"],"С vous окончание -ez, с je у venir — viens."],
+  ["pick","— Je m'appelle Nina. — ___ , Nina ! Moi, c'est Paul.","— Меня зовут Нина. — ..., Нина! А я Поль.",["Enchanté","Pardon","À bientôt"],"Ответ на имя нового знакомого."],
+  ["build","Vous êtes nouveau dans le quartier ?","Вы недавно в этом районе?",["à","sur"],"Новенький — nouveau; «в квартале» — dans le quartier."],
+  ["order",["Bonjour ! On se connaît ?","Je ne crois pas. Je m'appelle Léa.","Enchanté, Léa. Moi, c'est Hugo.","Enchantée, Hugo. Un café ?"],"Сначала вопрос, потом имя, «очень приятно» и приглашение."],
+  ["tf","Женщина при знакомстве пишет « enchantée », с -ée на конце.",true,"Это причастие: в женском роде добавляется e, на слух разницы нет."],
+  ["fix","Je suis nouveau dans la quartier.","la","le","Я недавно в этом районе.","Quartier мужского рода, хотя «окрестность» по-русски женского."],
+  ["tr","Я часто сюда прихожу.",["Je viens souvent ici.","Je viens ici souvent."],"Souvent ставят сразу после глагола."],
+  ["pick","Соседка спрашивает : « Vous connaissez la place des Vosges ? » Вы там ещё не бывали. Ответ :",null,["Non, pas encore.","Non, pas ici.","Oui, enchanté."],"«Ещё нет» — pas encore."],
+  ["dict","Enchanté, je suis votre voisin.","Очень приятно, я ваш сосед.","Votre — «ваш», voisin — в конце носовой звук."]
+ ]},
+{"id":"a2-01-02","type":"grammar","goal":"Сказать о себе самое главное",
+ "new":[
+  ["rule","Être и avoir","Être отвечает на «кто я и какой», avoir — на «что у меня есть». Возраст по-французски тоже «имеют».",[["je suis, tu es, il est","я есть, ты есть, он есть"],["nous sommes, vous êtes, ils sont","мы, вы, они есть"],["j'ai, tu as, elle a","у меня, у тебя, у неё"],["nous avons, vous avez, ils ont","у нас, у вас, у них"],["J'ai vingt-six ans.","Мне двадцать шесть лет."]]],
+  ["rule","Aller и faire","Aller — «идти, ехать» и «поживать». Faire — «делать» и заниматься чем-то. Оба неправильные.",[["je vais, tu vas, il va","я иду, ты идёшь, он идёт"],["nous allons, vous allez, ils vont","мы, вы, они идут"],["je fais, tu fais, il fait","я делаю, ты делаешь, он делает"],["nous faisons, vous faites, ils font","мы, вы, они делают"],["Je fais du dessin.","Я занимаюсь рисованием."]]]
+ ],
+ "tasks":[
+  ["conj","aller","présent",[["je","vais"],["tu","vas"],["il / elle","va"],["nous","allons"],["ils / elles","vont"]],"Основа all- остаётся только у nous и vous."],
+  ["pick","Юго пробуется в группу. « Quel âge tu as ? » — « J'___ vingt-quatre ans. »","— Сколько тебе лет? — Мне 24.",["ai","suis","fais"],"Возраст — с глаголом avoir: годы «имеют»."],
+  ["pairs",[["je fais","я делаю"],["je vais","я иду"],["j'ai","у меня есть"],["ils sont","они есть"],["ils ont","у них есть"]]],
+  ["gap","Je {suis} guitariste, j'{ai} deux guitares et je {fais} du bruit tous les soirs.","Я гитарист, у меня две гитары, и я шумлю каждый вечер.",["vais","est"],"Кто — être, что есть — avoir, «производить шум» — faire."],
+  ["fix","Vous faisez de la musique ?","faisez","faites","Вы занимаетесь музыкой?","У faire с vous особая форма, не по образцу nous faisons."],
+  ["listen","Ils ont un chat.","Что слышно?",["У них есть кот","Они сами коты","Они идут к коту"],"Ils ont [ильзон] с [з], а ils sont — с [с]."],
+  ["build","Ce soir, nous allons au cinéma.","Сегодня вечером мы идём в кино.",["faisons","à"],"à + le = au; «идти» — aller."],
+  ["pick","Колетт спит на стойке. Камиль спрашивает подругу : « Le chat ___ bien ? »","Кот в порядке?",["va","fait","a"],"«Как дела, всё хорошо?» — это aller."],
+  ["tf","Во фразе « Elles font du sport » стоит глагол faire.",true,"Font — это они делают; не путайте с vont (идут) и sont."],
+  ["tr","Мы художники, и у нас есть мастерская.",["Nous sommes artistes et nous avons un atelier.","On est artistes et on a un atelier."],"Перед профессией артикль не нужен."],
+  ["dict","Vous avez un quart d'heure ?","У вас есть четверть часа?","Связка: vous avez звучит [вузаве]."],
+  ["pick","Где ошибка? Выберите правильную фразу.",null,["Les voisins vont bien.","Les voisins va bien.","Les voisins allent bien."],"Voisins — это они: ils vont. «Поживать» — только aller."]
+ ]},
+{"id":"a2-01-03","type":"words","goal":"Рассказать, кто чем занимается",
+ "new":[
+  ["word","un habitué, une habituée","завсегдатай","Paul est un habitué.","Поль — завсегдатай."],
+  ["word","le gardien, la gardienne","смотритель, смотрительница","Le gardien du musée est sévère.","Смотритель музея строгий."],
+  ["word","le médecin","врач","Karim est médecin.","Карим — врач."],
+  ["word","le boulanger, la boulangère","пекарь","Le boulanger travaille la nuit.","Пекарь работает ночью.","baguette"],
+  ["word","dessiner","рисовать","Inès dessine les clients.","Инес рисует посетителей.","crayon"],
+  ["word","enregistrer","записывать (звук)","Nina enregistre son podcast.","Нина записывает свой подкаст.","micro"],
+  ["word","tenir","держать, заведовать","Odette tient un vieux cinéma.","Одетт держит старый кинотеатр."],
+  ["word","l'étudiant, l'étudiante","студент, студентка","Camille est étudiante et serveuse.","Камиль — студентка и официантка."]
+ ],
+ "tasks":[
+  ["img","cafe: table, ines assis dessine gauche table, cahier sur table, crayon sur table","Кто этот завсегдатай?",["Une femme dessine à sa table.","Une femme chante à sa table.","Une femme dort à sa table."],"Dessiner — рисовать: на столе тетрадь и карандаш."],
+  ["pairs",[["le médecin","врач"],["le gardien","смотритель"],["un habitué","завсегдатай"],["enregistrer","записывать"],["tenir","заведовать"]]],
+  ["pick","Monsieur Blanc travaille au musée : il regarde les tableaux et les visiteurs. C'est le ___.","Месье Блан работает в музее: следит за картинами и посетителями.",["gardien","boulanger","médecin"],"Тот, кто охраняет и присматривает."],
+  ["listen","Elle tient un petit cinéma.","Чем занимается эта женщина?",["Держит кинотеатр","Снимает кино","Смотрит кино дома"],"Tenir un cinéma — заведовать им, быть хозяйкой."],
+  ["gap","La nuit, Paul fait du {pain}. Le matin, il {vend} des croissants.","Ночью Поль печёт хлеб. Утром продаёт круассаны.",["café","vient"],"Пекарь делает хлеб и продаёт выпечку."],
+  ["tf","Если Camille — « étudiante et serveuse », она учится и подаёт кофе.",true,"Étudiante — студентка, serveuse — официантка."],
+  ["build","Nina enregistre son podcast au café.","Нина записывает свой подкаст в кафе.",["sa","le"],"Podcast мужского рода: son."],
+  ["fix","La gardien du musée, c'est Monsieur Blanc.","La","Le","Смотритель музея — это месье Блан.","Мужчина-смотритель — le gardien, женщина — la gardienne."],
+  ["tr","Моя соседка часто рисует посетителей.",["Ma voisine dessine souvent les clients.","Ma voisine dessine souvent les visiteurs."],"Souvent — после глагола."],
+  ["pick","Кто из них по ночам у печи?",null,["le boulanger","le gardien","le podcasteur"],"Boulanger — пекарь, от boule, круглого хлеба."],
+  ["dict","Ici, tout le monde a un métier.","Здесь у каждого есть профессия.","Tout le monde — «все», глагол в единственном числе."]
+ ]},
+{"id":"a2-01-04","type":"grammar","goal":"Представить человека и его профессию",
+ "new":[
+  ["rule","C'est + имя или артикль","C'est называет, кто это: дальше идёт имя или существительное с артиклем. Во множественном числе — ce sont.",[["C'est Paul.","Это Поль."],["C'est un boulanger très drôle.","Это очень смешной пекарь."],["C'est ma voisine.","Это моя соседка."],["Ce sont des habitués.","Это завсегдатаи."]]],
+  ["rule","Il / elle est + без артикля","Когда человека уже назвали, говорим il est или elle est + профессия, национальность, качество — без артикля.",[["Il est boulanger.","Он пекарь."],["Elle est illustratrice.","Она иллюстратор."],["Ils sont français.","Они французы."],["Elle est très gentille.","Она очень милая."]]]
+ ],
+ "tasks":[
+  ["pick","Odette montre une photo : « ___ mon petit-fils. »","Одетт показывает фото: «Это мой внук».",["C'est","Il est","Il a"],"Дальше есть mon — значит c'est."],
+  ["pick","— Et Monsieur Blanc ? — ___ gardien au musée.","— А месье Блан? — Он смотритель в музее.",["Il est","C'est","Ce sont"],"Профессия без артикля — после il est."],
+  ["gap","{C'est} Inès. {Elle} est illustratrice.","Это Инес. Она иллюстратор.",["Il","Ce"],"Имя — после c'est, профессия без артикля — после elle est."],
+  ["fix","C'est médecin, il travaille beaucoup.","C'est","Il est","Он врач, он много работает.","Без артикля профессию вводит il est."],
+  ["tf","Фраза « Elle est une étudiante sympathique » — естественный способ представить подругу.",false,"С артиклем французы говорят C'est une étudiante sympathique."],
+  ["pairs",[["C'est Louis.","Это Луи."],["Il est curieux.","Он любопытный."],["C'est un curieux.","Это человек любопытный."],["Ce sont des curieux.","Это зеваки."],["Ils sont curieux.","Они любопытные."]]],
+  ["build","C'est une gardienne de cinéma très patiente.","Это очень терпеливая смотрительница кинотеатра.",["Elle","est"],"Есть артикль une — начинаем с c'est."],
+  ["listen","Ce sont nos voisins.","О ком речь?",["О нескольких соседях","Об одном соседе","О нескольких коллегах"],"Ce sont и nos указывают на множественное число."],
+  ["pick","Выберите правильную пару реплик о Леа.",null,["C'est Léa. Elle est étudiante.","Elle est Léa. C'est étudiante.","C'est Léa. C'est étudiante."],"Имя — c'est, профессия без артикля — elle est."],
+  ["tr","Это Юго. Он музыкант.",["C'est Hugo. Il est musicien."],"Два шага: имя через c'est, профессия через il est."],
+  ["dict","C'est un ami, il est italien.","Это друг, он итальянец.","Национальность после il est — с маленькой буквы."]
+ ]},
+{"id":"a2-01-05","type":"listen","goal":"Понять, кто с кем знаком",
+ "new":[
+  ["word","les arcades","аркады","Le café est sous les arcades.","Кафе находится под аркадами."],
+  ["word","libre","свободный","La chaise est libre ?","Стул свободен?","chaise"],
+  ["word","là-bas","вон там","La dame là-bas, c'est Odette.","Дама вон там — это Одетт."],
+  ["word","présenter","представлять, знакомить","Je te présente mon voisin.","Познакомься, это мой сосед."]
+ ],
+ "audio":[
+  ["m","Excusez-moi, la chaise est libre ?","Извините, стул свободен?"],
+  ["f","Oui, bien sûr. Vous êtes un habitué ?","Да, конечно. Вы здесь завсегдатай?"],
+  ["m","Pas encore. Je suis nouveau. Je m'appelle Karim, je suis médecin.","Пока нет. Я новенький. Меня зовут Карим, я врач."],
+  ["f","Enchantée, Karim. Moi, c'est Inès. Je dessine.","Очень приятно, Карим. А я Инес. Я рисую."],
+  ["m","Et la dame là-bas, avec le chapeau, vous la connaissez ?","А даму вон там, в шляпе, вы знаете?"],
+  ["f","C'est Odette. Elle tient le vieux cinéma. Tout le monde la connaît.","Это Одетт. Она держит старый кинотеатр. Её все знают."],
+  ["m","Et le grand monsieur qui mange trois croissants ?","А высокий господин, который ест три круассана?"],
+  ["f","Ça, je ne sais pas. Je ne le connais pas du tout.","А вот этого не знаю. Я с ним совсем не знакома."],
+  ["m","Moi, je le connais : c'est mon boulanger, Paul !","А я знаю: это мой пекарь, Поль!"]
+ ],
+ "tasks":[
+  ["@pick","Где происходит разговор?",null,["В кафе под аркадами","В кабинете врача","В кассе кинотеатра"],"Спрашивают про свободный стул, рядом едят круассаны."],
+  ["@pick","Что объединяет эти реплики?",null,["Двое знакомятся и обсуждают соседей по залу","Двое старых друзей вспоминают отпуск","Врач расспрашивает пациентку"],"Звучат имена, профессии и вопросы «вы его знаете?»."],
+  ["@tf","Карим давно ходит в это кафе.",false,"Он отвечает Pas encore и называет себя новеньким."],
+  ["@pick","Qui est la dame au chapeau ?","Кто эта дама в шляпе?",["la patronne d'un cinéma","la voisine de Karim","une cliente inconnue"],"Инес говорит, что Одетт держит кинотеатр."],
+  ["@pick","Кто знает Поля?",null,["Карим","Инес","никто из двоих"],"Инес говорит, что не знает его, а собеседник называет его своим пекарем."],
+  ["listen","Je te présente mon voisin.","Что делает говорящий?",["Знакомит с соседом","Дарит что-то соседу","Ищет соседа"],"Présenter здесь — «представить кого-то»."],
+  ["pairs",[["libre","свободный"],["là-bas","вон там"],["les arcades","аркады"],["pas du tout","совсем нет"]]],
+  ["gap","Odette, tout le {monde} la {connaît}.","Одетт все знают.",["jour","connais"],"Tout le monde — «все», глагол стоит как при «он»."],
+  ["build","Cette chaise est libre ?","Этот стул свободен?",["Ce","a"],"Chaise женского рода: cette."],
+  ["tr","Я его не знаю.",["Je ne le connais pas.","Je le connais pas."],"Местоимение le стоит перед глаголом."],
+  ["dict","La table là-bas est libre.","Столик вон там свободен.","Là-bas пишется через дефис."]
+ ]},
+{"id":"a2-01-06","type":"video","goal":"Проследить, как ищут хозяина кафе",
+ "new":[
+  ["word","le patron, la patronne","хозяин, хозяйка","Où est le patron ?","Где хозяин?"],
+  ["word","signer","подписывать","Vous pouvez signer ici ?","Можете подписать здесь?","stylo"],
+  ["word","le colis","посылка","J'ai un colis pour le café.","У меня посылка для кафе.","cadeau"],
+  ["word","dormir","спать","Elle dort sur le comptoir.","Она спит на стойке.","chat"]
+ ],
+ "scene":{"bg":"cafe","cast":["homme","camille","colette"],"lines":[
+  ["homme","Bonjour ! J'ai un colis. C'est vous, la patronne ?","Здравствуйте! У меня посылка. Хозяйка — это вы?","calme","entre"],
+  ["camille","Ah non, moi, je suis la serveuse.","Нет-нет, я официантка.","calme"],
+  ["homme","Alors, c'est qui, le patron ?","А кто же тогда хозяин?","pense"],
+  ["camille","C'est une patronne. Elle est là, mais elle est très occupée.","Это хозяйка. Она здесь, но очень занята.","calme"],
+  ["homme","Elle fait les comptes ?","Считает выручку?","pense"],
+  ["camille","Non. Elle dort.","Нет. Спит.","calme"],
+  ["homme","Elle dort ? À onze heures ?","Спит? В одиннадцать утра?","surprise"],
+  ["camille","Elle dort à onze heures, à midi et à quinze heures. Regardez, sur la caisse.","Спит в одиннадцать, в полдень и в три. Смотрите, на кассе.","joie"],
+  ["colette","Miaou.","Мяу.","calme","entre"],
+  ["homme","La patronne, c'est le chat ?","Хозяйка — это кошка?","surprise"],
+  ["camille","Elle s'appelle Colette. Ici, c'est chez elle.","Её зовут Колетт. Здесь всё её.","joie"],
+  ["homme","Bon. Madame Colette, vous pouvez signer ?","Ладно. Мадам Колетт, распишетесь?","pense","+stylo"],
+  ["colette","Miaou !","Мяу!","colere","-stylo"],
+  ["camille","Elle dit non. Elle ne signe jamais avant le déjeuner.","Говорит, нет. До обеда она ничего не подписывает.","joie"]
+ ]},
+ "tasks":[
+  ["@pick","Зачем пришёл мужчина?",null,["Отдать посылку","Выпить кофе","Искать работу"],"С порога он говорит, что у него colis."],
+  ["@pick","Кто хозяйка кафе?",null,["Кошка Колетт","Официантка","Дама, которая считает выручку"],"Camille показывает на кассу — а там мяукают."],
+  ["@tf","Camille говорит, что сама управляет кафе.",false,"Она называет себя serveuse — официанткой."],
+  ["@order",["Мужчина спрашивает, кто здесь хозяйка.","Выясняется, что хозяйка спит.","Появляется Колетт.","Колетт отказывается расписываться."],"Следите за действием: вопрос, сон, выход кошки, отказ."],
+  ["@pick","Pourquoi Colette ne signe pas ?","Почему, по словам Camille, Колетт не подписывает?",["Parce qu'on n'a pas encore déjeuné.","Parce qu'elle n'a pas de stylo.","Parce que le colis est petit."],"Последняя реплика: никогда до обеда."],
+  ["listen","C'est qui, le patron ?","О чём спрашивают?",["Кто тут хозяин","Где хозяйский кот","Когда придёт хозяин"],"C'est qui — разговорное «кто это»."],
+  ["pairs",[["le patron","хозяин"],["le colis","посылка"],["signer","подписывать"],["la caisse","касса"],["occupé","занятый"]]],
+  ["gap","La patronne est {là}, mais elle est très {occupée}.","Хозяйка здесь, но очень занята.",["voilà","occupé"],"Patronne — женский род: occupée с e."],
+  ["fix","Vous pouvez signez ici ?","signez","signer","Можете расписаться здесь?","После pouvoir — начальная форма глагола."],
+  ["tr","Кошка спит на кассе.",["Le chat dort sur la caisse.","La chatte dort sur la caisse."],"Dort — он или она спит; t не читается."],
+  ["dict","J'ai un colis pour la patronne.","У меня посылка для хозяйки.","Colis: конечная s не читается."]
+ ]},
+{"id":"a2-01-07","type":"grammar","goal":"Задать вопрос другу и незнакомцу",
+ "new":[
+  ["rule","Три ступеньки вежливости","Друзьям — интонация, в любой ситуации — est-ce que, в письме и очень вежливо — инверсия: глагол, дефис, подлежащее.",[["Tu viens ?","Идёшь?"],["Est-ce que tu viens ?","Ты идёшь?"],["Venez-vous ?","Придёте ли вы?"],["Où est-ce que vous habitez ?","Где вы живёте?"],["Où habitez-vous ?","Где вы проживаете?"]]],
+  ["rule","Вставная t","Если глагол кончается на гласную, а дальше il или elle, между ними ставят -t-.",[["A-t-il un billet ?","Есть ли у него билет?"],["Parle-t-elle russe ?","Говорит ли она по-русски?"],["Est-il là ?","Он здесь?"]]]
+ ],
+ "tasks":[
+  ["pick","Луи спрашивает лучшего друга, пойдёт ли тот в парк. Как звучит естественнее всего?",null,["Tu viens au parc ?","Venez-vous au parc ?","Vient-il au parc ?"],"Друг — это tu, а вопрос интонацией самый простой."],
+  ["pick","Monsieur Blanc, très poli, demande à une visiteuse :","Месье Блан очень вежливо спрашивает посетительницу:",["Avez-vous un billet, madame ?","T'as un billet, toi ?","Tu as ton billet ?"],"Незнакомой даме — вы и инверсия."],
+  ["build","Est-ce que vous aimez les musées ?","Вы любите музеи?",["Avez","tu"],"Est-ce que + обычный порядок слов."],
+  ["gap","Où {habitez}-{vous} ?","Где вы живёте?",["que","habites"],"Инверсия: глагол, дефис, подлежащее."],
+  ["fix","A-il un chien ?","A-il","A-t-il","Есть ли у него собака?","Две гласные подряд разделяет -t-."],
+  ["tf","Во фразе « Est-ce que où tu vas ? » порядок слов правильный.",false,"Вопросительное слово встаёт перед est-ce que: Où est-ce que tu vas ?"],
+  ["listen","Quand est-ce que le musée ferme ?","Что хотят узнать?",["Когда закрывается музей","Где находится музей","Почему музей закрыт"],"Quand — «когда», ferme — «закрывается»."],
+  ["pairs",[["où","где"],["quand","когда"],["pourquoi","почему"],["comment","как"],["combien","сколько"]]],
+  ["pick","___ est-ce que tu cours ? — Parce que le musée ferme !","Почему ты бежишь? — Потому что музей закрывается!",["Pourquoi","Quand","Combien"],"Ответ начинается с parce que."],
+  ["tr","Где ты работаешь?",["Où est-ce que tu travailles ?","Tu travailles où ?","Où travailles-tu ?","Où tu travailles ?"],"Все три ступеньки годятся: выбирайте по собеседнику."],
+  ["dict","Parlez-vous français, monsieur ?","Месье, вы говорите по-французски?","Инверсия пишется через дефис."]
+ ]},
+{"id":"a2-01-08","type":"read","goal":"Узнать главное о площади Вогезов",
+ "new":[
+  ["word","la place","площадь","La place est carrée.","Площадь квадратная."],
+  ["word","le roi","король","La statue montre un roi.","Статуя изображает короля."],
+  ["word","la brique","кирпич","Les façades sont en brique rouge.","Фасады из красного кирпича.","maison"],
+  ["word","le côté","сторона","Il y a neuf maisons de chaque côté.","С каждой стороны по девять домов."],
+  ["word","la pelouse","газон, лужайка","On lit sur la pelouse.","На газоне читают.","livre"]
+ ],
+ "text":{"title":"La place des Vosges","lines":[
+  ["Au cœur du Marais, il y a une place carrée : la place des Vosges.","В самом сердце Маре есть квадратная площадь — площадь Вогезов."],
+  ["Autour du jardin, on compte trente-six maisons, neuf de chaque côté.","Вокруг сада — тридцать шесть домов, по девять с каждой стороны."],
+  ["Elles se ressemblent : brique rouge, pierre blanche et toits d'ardoise.","Они похожи друг на друга: красный кирпич, белый камень и шиферные крыши."],
+  ["En bas, les arcades protègent les promeneurs quand il pleut.","Внизу аркады укрывают гуляющих от дождя."],
+  ["La place est née avec le roi Henri IV, au début du XVIIe siècle.","Площадь появилась при короле Генрихе IV, в начале XVII века."],
+  ["À l'époque, on l'appelle la place Royale.","В то время её называют Королевской площадью."],
+  ["Au numéro six, il y a la maison de Victor Hugo, aujourd'hui un musée.","В доме номер шесть — дом Виктора Гюго, теперь это музей."],
+  ["Au milieu du jardin, un roi à cheval regarde les pique-niques : c'est Louis XIII.","Посреди сада король на коне смотрит на пикники: это Людовик XIII."],
+  ["Les enfants courent près des fontaines et les étudiants lisent sur la pelouse.","Дети бегают у фонтанов, а студенты читают на газоне."],
+  ["Le cheval, lui, ne bouge jamais.","А вот конь никогда не шевелится."]
+ ],"gl":{"au cœur du":"в самом центре","se ressemblent":"похожи друг на друга","l'ardoise":"шифер, сланец","les promeneurs":"гуляющие","à cheval":"верхом"}},
+ "tasks":[
+  ["@pick","О чём этот текст?",null,["Об одной площади в Маре","О квартире Виктора Гюго","О лошадях французских королей"],"Всё крутится вокруг площади: дома, сад, статуя."],
+  ["@pick","Combien de maisons y a-t-il autour du jardin ?","Сколько домов вокруг сада?",["trente-six","neuf","soixante-six"],"Девять — только с одной стороны."],
+  ["@tf","Фасады домов сделаны из красного кирпича и белого камня.",true,"Так сказано в тексте: brique rouge, pierre blanche."],
+  ["@pick","Qui est sur le cheval ?","Кто на коне?",["Louis XIII","Henri IV","Victor Hugo"],"Генрих IV связан с рождением площади, а всадник — другой король."],
+  ["@tf","Сначала площадь называлась площадью Вогезов.",false,"Тогда её называли place Royale — Королевская."],
+  ["@pick","Где укрыться от дождя?",null,["Под аркадами","Под фонтаном","На газоне"],"Les arcades protègent — аркады защищают."],
+  ["pairs",[["la brique","кирпич"],["le toit","крыша"],["la pelouse","газон"],["la fontaine","фонтан"],["le siècle","век"]]],
+  ["gap","Il y a neuf maisons de {chaque} {côté}.","С каждой стороны по девять домов.",["toute","place"],"De chaque côté — «с каждой стороны»."],
+  ["fix","Au milieu de jardin, il y a une statue.","de","du","Посреди сада стоит статуя.","de + le всегда сливается в du."],
+  ["build","Les étudiants lisent sous les arcades.","Студенты читают под аркадами.",["lit","sur"],"Во множественном числе — lisent."],
+  ["tr","Площадь квадратная, а крыши серые.",["La place est carrée et les toits sont gris."],"Place — женский род (carrée), toit — мужской (gris)."]
+ ]},
+{"id":"a2-01-09","type":"write","goal":"Заполнить анкету и написать о себе",
+ "new":[
+  ["word","le prénom","имя","Votre prénom, s'il vous plaît ?","Ваше имя, пожалуйста?"],
+  ["word","le nom","фамилия","Mon nom est Martin.","Моя фамилия Мартен."],
+  ["word","l'adresse mail","электронная почта","Quelle est votre adresse mail ?","Какая у вас почта?","ordinateur"],
+  ["word","préféré","любимый","Mon café préféré, c'est la noisette.","Мой любимый кофе — нуазет.","tasse"],
+  ["word","fidèle","верный, постоянный","Je suis une cliente fidèle.","Я постоянная клиентка."]
+ ],
+ "tasks":[
+  ["pick","Camille demande : « Votre prénom ? » Что ответить?",null,["Sofia.","Ivanova.","Vingt ans."],"Prénom — это имя, а nom — фамилия."],
+  ["pairs",[["le prénom","имя"],["le nom","фамилия"],["l'âge","возраст"],["le métier","профессия"],["la boisson préférée","любимый напиток"]]],
+  ["gap","{Mon} film préféré est français et {ma} boisson préférée est le chocolat.","Мой любимый фильм французский, а любимый напиток — шоколад.",["mes","me"],"Film — мужского рода, boisson — женского."],
+  ["listen","Écrivez votre adresse mail ici.","Что просят сделать?",["Написать почту","Назвать домашний адрес","Отправить письмо"],"Adresse mail — электронный адрес, écrivez — напишите."],
+  ["build","J'habite à Kazan et je suis étudiante.","Я живу в Казани и учусь.",["au","une"],"С городом — à, перед étudiante артикль не нужен."],
+  ["fix","Je viens ici tous les semaines.","tous","toutes","Я прихожу сюда каждую неделю.","Semaine женского рода: toutes les semaines."],
+  ["pick","Чем заканчивают анкету-письмо хозяйке кафе?",null,["À bientôt !","Enchanté de rien !","Bonne nuit !"],"Тёплая концовка: «до скорого»."],
+  ["tr","Мой любимый уголок — столик у окна.",["Mon coin préféré, c'est la table près de la fenêtre.","Mon coin préféré est la table près de la fenêtre."],"Préféré ставят после существительного."],
+  ["dict","Je voudrais une carte de fidélité.","Я хотела бы карту постоянного гостя.","Voudrais: на конце ais звучит как [э]."],
+  ["tf","В анкете « âge : 19 ans » слово ans можно перевести как «лет».",true,"An — год: dix-neuf ans."],
+  ["build","Je dessine et je chante au karaoké.","Я рисую и пою в караоке.",["à","fais"],"Предлог à и артикль le сливаются: au karaoké."]
+ ],
+ "compose":{"kind":"fiche","task":"Для карты постоянного гостя напишите о себе: как вас зовут, где вы живёте, чем занимаетесь, что пьёте и что любите.","min":35,"max":70,"check":[["Имя",["je m'appelle","mon prénom","moi, c'est"]],["Где живёте",["j'habite","je viens de"]],["Занятие",["je suis","je travaille","j'étudie"]],["Напиток",["café","thé","chocolat","jus"]],["Что любите",["j'aime","j'adore","préféré"]]],"self":["Перед профессией нет лишнего артикля?","После je у глаголов на -er стоит окончание -e?","Mon и ma совпадают с родом слова?"],"model":"Bonjour ! Je m'appelle Dana Orlova. J'ai vingt et un ans et j'habite à Kazan. Je suis étudiante et je travaille dans une librairie. Ma boisson préférée, c'est le café crème. J'aime le dessin, les vieux films et les chats.","modelRu":"Здравствуйте! Меня зовут Дана Орлова. Мне двадцать один год, я живу в Казани. Я студентка и работаю в книжном. Мой любимый напиток — кофе со сливками. Я люблю рисование, старые фильмы и кошек."}},
+{"id":"a2-01-10","type":"talk","goal":"Познакомиться и перейти на «ты»",
+ "new":[
+  ["word","On se dit tu ?","Перейдём на «ты»?","Nous sommes voisins : on se dit tu ?","Мы соседи — перейдём на «ты»?"],
+  ["word","tutoyer","говорить «ты»","On peut se tutoyer.","Можно на «ты»."],
+  ["word","Avec plaisir.","С удовольствием.","Oui, avec plaisir.","Да, с удовольствием."],
+  ["word","Ça fait longtemps ?","Давно уже?","Tu es à Paris, ça fait longtemps ?","Ты давно в Париже?"],
+  ["word","Et toi ?","А ты?","Moi, je dessine. Et toi ?","Я рисую. А ты?"]
+ ],
+ "tasks":[
+  ["say","Excusez-moi, on se connaît, je crois.","Извините, мы, кажется, знакомы."],
+  ["pick","Léa propose : « On se dit tu ? » Вы не против. Ответ :",null,["Oui, avec plaisir !","Non, pas encore de sucre.","Oui, c'est combien ?"],"Согласие с предложением — avec plaisir."],
+  ["say","On se dit tu ?","Перейдём на «ты»?"],
+  ["listen","On peut se tutoyer, non ?","Что предлагают?",["Перейти на «ты»","Встретиться позже","Сесть за один стол"],"Tutoyer — «тыкать», обращаться на tu."],
+  ["say","Tu viens souvent ici ?","Ты часто сюда ходишь?"],
+  ["order",["Vous habitez dans le quartier ?","Oui, juste à côté. On se dit tu ?","Avec plaisir. Tu fais quoi dans la vie ?","Je suis illustratrice. Et toi ?"],"После согласия на «ты» вопрос уже идёт с tu."],
+  ["say","Moi, je fais du théâtre, et toi ?","Я занимаюсь театром, а ты?"],
+  ["gap","Et {toi}, tu {fais} quoi dans la vie ?","А ты чем занимаешься?",["moi","faites"],"«А ты?» — et toi; с tu форма fais."],
+  ["say","Avec plaisir, à demain !","С удовольствием, до завтра!"],
+  ["pick","С кем французы обычно сразу на « tu » ?",null,["avec un enfant de huit ans","avec le médecin à la consultation","avec une vieille dame inconnue"],"К ребёнку взрослый обращается на «ты»."],
+  ["build","Tu connais Léa depuis longtemps ?","Ты давно знаешь Леа?",["sais","pour"],"Знать человека — connaître; depuis — «с каких пор»."]
+ ]}
+]

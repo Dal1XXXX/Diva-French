@@ -1,0 +1,221 @@
+@B2 | Saint-Germain | Сен-Жермен
+# Place Saint-Germain-des-Prés | Мнения и оттенки
+grammar | Je doute qu'il pleuve | Думаю, надеюсь, сомневаюсь | Выбрать наклонение после слов мнения и сомнения | b2-n3
+words | À vrai dire, ça dépend | Честно говоря, когда как | Смягчить мнение и говорить точнее | b2-n2
+grammar | Il se peut que le chat ait raison | Возможно, кот прав | Оценить вероятность: il se peut que, sans doute
+listen | Croissant sec ou croissant trempé ? | Макать ли круассан в кофе? | Понять доводы прохожих в уличном опросе
+words | En fait, en effet, au fait | Три похожих словечка | Не путать «на самом деле», «действительно», «кстати»
+read | Pourquoi les terrasses nous rendent bavards | Почему на террасе тянет поговорить | Проследить за доводами автора колонки
+listen | Le téléphone posé sur la table | Телефон на столике | Различить позиции двух гостей подкаста
+video | Le dernier mot | Последнее слово | Понять, кто и чем переубедил соперника
+write | Réponse à un avis tranché | Ответ на резкое мнение | Вежливо возразить на форуме тремя доводами
+talk | Je ne partage pas votre avis | Позвольте не согласиться | Возразить вслух и никого не обидеть
+# Rue Guillaume-Apollinaire | Странное кино
+words | Squelettes, rêves et marionnettes | Скелеты, сны и марионетки | Описать мрачную и нежную атмосферу фильма | b2-n7
+grammar | Comme si personne ne dormait | Как будто никто не спит | Сравнить с выдуманным: comme si + imparfait
+words | Grincer, claquer, siffler | Скрипеть, хлопать, свистеть | Описать звуки страшной сцены
+grammar | Si drôle qu'on en pleure | Смешно до слёз | Показать силу и последствие: si… que, tellement
+video | En vidéo : le métier de bruiteur | Видео: кто шумит в кино | Понять, чем изображают шаги и дождь
+listen | Odette rallume le projecteur | Одетт снова включает проектор | Понять воспоминания хозяйки старого кинотеатра
+read | Naissance d'un monstre gentil | Рождение доброго чудовища | Понять интервью с создательницей кукол
+listen | La doublure n'a peur de rien | Дублёрша ничего не боится | Понять рассказ каскадёрши о съёмках
+talk | Après la séance, le débat | После сеанса — обсуждение | Выступить в киноклубе и ответить зрителям
+write | Le synopsis du film de Léa | Синопсис фильма Леа | Изложить сюжет и заинтриговать продюсера
+# Rue Saint-Benoît | Джаз и подкасты
+words | Un morceau, une reprise, un solo | Пьеса, кавер, соло | Рассказать о концерте и манере игры
+grammar | Cherche chanteuse sachant improviser | Ищем певицу, умеющую импровизировать | Заменить qui причастием на -ant
+listen | La nuit, sous le trottoir | Ночь под тротуаром | Понять радиорассказ о джазовых подвалах сороковых
+words | Générique, montage, antenne | Заставка, монтаж, эфир | Рассказать, как делают подкаст
+grammar | Pourquoi le batteur joue-t-il pieds nus ? | Почему барабанщик играет босиком? | Задать официальный вопрос с инверсией
+listen | L'invité n'est pas venu | Гость не пришёл | Понять, как Нина спасает прямой эфир
+read | Portrait d'une contrebassiste | Портрет контрабасистки | Понять журнальный очерк об артистке
+video | Une fausse note | Фальшивая нота | Понять, как ошибка украсила концерт
+write | Un concert dans le noir | Концерт в темноте | Написать рецензию на необычный концерт
+talk | Questions à un musicien de rue | Вопросы уличному музыканту | Взять интервью и задать уточняющие вопросы
+# Rue Jacob | Книги и сказки
+grammar | Trois temps pour une histoire | Три времени для одной истории | Соединить imparfait, passé composé и plus-que-parfait
+words | Du manuscrit à la vitrine | От рукописи до витрины | Рассказать, как книга доходит до читателя
+grammar | La sorcière prit son balai | Ведьма взяла метлу | Узнавать книжное прошедшее в сказках и романах | b2-n6
+read | La princesse qui détestait les contes | Принцесса, которая терпеть не могла сказки | Прочесть литературную сказку и понять мораль
+grammar | Les fautes que j'ai corrigées | Ошибки, которые уже исправлены | Согласовать причастие после avoir
+listen | Un manuscrit refusé vingt fois | Рукопись, которой отказали двадцать раз | Понять историю упрямого автора
+read | La quatrième de couverture | Пара строк на обороте книги | Выбрать роман по аннотации
+video | Une dédicace pour la mauvaise personne | Автограф не тому человеку | Понять, что перепутали на встрече с автором
+write | La dictée du correcteur | Диктант корректора | Записать на слух текст без ошибок
+write | Un conte à l'envers | Сказка наоборот | Сочинить сказку с неожиданным финалом
+# Rue de Furstemberg | В мастерской художника
+grammar | C'est la lumière qui compte | Главное здесь — свет | Выделить главное: c'est… qui, c'est… que | b2-n14
+words | Fusain, sanguine, aquarelle | Уголь, сангина, акварель | Рассказать, чем и как сделан рисунок
+words | Au premier plan, dans l'ombre | На первом плане, в тени | Описать композицию картины
+grammar | Un ancien atelier, un atelier ancien | Бывшая мастерская или старинная? | Понять, как место прилагательного меняет смысл
+listen | L'élève qui ne savait pas dessiner | Ученик, который не умел рисовать | Понять советы на первом занятии
+video | En vidéo : restaurer un tableau | Видео: как лечат картины | Понять, как реставратор возвращает краски
+read | Le dernier atelier de Delacroix | Последняя мастерская Делакруа | Понять биографическую статью о художнике
+listen | Un dessin par téléphone | Рисунок по телефону | Восстановить картинку по устному описанию
+write | Ma démarche d'artiste | Кто я как художник | Представить свои работы галерее
+write | Vernissage : venez nombreux ! | Вернисаж: ждём всех! | Написать пресс-релиз маленькой выставки
+# Rue de Buci | Вкус и критика
+words | Croquant dehors, fondant dedans | Хрустит снаружи, тает внутри | Описать вкус и текстуру блюда | b2-n15
+grammar | Ça se mange avec les doigts | Это едят руками | Сказать, как это принято: ça se fait
+listen | Un critique incognito | Критик под прикрытием | Понять, за что ресторан теряет баллы
+grammar | Ni trop salé ni trop fade | Не пересолено и не пресно | Отрицать точнее: ni… ni, aucun, nulle part
+words | En faire tout un fromage | Делать из мухи слона | Понимать «съедобные» выражения
+video | En vidéo : l'affinage du comté | Видео: как зреет сыр конте | Понять, что происходит в сырном погребе
+read | Même plat, avis contraires | Блюдо одно, мнения разные | Сравнить рецензии и найти разногласия
+listen | La guerre de la ratatouille | Война за рататуй | Понять, о чём спорят два повара
+write | Table sept, service glacial | Столик семь, ледяной приём | Написать строгую, но справедливую рецензию
+write | Menu pour un invité qui n'aime rien | Меню для гостя, который ничего не любит | Аппетитно описать блюда для привереды
+# Rue de l'Ancienne-Comédie | История кофеен
+grammar | 1686 : un Sicilien ouvre un café | 1686 год: сицилиец открывает кафе | Оживить рассказ о прошлом настоящим временем
+words | Essor, âge d'or et déclin | Подъём, золотой век, упадок | Описать, как менялась эпоха
+grammar | Puisqu'il pleut, restons au café | Раз идёт дождь, останемся в кафе | Связать причину и следствие: puisque, si bien que | b2-n10
+read | Le café, boisson suspecte | Кофе под подозрением | Понять статью о давних спорах врачей
+words | Refaire le monde au comptoir | Спасать мир за стойкой | Понимать словечки завсегдатаев кафе
+listen | Sur les traces du premier café | По следам первого кафе | Проследить за рассказом экскурсовода
+read | Lettre d'un provincial ébahi | Письмо изумлённого провинциала | Уловить иронию в старинном письме
+video | Un fantôme demande l'addition | Призрак просит счёт | Понять, кем оказался странный гость
+write | Trois siècles sur un ticket de caisse | Три века на кассовом чеке | Сжато пересказать большую статью
+talk | Suivez-moi, mesdames et messieurs ! | Дамы и господа, за мной! | Провести мини-экскурсию и ответить туристам
+# Quai de Conti | Деньги и труд
+words | Ce que cache le prix d'un café | Что спрятано в цене кофе | Говорить о прибыли, налогах и зарплатах | b2-n11
+grammar | Je te le rends demain | Завтра верну | Поставить два местоимения в верном порядке | b2-n8
+listen | De la banque à la boulangerie | Из банка в пекарню | Понять, почему Поль сменил профессию
+words | Télétravail, échéances, heures sup' | Удалёнка, сроки, переработки | Рассказать о буднях на работе
+grammar | La plupart des gens épargnent | Большинство людей копит | Назвать долю и согласовать глагол
+video | En vidéo : la Monnaie de Paris | Видео: Парижский монетный двор | Понять, как чеканят монеты
+read | Le bureau est devenu facultatif | Офис больше не обязателен | Взвесить плюсы и минусы удалёнки
+listen | La stagiaire et la machine à café | Стажёрка и кофемашина | Понять причину конфликта в офисе
+talk | Je mérite une augmentation | Я заслуживаю прибавки | Попросить о прибавке и ответить на возражения
+write | Rapport de stage chez un boulanger | Отчёт о практике в пекарне | Описать задачи, трудности и итоги
+# Pont des Arts | Выбор и сожаления
+grammar | Tu aurais pu me prévenir ! | Мог бы и предупредить! | Упрекнуть и пожалеть: conditionnel passé
+words | Sur un coup de tête | В порыве чувств | Рассказать о решениях, сомнениях и случайностях
+grammar | Si j'avais su… | Если бы я знал(а)… | Представить, как всё могло сложиться | b2-n5
+listen | Quarante-cinq tonnes de cadenas | Сорок пять тонн замков | Понять репортаж о замках влюблённых
+grammar | Avec des si, on mettrait Paris en bouteille | Если бы да кабы | Связать прошлое условие с сегодняшним днём
+read | Le métier que je n'ai pas choisi | Так и не выбранная профессия | Понять чувства автора между строк
+listen | Vingt ans après | Двадцать лет спустя | Понять разговор бывших однокурсников
+video | Chacun à un bout du pont | На разных концах моста | Понять, почему свидание едва не сорвалось
+write | Et si c'était à refaire ? | А если бы всё сначала? | Написать в дневник о важном выборе
+write | À un ami perdu de vue | Другу, с которым потерялась связь | Возобновить переписку тепло и честно
+# Quai Malaquais | Жизнь у реки
+words | Crue, digue, décrue | Паводок, дамба, спад воды | Описать наводнение и его последствия
+grammar | À mesure que l'eau monte | По мере того как прибывает вода | Связать два процесса: à mesure que, tant que
+read | Le crocodile du Pont-Neuf | Крокодил у Нового моста | Понять невероятную, но правдивую историю
+words | Eau potable, eaux usées, sécheresse | Питьевая вода, стоки, засуха | Обсудить, как мы бережём воду
+grammar | Il suffit d'une goutte | Достаточно одной капли | Строить безличные фразы: il suffit, il reste
+listen | Se baigner dans la Seine ? | Купаться в Сене? | Понять доводы смельчаков и скептиков
+video | En vidéo : vivre sur une péniche | Видео: жизнь на барже | Понять плюсы и минусы дома на воде
+read | La Seine vue par les poissons | Сена глазами рыб | Понять статью о возвращении жизни в реку
+write | Message dans une bouteille | Послание в бутылке | Написать загадочное письмо незнакомцу
+write | Un jour sans eau au robinet | День без воды в кране | Написать статью о бережном отношении к воде
+# Rue Bonaparte | Искусство и технологии
+words | La machine peut-elle créer ? | Может ли машина творить? | Обсудить искусство и технологии | b2-n4
+grammar | L'outil avec lequel elle peint | Инструмент, которым она пишет | Соединить фразы через lequel и laquelle
+read | Un portrait que personne n'a signé | Портрет, который никто не подписал | Понять статью о картине, созданной программой
+grammar | Bien que la toile soit vide | Хотя холст пуст | Уступить в споре: bien que, malgré, même si | b2-n1
+grammar | On a beau cliquer… | Сколько ни кликай… | Сказать, что усилия напрасны: avoir beau
+listen | Pellicule ou numérique ? | Плёнка или цифра? | Понять спор двух поколений о кино
+video | Le robot qui dessinait trop bien | Робот, который слишком хорошо рисовал | Понять, кто победил в конкурсе портретов
+read | Le musée dans la poche | Музей в кармане | Понять статью о виртуальных выставках
+write | Pour, contre et après ? | За, против — и что дальше? | Написать эссе с двумя точками зрения
+talk | Ce que dit l'article, ce que j'en pense | Что в статье и что думаю я | Представить текст и защитить своё мнение
+# Rue Visconti | Жильё и соседи
+words | Poutres, parquet et mansarde | Балки, паркет, мансарда | Описать старую квартиру с характером
+grammar | Le seul voisin que je connaisse | Единственный сосед, которого я знаю | Выделить единственное: le seul… que + subjonctif
+words | Tapage nocturne et bon voisinage | Ночной шум и добрые соседи | Обсудить с соседями проблемы дома
+listen | Entendu à travers la cloison | Подслушано через стенку | Угадать жизнь соседей по обрывкам фраз
+grammar | La cour au fond de laquelle dort un chat | Двор, в глубине которого спит кот | Употребить auquel, duquel и сложные предлоги
+read | Vivre dans neuf mètres carrés | Жизнь на девяти метрах | Понять репортаж о комнатах под крышей
+listen | L'assemblée des copropriétaires | Собрание жильцов | Понять, о чём договорились жильцы
+video | Le piano du cinquième | Пианино этажом выше | Проследить, как соседи мирятся
+write | Loue chambre avec vue | Сдам комнату с видом | Написать объявление и завлечь жильца
+write | Charte d'une colocation paisible | Устав мирной квартиры | Составить ясные и остроумные правила
+# Rue des Saints-Pères | Сон и здоровье
+words | Nuit blanche et sieste éclair | Бессонная ночь и пятиминутный сон | Рассказать о сне и усталости
+grammar | Finir par s'endormir | В конце концов уснуть | Различать finir de, finir par, se mettre à
+grammar | Autant de café, deux fois moins de sommeil | Кофе столько же, сна вдвое меньше | Сравнить количества: autant de, deux fois moins
+words | Remèdes de grand-mère | Бабушкины средства | Обсудить симптомы, лечение и привычки
+listen | Docteur Karim, j'écoute | Доктор Карим на линии | Понять советы врача ночным слушателям
+read | Le cerveau ne dort jamais | Мозг никогда не спит | Понять научно-популярную статью о сне
+listen | Le rêve absurde d'Inès | Нелепый сон Инес | Восстановить ход сна по рассказу
+write | Journal d'une insomnie | Дневник одной бессонницы | Передать мысли бессонной ночи
+video | Un mouton, deux moutons… | Одна овца, две овцы… | Понять, отчего наконец уснул Карим
+write | Faut-il commencer l'école à dix heures ? | Начинать уроки в десять? | Написать эссе: тезис, доводы, пример
+# Boulevard Saint-Germain | Город завтра
+words | La ville de demain | Город будущего | Говорить о жилье, улицах и застройке | b2-n9
+grammar | Courir au lieu de flâner | Бежать, вместо того чтобы гулять | Противопоставить: alors que, tandis que, au lieu de
+words | Canicule, ombre et fraîcheur | Зной, тень, прохлада | Обсудить, как городу пережить жару
+grammar | Un banc pour que les gens se parlent | Скамейка, чтобы люди общались | Назвать цель: afin que, de peur que
+listen | Un quartier sans parking | Квартал без парковок | Понять рассказ жителей о новом районе
+read | L'an 2000 vu de 1900 | 2000 год глазами 1900-го | Понять, какие прогнозы сбылись
+video | En vidéo : le Grand Paris Express | Видео: метро вокруг Парижа | Понять, как строят новые линии
+read | Tout à quinze minutes | Всё в пятнадцати минутах | Понять идею города шаговой доступности
+talk | Un budget, trois projets | Один бюджет, три проекта | Защитить свой проект и договориться
+write | Sauvons le cinéma du coin | Спасём кинотеатр на углу | Убедить жителей открытым письмом
+# Rue de Rennes | Дорожные приключения
+words | Hors des sentiers battus | Вдали от туристических троп | Рассказать о необычной поездке
+grammar | Au cas où il neigerait à Nice | На случай, если в Ницце пойдёт снег | Предусмотреть неожиданное: au cas où, en cas de
+listen | Rennes ou Reims ? | Ренн или Реймс? | Понять, как путаница изменила маршрут
+grammar | Après avoir traversé la France | Проехав всю Францию | Сказать, что было раньше: infinitif passé
+grammar | Ayant raté la correspondance… | Опоздав на пересадку… | Сжато назвать причину: ayant, étant + причастие
+read | Le village où l'on n'arrive jamais | Деревня, до которой не доехать | Понять путевой очерк и настроение автора
+listen | Couchette numéro douze | Двенадцатая полка | Понять репортаж из ночного поезда
+video | Colette voyage sans billet | Колетт едет без билета | Понять, чем кончился спор с контролёром
+talk | Vous n'allez pas me croire ! | Вы мне не поверите! | Рассказать забавный случай и удержать внимание
+write | Le jour où tout a déraillé | День, когда всё пошло под откос | Описать в блоге неудачную поездку
+# Boulevard Raspail | Покупки с умом
+grammar | Sans réfléchir, avec plaisir | Не думая, с удовольствием | Убрать артикль после sans, avec, par
+words | Réparer, revendre, jeter moins | Чинить, перепродавать, меньше выбрасывать | Обсудить, как мы покупаем и тратим
+grammar | À moins que ce soit gratuit | Разве что бесплатно | Поставить условие: à condition que, à moins que
+words | Slogan, cible et coup de pub | Слоган, аудитория, рекламный трюк | Разобрать, как нас убеждает реклама
+listen | Satisfait ou remboursé | Понравится — или вернём деньги | Понять спор со службой поддержки
+video | En vidéo : le marché de Rungis | Видео: рынок, который кормит Париж | Понять, как продукты попадают в город
+listen | Un an sans rien acheter | Год без покупок | Понять, что изменилось у героини подкаста
+read | D'un champ de coton à votre armoire | С хлопкового поля в ваш шкаф | Проследить путь одной футболки
+write | Un canapé livré sans pieds | Диван приехал без ножек | Написать претензию и потребовать возмещения
+write | Que disent les chiffres ? | О чём говорят цифры? | Прокомментировать опрос о покупках
+# Rue du Cherche-Midi | Время и планы
+grammar | Quand j'aurai fini mon café | Когда я допью кофе | Сказать, что завершится раньше другого | b2-n13
+words | En un clin d'œil | В мгновение ока | Живо говорить о спешке и ожидании
+words | Imprévus et derniers délais | Накладки и крайние сроки | Объяснить задержку и сдвинуть планы
+grammar | Jusqu'à ce que la pluie cesse | Пока не кончится дождь | Указать границу: avant que, jusqu'à ce que
+listen | L'horloge parlante | Говорящие часы | Понять историю телефонной службы времени
+video | La montre de Monsieur Blanc | Часы месье Блана | Понять, почему все пришли не вовремя
+read | Midi pile dans un rayon de soleil | Ровно полдень в луче солнца | Понять, как солнце показывало точное время
+listen | Le réparateur de pendules | Мастер, который чинит часы | Понять рассказ о ремесле и терпении
+write | Carte postale de 2050 | Открытка из 2050 года | Рассказать, что к тому времени изменится
+write | Un rendez-vous à déplacer | Встречу надо перенести | Написать деловое письмо и предложить дату
+# Rue du Vieux-Colombier | Театр
+words | Réplique, coulisses, rideau | Реплика, кулисы, занавес | Рассказать о спектакле и закулисье
+words | Hausser les épaules | Пожать плечами | Описать жест и выражение лица
+grammar | Donne-le-moi, n'y touche pas ! | Дай сюда и не трогай! | Приказать и запретить с двумя местоимениями
+listen | L'ouvreuse a tout vu | Билетёрша видела всё | Понять театральные байки о зрителях
+grammar | Pourvu que le rideau se lève ! | Лишь бы поднялся занавес! | Пожелать и велеть: pourvu que, que + subjonctif
+read | Pièce pour deux chaises | Пьеса для двух стульев | Прочесть сценку и понять подтекст
+listen | Le souffleur s'est endormi | Суфлёр уснул | Понять, как актёры выкрутились
+video | Le metteur en scène change tout | Режиссёр меняет всё | Понять, откуда у пьесы новый финал
+write | Lettre de motivation pour jouer un arbre | Мотивационное письмо на роль дерева | Доказать, что вы подходите на роль
+talk | Improvisation dans un ascenseur en panne | Импровизация в застрявшем лифте | Сыграть роль и быстро ответить
+# Place Saint-Sulpice | Расследование
+words | Indices, alibi, aveux | Улики, алиби, признание | Рассказать о расследовании
+grammar | Il a dû oublier ses gants | Наверное, он забыл перчатки | Высказать догадку о прошлом: il a dû
+grammar | Elle m'a demandé où j'étais | Она спросила, где я был(а) | Передать в прошедшем чужой вопрос и просьбу
+listen | Trois témoins, trois versions | Три свидетеля, три версии | Найти противоречия в показаниях
+grammar | Sans que personne s'en aperçoive | Так, что никто не заметил | Сказать, чего при этом не было: sans que
+read | Le voleur de nains de jardin | Похититель садовых гномов | Восстановить ход событий по заметке
+listen | Interrogatoire au salon de thé | Допрос в чайном салоне | Понять, кто и что скрывает
+write | Déposition d'un témoin distrait | Показания рассеянного свидетеля | Описать время, место и приметы
+video | La tasse porte-bonheur a disparu | Пропала счастливая чашка | Вычислить виновного вместе с героями
+write | La première page d'un polar | Первая страница детектива | Создать в рассказе тревожную атмосферу
+# Rue des Canettes | Живая речь
+words | Un truc de dingue | Просто с ума сойти | Понимать разговорные слова и знать меру | b2-n12
+grammar | Ton café, tu le prends comment ? | Кофе-то тебе какой? | Строить фразу так, как говорят вслух
+words | Apéro, resto, perso | Слова, которым отрезали хвост | Узнавать сокращения в болтовне и переписке
+listen | Potins de comptoir | Сплетни у стойки | Понять быструю болтовню друзей
+grammar | Qu'est-ce qu'on rigole ! | Ну и смеёмся же мы! | Восклицать: quel, que de, qu'est-ce que
+read | Soixante messages non lus | Шестьдесят непрочитанных | Разобраться в переписке друзей
+video | Odette se met à l'argot | Одетт осваивает сленг | Понять, когда сленг звучит смешно
+listen | Un serveur raconte son pire client | Официант о своём худшем клиенте | Понять рассказ на разговорном языке
+write | Du texto à la lettre | Из сообщения — в письмо | Переписать разговорный текст официально
+talk | Ce que Saint-Germain m'a appris | Чему меня научил Сен-Жермен | Рассказать о своём пути и планах

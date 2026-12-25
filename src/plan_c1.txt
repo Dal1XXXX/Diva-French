@@ -1,0 +1,144 @@
+@C1 | Île Saint-Louis | Остров Сен-Луи
+# Pont Marie | Мир кофе
+words | Du grain à la tasse | От зерна до чашки | Описать обжарку, помол и вкус кофе | c1-n13
+grammar | Tasse à café ou tasse de café ? | Когда артикль исчезает | Решить, нужен ли артикль после предлога
+words | Parfum, effluve ou relent ? | Оттенки запаха | Назвать запах: от аромата до вони
+grammar | Plus on goûte, moins on sait | Чем больше, тем меньше | Сравнить: plus… plus, d'autant plus que
+video | En vidéo : le métier de torréfacteur | Видео: профессия — обжарщик | Понять, как мастер обжаривает зёрна
+listen | Dégustation à l'aveugle | Дегустация вслепую | Проследить, кто угадал сорт и почему
+read | Comment le café a conquis Paris | Как кофе покорил Париж | Проследить по статье историю парижских кафе
+write | Un paquet de café qui se raconte | Пачка кофе рассказывает о себе | Написать описание, от которого хочется кофе
+listen | Le percolateur fait grève | Кофемашина бастует | Понять комичный звонок в сервисную службу
+write | Un café, six heures, un ordinateur | Один кофе на шесть часов | Взвесить за и против в эссе
+# Quai d'Anjou | Память и история
+words | Ce que les murs ont vu | Что видели стены | Говорить о наследии, памяти и свидетельствах | c1-n7
+grammar | Dès qu'il eut fermé la porte | Едва он закрыл дверь | Передать предшествование: passé antérieur
+grammar | Le pont sera achevé en 1635 | Мост достроят в 1635 году | Оживить рассказ: présent и futur historiques
+words | Lire une façade | Читаем фасад | Описать старинный дом от ворот до крыши
+read | L'île aux Vaches | Коровий остров | Понять, как два островка стали одним
+listen | Visite chuchotée à l'hôtel de Lauzun | Экскурсия шёпотом | Уловить главное в рассказе гида
+write | Une photo, une vie entière | Целая жизнь по одной фотографии | Сочинить биографию незнакомца со старого снимка
+read | Petites annonces de 1900 | Объявления 1900 года | Увидеть эпоху между строк
+listen | Une voix sur la cassette | Голос на старой кассете | Восстановить хронологию семейного рассказа
+write | Cent ans dans la même cuisine | Сто лет на одной кухне | Показать ход времени через одно место
+# Square Barye | Дорога и путешествия
+grammar | La nuit tombée, on repart | Наступила ночь — снова в путь | Сжать придаточное в причастный оборот
+words | Flâner, arpenter, sillonner | Сто способов идти | Заменить aller и marcher точным глаголом
+grammar | J'ai failli rater le train | Чуть не опоздать на поезд | Передать «чуть не», «вот-вот», «в итоге»
+video | Le train d'hier | Вчерашний поезд | Понять, как герои перепутали день
+read | Voyager sans avion, mode d'emploi | Путешествовать без самолёта | Сопоставить статью и спор в комментариях
+listen | Carnet sonore sur la Loire | Звуковой дневник на Луаре | Проследить путь велосипедистки по записям
+write | Le pire hôtel du monde | Худший отель на свете | Написать путевой очерк с самоиронией
+listen | Le dernier gardien du phare | Последний смотритель маяка | Понять интервью о жизни вдали от всех
+read | Dormir sur un volcan | Ночь на вулкане | Почувствовать тон и образы путевой прозы
+write | Ma ville sans cartes postales | Мой город без открыточных видов | Составить личный путеводитель без клише
+# Quai de Béthune | Наука и здоровье
+words | Bénin, chronique, contagieux | Язык врачей | Пересказать диагноз простыми словами
+grammar | Il s'avère que… | Как выясняется… | Писать объективно безличными оборотами
+grammar | À supposer que ce soit vrai | Допустим, это правда | Строить гипотезы: à supposer que, pour peu que
+listen | Pourquoi bâille-t-on ? | Почему мы зеваем? | Проследить за объяснением учёного
+video | En vidéo : sur les pas de Marie Curie | Видео: по следам Марии Кюри | Понять рассказ об учёной и её открытиях
+read | Le silence, un médicament ? | Тишина как лекарство | Отличить факты от гипотез в статье
+write | Résumer sans trahir | Сжать и не исказить | Передать суть статьи втрое короче
+talk | Rassurer un patient inquiet | Успокоить мнительного пациента | Объяснить лечение ясно и мягко
+listen | Karim et l'effet placebo | Карим и эффект плацебо | Понять лекцию с вопросами из зала
+write | Encore un épisode et je dors | Ещё одна серия — и спать | Построить эссе: тезис, довод, пример
+# Rue Poulletier | Чувства и отношения
+grammar | Je suis ravie que tu sois venu | Как хорошо, что ты пришёл | Выразить чувство о прошлом: subjonctif passé | c1-n6
+words | De l'agacement à la fureur | От досады до ярости | Назвать силу и оттенок чувства
+grammar | J'y tiens, je m'en veux | Живые обороты с y и en | Понимать y tenir, s'y faire, en vouloir
+words | Brouilles et réconciliations | Ссоры и примирения | Рассказать, как люди расходятся и мирятся
+listen | Deux sœurs, deux versions | Две сестры, две версии | Сопоставить два рассказа об одной ссоре
+video | Le parapluie rendu trop tard | Зонт вернули слишком поздно | Услышать обиду за вежливыми словами
+read | Le colocataire idéal n'existe pas | Идеального соседа не бывает | Оценить иронию колонки о совместной жизни
+write | Des excuses sans « mais » | Извинения без «но» | Попросить прощения честно, без оправданий
+listen | Courrier du cœur à l'antenne | Сердечная почта в эфире | Сравнить просьбу слушателя и советы
+talk | Désamorcer une dispute | Погасить ссору | Смягчить спор и предложить компромисс
+# Rue des Deux-Ponts | Работа и деньги
+words | Quand l'écart se creuse | Когда разрыв растёт | Говорить о неравенстве и рынке труда | c1-n11
+grammar | La hausse des prix, la baisse du moral | От глагола к существительному | Сжать фразу в книжном стиле: nominalisation | c1-n4
+words | Veuillez agréer… | С уважением, по всей форме | Оформить деловое письмо от обращения до подписи | c1-n14
+grammar | Faute de mieux, à force de patience | За неимением лучшего | Уточнить причину: faute de, à force de
+listen | Inès défend son tarif | Инес отстаивает гонорар | Проследить за торгом и уступками
+write | La lettre qui ouvre la porte | Письмо, которое открывает двери | Написать убедительное мотивационное письмо
+read | La semaine de quatre jours | Четырёхдневная неделя | Взвесить плюсы и минусы эксперимента
+video | L'entretien le plus étrange | Самое странное собеседование | Понять намёки и уловки на собеседовании
+write | Compte rendu d'une réunion inutile | Протокол бесполезного совещания | Нейтрально изложить ход встречи
+read | Le prix du gratuit | Цена бесплатного | Понять, чем мы платим за «бесплатно»
+# Quai d'Orléans | Между двумя языками
+grammar | Manquer à ou manquer de ? | Один глагол, два предлога | Различать смысл глагола по предлогу
+words | Chuchoter, rétorquer, sous-entendre | Вместо «сказать» | Заменить dire точным глаголом | c1-n10
+grammar | Ce à quoi je pense le soir | О чём я думаю вечером | Связать фразы: ce à quoi, ce dont
+words | Le français d'ailleurs | Французский других берегов | Узнавать слова Квебека, Бельгии и Швейцарии
+listen | Grandir avec deux langues | Вырасти с двумя языками | Сравнить опыт трёх двуязычных людей
+read | Écrire dans la langue des autres | Писать на чужом языке | Понять эссе о писателях, сменивших язык
+talk | Un mot russe pour vos amis | Русское слово для друзей | Объяснить французам слово без перевода
+listen | Dans la cabine de l'interprète | В кабине синхрониста | Понять репортаж о работе переводчицы
+write | Traduire une blague | Перевести шутку | Передать игру слов и объяснить выбор
+write | Faut-il corriger les fautes des autres ? | Исправлять ли чужие ошибки? | Написать эссе о грамотности и такте
+# Rue Budé | Доклад и спор
+words | En premier lieu, respirez ! | Структура доклада | Объявить план и связать части доклада | c1-n1
+grammar | Fatigant ou fatiguant ? | Причастие или прилагательное | Различать fatigant и fatiguant | c1-n8
+grammar | Or, du reste, en l'occurrence | Тонкие связки | Вести рассуждение точными связками
+listen | Une conférence qui dérape | Лекция сбилась с курса | Записать тезисы, несмотря на отступления
+read | La main contre le clavier | Рука против клавиатуры | Сравнить два мнения о письме от руки
+write | La synthèse sans « je » | Синтез без «я» | Объединить два текста без своего мнения
+read | Parler en public sans s'évanouir | Выступить и не упасть в обморок | Извлечь советы из шутливой статьи
+listen | Un débat sans vainqueur | Спор без победителя | Различить довод, уступку и уловку
+write | La première phrase d'un essai | Первая фраза эссе | Написать вступление, которое цепляет
+talk | Cinq minutes devant le jury | Пять минут перед жюри | Представить тему чётко и уверенно
+# Rue Le Regrattier | Ирония и подтекст
+words | Au second degré | Ирония и намёк | Распознать иронию, литоту и намёк | c1-n3
+words | D'autres chats à fouetter | Образные выражения | Понять и вставить меткую идиому | c1-n9
+grammar | Quoi que vous disiez | Что бы вы ни сказали | Уступить, но не сдаться: quoi que, quel que | c1-n2
+grammar | Vous n'êtes pas sans savoir | Вы, конечно, знаете | Понять двойное отрицание и литоту
+video | Louis prend tout au mot | Луи понимает всё буквально | Различить прямой и переносный смысл
+listen | Un compliment empoisonné | Комплимент с ядом | Услышать упрёк за вежливой фразой
+write | Mode d'emploi d'un objet inutile | Инструкция к бесполезной вещи | Написать пародию на инструкцию
+read | La Seine, une étoile sur cinq | Сена: одна звезда из пяти | Оценить пародию на отзывы туристов
+listen | Rire, une affaire sérieuse | Смех — дело серьёзное | Понять спор о границах юмора
+write | Lettre ouverte aux pigeons | Открытое письмо голубям | Выдержать ироничный тон до конца
+# Quai de Bourbon | Искусство и взгляд
+words | Derrière l'image, un récit | За образом — история | Разобрать замысел, метафору и стиль | c1-n5
+grammar | Un modèle qui sache se taire | Натурщик, который умел бы молчать | Описать идеал и единственное исключение: subjonctif
+words | Bleu nuit, vert bouteille | Сложные оттенки | Назвать оттенки цвета и согласовать их
+listen | Quarante minutes sans bouger | Сорок минут не шевелясь | Понять внутренний монолог натурщицы
+read | La Valse de Camille Claudel | «Вальс» Камиллы Клодель | Понять разбор скульптуры и её судьбы
+video | En vidéo : la fonte à la cire perdue | Видео: бронза по восковой модели | Проследить, как отливают статую
+write | Audioguide pour un tableau invisible | Аудиогид к невидимой картине | Описать картину так, чтобы её увидели
+listen | Perplexes devant une toile blanche | В растерянности у белого холста | Сравнить два взгляда на современное искусство
+read | Dessiner ce qu'on ne voit pas | Рисовать то, чего не видно | Понять советы художницы о взгляде
+write | Le portrait répond au peintre | Портрет отвечает художнику | Написать монолог от лица портрета
+# Pont Louis-Philippe | Новости и слухи
+grammar | Le voleur serait un chat | Вор — якобы кот | Передать непроверенное: conditionnel в прессе
+words | Scoop, source et canular | Сенсация, источник, утка | Говорить о работе журналиста
+grammar | Se voir refuser l'entrée | Когда вас не пускают | Выразить пассив: se voir, se faire
+listen | Le journal de treize heures | Дневной выпуск новостей | Уловить суть пяти коротких новостей
+read | Lire entre les titres | Читаем между заголовками | Расшифровать сжатый язык прессы
+video | Un témoin trop bavard | Слишком разговорчивый свидетель | Отделить факты от болтовни
+write | Fait divers sur l'île | Происшествие на острове | Написать заметку по правилам прессы
+listen | Trois appels pour une info | Три звонка ради новости | Понять, как журналистка проверяет источник
+read | Anatomie d'une rumeur | Биография одного слуха | Проследить, как ошибка становится «фактом»
+write | Démentir avec élégance | Опровергнуть изящно | Написать официальное опровержение от кафе
+# Pont Saint-Louis | Голос и музыка
+grammar | Faire chanter, laisser dire | Заставить и позволить | Поручить, заставить, позволить: faire и laisser | c1-n15
+grammar | N'importe qui, mais pas n'importe comment | Кто угодно, но не как попало | Обобщать: quiconque, nul, n'importe qui
+words | Rauque, claire, voilée | Оттенки голоса | Описать голос и манеру петь
+listen | La leçon de chant | Урок пения | Понять образные советы преподавательницы
+read | Le droit de chanter faux | Право петь фальшиво | Понять очерк о караоке и смелости
+video | En vidéo : dans l'atelier d'un luthier | Видео: у скрипичного мастера | Понять, как рождается скрипка
+write | Un concert sans musicien | Концерт без музыканта | Написать живую хронику сорванного вечера
+listen | Un violon sur le pont | Скрипка на мосту | Понять репортаж об уличном музыканте
+talk | Au micro de Nina | У микрофона Нины | Представить гостя и тему подкаста
+write | Vendre une idée de podcast | Продать идею подкаста | Убедить редакцию заявкой на страницу
+# Rue Saint-Louis-en-l'Île | Кино и рассказ
+words | Hors champ, plan large, ellipse | Язык кино | Говорить о кадре, монтаже и сюжете
+grammar | Dans la tête du personnage | В голове героя | Строить несобственно-прямую речь
+grammar | Ainsi s'achève l'histoire | Так заканчивается история | Поставить глагол перед подлежащим: инверсия | c1-n12
+read | La chambre louée deux fois | Комната, сданная дважды | Прочитать рассказ с открытым финалом
+write | Écrire la dernière page | Последняя страница | Закончить чужой рассказ в его стиле
+listen | Le scénariste contre la productrice | Сценарист против продюсера | Понять спор о финале фильма
+video | Tournage sous la pluie | Съёмка под дождём | Проследить, как спасают съёмочный день
+read | Chef-d'œuvre ou navet ? | Шедевр или провал? | Сравнить две рецензии на один фильм
+listen | Le commentaire du réalisateur | Режиссёр комментирует сцену | Понять рассказ о сцене кадр за кадром
+write | Une scène sans un mot | Сцена без единого слова | Описать действие языком сценария

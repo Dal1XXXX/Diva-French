@@ -1,0 +1,257 @@
+[
+{"id":"a2-n11","type":"words","goal":"Рассказать, кто и как снимает кино",
+ "new":[
+  ["word","le réalisateur","режиссёр","Le réalisateur parle aux acteurs.","Режиссёр говорит с актёрами."],
+  ["word","la caméra","кинокамера","La caméra est devant la porte.","Камера стоит перед дверью."],
+  ["word","le décor","декорации","Le décor est tout rose.","Декорации сплошь розовые."],
+  ["word","le personnage","персонаж","Mon personnage ne parle jamais.","Мой персонаж всё время молчит."],
+  ["word","le rôle","роль","Colette a le rôle principal.","У Колетт главная роль.","chat"],
+  ["word","tourner un film","снимать фильм","Léa tourne un film au café.","Леа снимает фильм в кафе."],
+  ["word","répéter","репетировать; повторять","Hugo répète sa phrase.","Юго репетирует свою реплику."],
+  ["word","le tournage","съёмки","Le tournage commence à huit heures.","Съёмки начинаются в восемь."]
+ ],
+ "tasks":[
+  ["pick","Qui dit « Silence, on tourne ! » ?","Кто говорит «Тишина, снимаем»?",["le réalisateur","le personnage","le décor"],"Командует на площадке режиссёр; декорации молчат, персонаж живёт в сценарии."],
+  ["pairs",[["le décor","декорации"],["le rôle","роль"],["la caméra","кинокамера"],["le tournage","съёмки"],["répéter","репетировать"]]],
+  ["img","cafe: lea debout, table, chat blanc sur table, appareil-photo droite chat","Что происходит на площадке у Леа?",["Кошка сидит на столе, рядом с ней камера","Кошка спряталась под столом от камеры","Камеру держит кошка, а Леа сидит"],"Звезда уже на столе: sur la table."],
+  ["listen","Le tournage commence dans cinq minutes.","Что объявляет Леа?",["Съёмки начнутся через пять минут","Съёмки шли пять минут","Съёмки закончатся в пять часов"],"Dans cinq minutes — «через пять минут», это будущее."],
+  ["gap","Léa {tourne} un film et Hugo joue le {rôle} d'un voisin.","Леа снимает фильм, а Юго играет роль соседа.",["caméra","répète"],"Tourner un film — снимать; jouer le rôle — играть роль."],
+  ["pick","Hugo oublie toujours sa phrase. Il doit ___.","Юго вечно забывает реплику. Ему надо…",["répéter","tourner","commencer"],"Забывает текст — значит, надо репетировать."],
+  ["build","Mon personnage porte un grand chapeau noir.","Мой персонаж носит большую чёрную шляпу.",["grande","noire"],"Chapeau мужского рода: grand, noir."],
+  ["fix","La décor est très joli.","La","Le","Декорации очень красивые.","Décor — мужского рода, хотя по-русски «декорации» во множественном."],
+  ["tr","Кто режиссёр этого фильма?",["Qui est le réalisateur de ce film ?","C'est qui, le réalisateur de ce film ?","Le réalisateur de ce film, c'est qui ?"],"Фильм — ce film, «режиссёр фильма» — через de."],
+  ["dict","Silence, s'il vous plaît, on tourne !","Тишина, пожалуйста, снимаем!","On tourne — «мы снимаем»: on вместо «мы»."],
+  ["tf","Le personnage et l'acteur, c'est la même chose.",false,"Acteur — живой человек, personnage — тот, кого он играет."],
+  ["order",["Léa écrit une petite histoire.","Elle choisit les acteurs.","Les acteurs répètent leurs rôles.","On regarde le film terminé."],"Сначала сценарий, потом люди, репетиция и только в конце просмотр."]
+ ]},
+{"id":"a2-06-02","type":"grammar","goal":"Рассказать о фильме: причастия-исключения",
+ "new":[
+  ["rule","Причастия, которые надо просто запомнить","В passé composé с avoir у многих частых глаголов причастие особенное. Avoir peur → j'ai eu peur, rire → j'ai ri.",[["avoir → eu","j'ai eu peur — мне было страшно"],["être → été","ça a été long — это было долго"],["rire → ri","on a ri — мы смеялись"],["voir → vu","tu as vu — ты видел"],["comprendre → compris","il a compris — он понял"],["faire → fait","ça m'a fait peur — меня это напугало"],["pleurer → pleuré","она плакала: elle a pleuré"]]]
+ ],
+ "tasks":[
+  ["conj","rire","passé composé",[["j'","ai ri"],["tu","as ri"],["il / elle","a ri"],["nous","avons ri"],["ils / elles","ont ri"]],"Ri без e и s: меняется только avoir."],
+  ["pick","Hier, pendant le film, Inès ___ peur.","Вчера во время фильма Инес испугалась.",["a eu","a été","est eue"],"Бояться — avoir peur, причастие eu, вспомогательный avoir."],
+  ["pairs",[["j'ai ri","я смеялся"],["j'ai vu","я увидел"],["j'ai eu","у меня был"],["j'ai été","я побывал"],["j'ai compris","я понял"]]],
+  ["listen","Nous avons beaucoup ri.","Что говорит Камиль о вечере?",["Они много смеялись","Им было очень страшно","Они много плакали"],"Ri — от rire, «смеяться»."],
+  ["fix","Paul a voir ce film deux fois.","voir","vu","Поль видел этот фильм дважды.","После avoir нужно причастие, а не инфинитив: vu."],
+  ["gap","Tu as {compris} la fin ? Moi, j'ai {eu} besoin d'une explication.","Ты понял финал? Мне понадобилось объяснение.",["été","comprendre"],"Понадобиться — avoir besoin, значит j'ai eu besoin."],
+  ["pick","Louis : « Le monstre m'a ___ peur ! »","Луи: «Чудище меня напугало!»",["fait","eu","été"],"Напугать кого-то — faire peur à quelqu'un: m'a fait peur."],
+  ["build","Vous avez ri pendant tout le film.","Вы смеялись весь фильм.",["rire","êtes"],"Avez + ri, «весь фильм» — tout le film."],
+  ["tf","Фраза «J'ai été peur» правильная.",false,"Страх по-французски «имеют»: j'ai eu peur."],
+  ["tr","Мы посмотрели комедию и смеялись.",["Nous avons vu une comédie et nous avons ri.","On a vu une comédie et on a ri.","Nous avons regardé une comédie et nous avons ri.","On a regardé une comédie et on a ri."],"Vu — от voir, ri — от rire."],
+  ["dict","J'ai eu peur, mais j'ai ri aussi.","Мне было страшно, но и смешно тоже.","Eu читается как один звук: [y]."],
+  ["pick","Как спросить друга: «Ты смеялся?»",null,["Tu as ri ?","Tu es ri ?","Tu as rire ?"],"Rire спрягается с avoir, причастие ri."]
+ ]},
+{"id":"a2-06-03","type":"words","goal":"Назвать жанр и своё впечатление",
+ "new":[
+  ["word","une comédie","комедия","C'est une comédie italienne.","Это итальянская комедия."],
+  ["word","un film d'horreur","фильм ужасов","Karim déteste les films d'horreur.","Карим терпеть не может ужасы."],
+  ["word","un dessin animé","мультфильм","Louis regarde un dessin animé.","Луи смотрит мультик."],
+  ["word","un documentaire","документальный фильм","J'ai vu un documentaire sur les chats.","Я посмотрел документалку о котах."],
+  ["word","drôle","смешной","Le chien est très drôle.","Собака очень смешная.","chien"],
+  ["word","émouvant","трогательный","La fin est émouvante.","Финал трогательный."],
+  ["word","ennuyeux","скучный","Ce film est long et ennuyeux.","Этот фильм длинный и скучный."],
+  ["word","ça m'a plu","мне это понравилось","La musique, ça m'a plu.","Музыка мне понравилась."]
+ ],
+ "tasks":[
+  ["pick","J'ai pleuré à la fin : le film est très ___.","Я плакал в конце: фильм очень…",["émouvant","ennuyeux","court"],"От скуки или длины обычно не плачут."],
+  ["listen","C'est drôle, mais un peu long.","Как Юго оценивает фильм?",["Смешной, но затянутый","Скучный и короткий","Трогательный и короткий"],"Drôle — смешной, un peu long — длинноват."],
+  ["pairs",[["une comédie","комедия"],["un dessin animé","мультфильм"],["un documentaire","документалка"],["ennuyeux","скучный"],["émouvant","трогательный"]]],
+  ["fix","La comédie est très ennuyeux.","ennuyeux","ennuyeuse","Комедия очень скучная.","Comédie — женского рода: ennuyeux → ennuyeuse."],
+  ["pick","Un film avec des fantômes, des cris et la nuit : c'est ___.","Фильм с привидениями, криками и ночью — это…",["un film d'horreur","un documentaire","une comédie"],"Привидения и крики — приметы ужастика."],
+  ["gap","Louis adore les dessins {animés}, mais les documentaires, c'est {ennuyeux} pour lui.","Луи обожает мультики, а документалки для него — скука.",["animé","ennuyeuse"],"Dessins animés во множественном; после c'est — мужской род."],
+  ["build","Ce dessin animé m'a beaucoup plu.","Этот мультфильм мне очень понравился.",["cette","plaire"],"«Мне понравилось» — m'a plu; нравящийся предмет стоит подлежащим."],
+  ["tr","Это смешная комедия.",["C'est une comédie drôle.","C'est une drôle de comédie."],"Комедия — une comédie; drôle не меняется по родам."],
+  ["tf","« Ça m'a plu » значит «мне не понравилось».",false,"Plu — от plaire, «нравиться»; отрицания тут нет."],
+  ["order",["Odette choisit un film.","La salle devient noire.","Le public rit et pleure.","Tout le monde sort et discute."],"Выбор, темнота, эмоции, разговоры на выходе."],
+  ["dict","Ce documentaire n'est pas ennuyeux du tout.","Эта документалка вовсе не скучная.","Pas … du tout — «совсем не»."],
+  ["pick","Nina demande : « C'était comment ? » Vous répondez :","Нина спрашивает: «Ну как было?»",["Très émouvant.","À huit heures.","Avec Hugo."],"Comment — «как», значит нужна оценка."]
+ ]},
+{"id":"a2-06-04","type":"listen","goal":"Узнать время сеанса, зал, цену",
+ "new":[
+  ["word","la séance","сеанс","La séance commence à vingt heures.","Сеанс начинается в двадцать часов."],
+  ["word","la salle","зал","Le film passe dans la salle deux.","Фильм идёт во втором зале."],
+  ["word","le tarif réduit","льготный билет","Il y a un tarif réduit pour les étudiants.","Для студентов есть льготный билет."],
+  ["word","complet","все места проданы","Samedi soir, c'est complet.","В субботу вечером мест нет."],
+  ["word","rappeler","перезвонить","Je vais rappeler demain.","Я перезвоню завтра.","telephone"]
+ ],
+ "audio":[
+  ["f","Bonjour, vous êtes bien au cinéma d'Odette.","Здравствуйте, вы позвонили в кинотеатр Одетты."],
+  ["f","Je ne suis pas là : je cherche mes lunettes.","Меня нет на месте: ищу очки."],
+  ["f","Ce soir, nous avons deux films.","Сегодня вечером у нас два фильма."],
+  ["f","À dix-huit heures trente, un dessin animé dans la petite salle.","В восемнадцать тридцать — мультфильм в малом зале."],
+  ["f","À vingt et une heures, une vieille comédie dans la grande salle.","В двадцать один час — старая комедия в большом зале."],
+  ["f","La place coûte neuf euros, six euros pour les étudiants.","Билет стоит девять евро, для студентов — шесть."],
+  ["f","Attention, samedi soir, c'est déjà complet.","Внимание: на субботний вечер билетов уже нет."],
+  ["f","Le chat de la salle n'est pas à vendre.","Кот из зала не продаётся."],
+  ["f","Venez dix minutes avant le film, s'il vous plaît.","Приходите, пожалуйста, за десять минут до фильма."],
+  ["f","Merci et à bientôt !","Спасибо и до скорого!"]
+ ],
+ "tasks":[
+  ["@pick","Qui parle ?","Кто говорит?",["la patronne d'un cinéma","une étudiante au téléphone","le gardien d'un musée"],"Она говорит nous avons deux films: это хозяйка."],
+  ["@pick","О чём это сообщение?",null,["О сегодняшних сеансах и билетах","О поисках пропавшего кота","О ремонте большого зала"],"Очки и кот — шутки; главное — часы, залы и цены."],
+  ["@tf","На субботний вечер ещё можно купить билеты.",false,"Samedi soir, c'est déjà complet — мест нет."],
+  ["@pick","Где показывают комедию?",null,["в большом зале","в малом зале","во втором зале"],"Grande salle — большой зал."],
+  ["@listen","Six euros pour les étudiants.","Что сказано о цене для студентов?",["Билет стоит шесть евро","Билет стоит девять евро","Билет стоит десять евро"],"Six [sis] — шесть; neuf — полная цена."],
+  ["@pick","Во сколько начинается мультфильм?",null,["в 18:30","в 21:00","в 20:30"],"Dix-huit heures trente — перед словами un dessin animé."],
+  ["pairs",[["la séance","сеанс"],["la salle","зал"],["complet","мест нет"],["le tarif réduit","льготный билет"],["rappeler","перезвонить"]]],
+  ["gap","La {séance} de vingt heures est dans la {salle} deux.","Двадцатичасовой сеанс — во втором зале.",["place","tarif"],"Séance — сеанс, salle — зал."],
+  ["dict","Deux places au tarif réduit, s'il vous plaît.","Два льготных билета, пожалуйста.","Au tarif réduit — по льготной цене."],
+  ["tr","Фильм начинается в девять вечера.",["Le film commence à vingt et une heures.","Le film commence à neuf heures du soir.","Le film commence à 21 heures."],"Время вводим предлогом à."],
+  ["build","À quelle heure est la prochaine séance ?","Во сколько следующий сеанс?",["quel","prochain"],"Heure и séance — женского рода: quelle, prochaine."]
+ ]},
+{"id":"a2-06-05","type":"grammar","goal":"Сказать «уже», «ещё нет», «никогда»",
+ "new":[
+  ["rule","Déjà, pas encore, jamais","Déjà — уже или когда-нибудь; ne… pas encore — ещё нет; ne… jamais — никогда. В passé composé эти слова стоят между avoir и причастием.",[["J'ai déjà vu ce film.","Я уже видел этот фильм."],["Je n'ai pas encore fini.","Я ещё не закончил."],["Il n'a jamais pleuré au cinéma.","Он ни разу не плакал в кино."],["Tu as déjà chanté ?","Ты когда-нибудь пел?"],["Non, pas encore.","Нет, пока нет."]]]
+ ],
+ "tasks":[
+  ["pick","— Tu as fini le scénario ? — Non, ___.","— Ты закончил сценарий? — Нет, ещё нет.",["pas encore","déjà","toujours"],"После Non нужно «ещё нет»: pas encore."],
+  ["build","Je n'ai pas encore vu la fin.","Я ещё не видел конец.",["déjà","voir"],"Ne… pas encore обнимает avoir, причастие — после."],
+  ["listen","Elle n'a jamais aimé les films d'horreur.","Что Карим говорит о Леа?",["Ужасы ей никогда не нравились","Ужасы ей уже разонравились","Ужасы ей пока не надоели"],"N'a jamais — никогда."],
+  ["gap","Hugo a {déjà} mangé son pop-corn et le film n'a pas {encore} commencé.","Юго уже съел попкорн, а фильм ещё не начался.",["jamais","pas"],"Уже — déjà; ещё не — pas encore."],
+  ["fix","Inès a déjà vue la mer en hiver.","vue","vu","Инес уже видела море зимой.","С avoir причастие не согласуется с подлежащим: vu."],
+  ["pick","Où est « jamais » ?","Где стоит «jamais»?",["Je n'ai jamais dormi ici.","Je n'ai dormi jamais ici.","Jamais je n'ai pas dormi ici."],"Jamais — между ai и dormi, вместо pas."],
+  ["tr","Ты когда-нибудь снимал фильм?",["Tu as déjà tourné un film ?","Est-ce que tu as déjà tourné un film ?","As-tu déjà tourné un film ?","Vous avez déjà tourné un film ?","Est-ce que vous avez déjà tourné un film ?","Avez-vous déjà tourné un film ?"],"«Когда-нибудь» в вопросе — déjà."],
+  ["tf","В разговоре о прошлом «jamais» с ne заменяет pas.",true,"Говорим ne… jamais, без pas."],
+  ["conj","ne pas encore dîner","passé composé",[["je","n'ai pas encore dîné"],["tu","n'as pas encore dîné"],["elle","n'a pas encore dîné"],["nous","n'avons pas encore dîné"]],"Обе части отрицания стоят вокруг avoir."],
+  ["order",["Je n'ai pas encore mon billet.","J'achète mon billet à la caisse.","J'ai déjà mon billet, j'entre.","Je suis dans la salle."],"Сначала билета ещё нет, потом покупка, и только затем вход."],
+  ["pick","Odette a 80 ans. Elle dit : « J'ai ___ vu ce film cent fois ! »","Одетте 80. Она говорит: «Я … видела этот фильм сто раз!»",["déjà","jamais","encore pas"],"«Уже сто раз» — déjà."],
+  ["dict","Tu as déjà vu un fantôme ?","Ты когда-нибудь видел привидение?","Déjà стоит между as и vu."]
+ ]},
+{"id":"a2-06-06","type":"video","goal":"Понять, как герои перепутали зал",
+ "new":[
+  ["word","se tromper","ошибаться, путать","Je me suis trompé de porte.","Я ошибся дверью.","porte"],
+  ["word","la place","место","C'est ma place, numéro huit.","Это моё место, номер восемь."],
+  ["word","le numéro","номер","Quel est le numéro de la salle ?","Какой номер зала?"],
+  ["word","chut !","тише!","Chut ! Le film commence.","Тсс! Фильм начинается."]
+ ],
+ "scene":{"bg":"cinema","cast":["hugo","lea","odette"],"lines":[
+  ["hugo","Vite, Léa, le film a déjà commencé !","Скорее, Леа, фильм уже начался!","surprise","entre"],
+  ["lea","Chut ! Assieds-toi là, à côté de moi.","Тсс! Садись вот здесь, рядом.","calme","entre"],
+  ["hugo","Pourquoi il y a des pingouins dans notre film policier ?","Почему в нашем детективе пингвины?","surprise"],
+  ["lea","C'est peut-être un indice. Regarde bien.","Может, это улика. Смотри внимательно.","pense"],
+  ["hugo","Vingt minutes de pingouins, et toujours pas de police.","Двадцать минут пингвинов, а полиции всё нет.","triste"],
+  ["lea","Attends… ce petit pingouin a perdu sa mère !","Погоди… этот пингвинёнок потерял маму!","triste"],
+  ["odette","Excusez-moi, les enfants, vous avez quel billet ?","Простите, детки, какой у вас билет?","calme","entre"],
+  ["hugo","Salle deux, le film policier.","Второй зал, детектив.","calme","+billet"],
+  ["odette","Ici, c'est la salle un. Vous vous êtes trompés.","Здесь первый зал. Вы ошиблись.","joie"],
+  ["lea","Chut, Odette ! Il retrouve sa mère.","Тсс, Одетта! Он нашёл маму.","triste"],
+  ["hugo","Elle a raison. Notre policier peut attendre.","Она права. Наш полицейский подождёт.","joie"]
+ ]},
+ "tasks":[
+  ["@pick","Где происходит сцена?",null,["в кинозале","на ферме","в полиции"],"Фильм, билет, salle deux — это кинотеатр."],
+  ["@pick","Что случилось с друзьями?",null,["Они сели не в тот зал","Они пришли не в тот день","Они потеряли билеты"],"Ici, c'est la salle un — а билет во второй."],
+  ["@tf","Леа хочет сразу перейти в свой зал.",false,"Chut, Odette ! — ей важно досмотреть про пингвинёнка."],
+  ["@pick","Quel film Hugo veut voir ?","Какой фильм хочет посмотреть Юго?",["un film policier","un documentaire","une comédie"],"Он говорит: notre film policier."],
+  ["@order",["Hugo et Léa arrivent en retard.","Hugo voit des pingouins.","Odette demande leur billet.","Les deux amis restent dans la salle un."],"Опоздали, удивились, Одетта проверила билет — и они остались."],
+  ["@listen","Vous vous êtes trompés.","Что Одетта сообщает друзьям?",["Что они ошиблись","Что они опоздали","Что они мешают"],"Se tromper — ошибаться."],
+  ["pairs",[["se tromper","ошибиться"],["la place","место"],["le numéro","номер"],["chut !","тише!"],["attendre","ждать"]]],
+  ["gap","Je me suis {trompé} : ce n'est pas ma {place}.","Я ошибся: это не моё место.",["numéro","commencé"],"Se tromper → je me suis trompé; place — женского рода: ma place."],
+  ["build","Le film a déjà commencé.","Фильм уже начался.",["est","commencer"],"Commencer здесь с avoir, déjà — между ними."],
+  ["fix","Excusez-moi, vous avez quelle billet ?","quelle","quel","Простите, какой у вас билет?","Billet — мужского рода: quel."],
+  ["tr","Это не наш зал.",["Ce n'est pas notre salle.","C'est pas notre salle."],"Salle женского рода, но «наш» — notre для обоих родов."]
+ ]},
+{"id":"a2-06-07","type":"grammar","goal":"Сказать «только» с ne… que",
+ "new":[
+  ["rule","Ne… que — «только»","Ne стоит перед глаголом, que — прямо перед тем, что «только». Это не отрицание: артикли не меняются на de.",[["Je n'ai qu'un billet.","У меня только один билет."],["Il ne reste que deux places.","Осталось только два места."],["Elle ne regarde que des comédies.","Она смотрит только комедии."],["Nous n'avons que cinq euros.","У нас всего пять евро."]]]
+ ],
+ "tasks":[
+  ["pick","Il ne reste ___ une place au premier rang.","Осталось только одно место в первом ряду.",["qu'","de","à"],"Ne… que = только; перед гласной que → qu'."],
+  ["listen","Je n'ai que dix euros.","Что говорит Камиль у кассы?",["У неё всего десять евро","У неё нет десяти евро","Ей нужно ещё десять евро"],"N'… que — «только», а не «нет»."],
+  ["tf","Во фразе «Il ne mange que du pop-corn» он что-то ест.",true,"Ne… que не отрицает: он ест, но только попкорн."],
+  ["build","La salle n'a que trente fauteuils.","В зале всего тридцать кресел.",["pas","de"],"Que встаёт перед числом: que trente."],
+  ["fix","Louis ne boit que de sirop.","de","du","Луи пьёт только сироп.","После que артикль не превращается в de: que du sirop."],
+  ["pick","Как сказать «Я смотрю только документалки»?",null,["Je ne regarde que des documentaires.","Je que regarde des documentaires.","Je ne regarde pas des documentaires."],"Ne перед глаголом, que после него."],
+  ["gap","Nous {n'avons} qu'une heure avant la {séance}.","У нас всего час до сеанса.",["n'avez","salle"],"С nous — n'avons; «до сеанса» — avant la séance."],
+  ["tr","Осталось только два билета.",["Il ne reste que deux billets.","Il reste seulement deux billets.","Il n'y a que deux billets.","Il ne reste plus que deux billets."],"Il ne reste que + число."],
+  ["pairs",[["Je n'ai pas de billet.","У меня нет билета."],["Je n'ai qu'un billet.","У меня только один билет."],["Je n'ai plus de billets.","Билеты у меня кончились."],["Je n'ai jamais de billet.","У меня никогда не бывает билета."]]],
+  ["dict","Odette ne ferme que le lundi.","Одетта закрывается только по понедельникам.","Le lundi — «по понедельникам»."],
+  ["pick","Au cinéma, Paul n'achète qu'un billet : il vient ___.","Поль покупает всего один билет: он пришёл…",["seul","à deux","en famille"],"Только один билет — значит, один."],
+  ["tf","«Je n'ai que toi» значит «у меня тебя нет».",false,"Это «у меня есть только ты»."]
+ ]},
+{"id":"a2-06-08","type":"read","goal":"Выбрать фильм по описанию",
+ "new":[
+  ["word","l'affiche","афиша","J'ai regardé l'affiche devant le cinéma.","Я посмотрел на афишу у кинотеатра."],
+  ["word","l'histoire","история, сюжет","L'histoire est simple et drôle.","Сюжет простой и смешной."],
+  ["word","disparaître","исчезать","Les croissants disparaissent vite.","Круассаны исчезают быстро.","croissant"],
+  ["word","à partir de","начиная с","C'est à partir de six ans.","Это с шести лет."]
+ ],
+ "text":{"title":"Cette semaine chez Odette","lines":[
+  ["« Le Phare de Madame Rose » — une comédie.","«Маяк мадам Роз» — комедия."],
+  ["Rose a soixante-dix ans et elle veut apprendre à nager.","Розе семьдесят лет, и она хочет научиться плавать."],
+  ["Toute la ville a une opinion. On rit beaucoup. Durée : 1 h 30.","У всего города есть мнение. Много смеха. Длится полтора часа."],
+  ["« Minuit, escalier B » — un film policier.","«Полночь, подъезд Б» — детектив."],
+  ["Dans un vieil immeuble, les clés disparaissent une par une.","В старом доме одна за другой исчезают связки ключей."],
+  ["La concierge mène l'enquête. Pas pour les moins de douze ans. Durée : 2 h.","Расследование ведёт консьержка. Детям до двенадцати нельзя. Длится два часа."],
+  ["« La Vie secrète des escargots » — un documentaire.","«Тайная жизнь улиток» — документальный фильм."],
+  ["De belles images, très peu de paroles et beaucoup de patience.","Красивые кадры, очень мало слов и много терпения."],
+  ["À partir de trois ans. Durée : 50 minutes.","С трёх лет. Длится 50 минут."],
+  ["Après le film, on peut boire un chocolat chaud avec le chat de la maison. Il est très poli, mais il choisit toujours le meilleur fauteuil.","После фильма можно выпить горячего шоколада в компании местного кота. Он очень вежлив, но всегда занимает лучшее кресло."],
+  ["Un seul tarif : huit euros. Le lundi, le cinéma est fermé.","Цена одна: восемь евро. По понедельникам кинотеатр закрыт."]
+ ],"gl":{"apprendre":"учиться","nager":"плавать","durée":"продолжительность","enquête":"расследование","paroles":"слова","moins de":"младше"}},
+ "tasks":[
+  ["@pick","Qu'est-ce que c'est ?","Что это за текст?",["le programme d'un cinéma","la lettre d'une concierge","le menu d'un café"],"Три фильма, длительность, цена — программа."],
+  ["@pick","Луи восемь лет, он любит животных. Что ему подойдёт по возрасту и теме?",null,["фильм об улитках","фильм про подъезд Б","ни один из трёх"],"Документалка про улиток — à partir de trois ans."],
+  ["@tf","Роза уже отлично плавает.",false,"Elle veut apprendre à nager — только хочет научиться."],
+  ["@pick","У Нины всего час. Что она успеет посмотреть?",null,["La Vie secrète des escargots","Le Phare de Madame Rose","Minuit, escalier B"],"Только 50 минут укладываются в час."],
+  ["@pick","Qui cherche les clés ?","Кто ищет ключи?",["la concierge","Madame Rose","un enfant de douze ans"],"В детективе mène l'enquête именно консьержка — la concierge."],
+  ["@tf","On peut aller chez Odette le lundi soir.",false,"Le lundi, le cinéma est fermé — по понедельникам закрыто."],
+  ["pairs",[["l'affiche","афиша"],["l'histoire","сюжет"],["disparaître","исчезать"],["à partir de","начиная с"],["l'escalier","лестница, подъезд"]]],
+  ["gap","Dans cette {histoire}, un chat {disparaît} la nuit.","В этом сюжете ночью исчезает кот.",["escalier","disparaître"],"Histoire после cette; un chat — disparaît."],
+  ["build","Ce film est à partir de douze ans.","Этот фильм с двенадцати лет.",["depuis","années"],"Возрастная граница — à partir de."],
+  ["tr","Билет стоит только восемь евро.",["La place ne coûte que huit euros.","Le billet ne coûte que huit euros.","La place coûte seulement huit euros.","Le billet coûte seulement huit euros."],"Только — ne… que или seulement."],
+  ["dict","Je voudrais voir le film avec les escargots.","Я хотел бы посмотреть фильм с улитками.","Je voudrais — вежливое «я хотел бы»."]
+ ]},
+{"id":"a2-06-09","type":"listen","goal":"Понять, кому понравился фильм",
+ "new":[
+  ["word","la sortie","выход","On se retrouve à la sortie.","Встречаемся на выходе.","porte"],
+  ["word","s'endormir","засыпать","Je m'endors devant la télé.","Я засыпаю перед телевизором."],
+  ["word","la fin","конец","J'ai adoré la fin.","Конец мне безумно понравился."],
+  ["word","à mon avis","по-моему","À mon avis, c'est trop long.","По-моему, это слишком долго."]
+ ],
+ "audio":[
+  ["f","Alors, ce film ? Moi, j'ai pleuré à la fin.","Ну что, как фильм? Я в конце плакала."],
+  ["m","Moi aussi, j'ai pleuré : mon pop-corn est tombé.","Я тоже плакал: у меня упал попкорн."],
+  ["f","Paul, sois sérieux ! L'histoire t'a plu ?","Поль, будь серьёзнее! Тебе сюжет понравился?"],
+  ["m","Franchement, oui. Le vieux boulanger, c'est moi dans vingt ans.","Честно говоря, да. Старый пекарь — это я через двадцать лет."],
+  ["f","À mon avis, la musique est trop forte.","По-моему, музыка слишком громкая."],
+  ["m","Forte ? Karim n'a rien entendu, il a dormi.","Громкая? Карим ничего не слышал, он спал."],
+  ["m","Je n'ai pas dormi ! J'ai fermé les yeux dix minutes.","Я не спал! Я на десять минут закрыл глаза."],
+  ["f","Une heure, Karim. Et tu as ronflé.","Час, Карим. И ты храпел."],
+  ["m","Bon, alors racontez-moi la fin devant une soupe.","Ладно, тогда расскажите мне конец за тарелкой супа."],
+  ["f","D'accord, mais cette fois, c'est toi qui paies.","Хорошо, но на этот раз платишь ты."]
+ ],
+ "tasks":[
+  ["@pick","Где и когда идёт разговор?",null,["после сеанса, у выхода","перед сеансом, у кассы","во время фильма, в зале"],"Обсуждают конец — значит, фильм уже посмотрели."],
+  ["@pick","Сколько человек обсуждают фильм?",null,["трое","двое","четверо"],"Женщина, Поль и Карим."],
+  ["@tf","Полю сюжет понравился.",true,"Franchement, oui — он даже узнал себя в пекаре."],
+  ["@pick","Qui a dormi pendant le film ?","Кто проспал часть фильма?",["Karim","Paul","la jeune femme"],"Karim n'a rien entendu, il a dormi — это о Кариме."],
+  ["@pick","Что не понравилось женщине?",null,["слишком громкая музыка","слишком грустный конец","слишком длинный фильм"],"Она говорит: la musique est trop forte — слишком громкая."],
+  ["@listen","J'ai fermé les yeux dix minutes.","Чем оправдывается Карим?",["Он только прикрыл глаза на десять минут","Он вышел из зала на десять минут","Он опоздал на десять минут"],"Fermer les yeux — закрыть глаза."],
+  ["gap","À mon {avis}, la {fin} est très belle.","По-моему, конец очень красивый.",["sortie","histoire"],"À mon avis — «по-моему»; la fin — женского рода."],
+  ["build","Je me suis endormi avant la fin.","Я уснул раньше конца.",["ai","endormir"],"Se endormir — с être: je me suis endormi."],
+  ["fix","La musique nous a plu, mais nous sommes dormi.","sommes","avons","Музыка нам понравилась, но мы спали.","Dormir идёт с avoir; с être — только s'endormir."],
+  ["tr","Тебе понравился конец?",["La fin t'a plu ?","Est-ce que la fin t'a plu ?","Tu as aimé la fin ?","Est-ce que tu as aimé la fin ?"],"Plaire: нравящееся — подлежащее; aimer — как «любить»."],
+  ["dict","On se retrouve à la sortie ?","Встретимся на выходе?","Настоящее время годится и для ближайших планов."]
+ ]},
+{"id":"a2-06-10","type":"write","goal":"Написать короткий отзыв о фильме",
+ "new":[
+  ["word","l'avis","отзыв, мнение","J'ai écrit un avis sur le site.","Я написал отзыв на сайте."],
+  ["word","l'image","картинка, кадр","Les images sont magnifiques.","Кадры великолепны."],
+  ["word","je conseille","советую","Je conseille ce film à mes amis.","Советую этот фильм друзьям."],
+  ["word","pourtant","и всё же, однако","Le film est long, pourtant je ne m'ennuie pas.","Фильм длинный, и всё же мне не скучно."]
+ ],
+ "tasks":[
+  ["pick","Какое начало подходит для отзыва?",null,["Hier soir, j'ai vu une comédie au cinéma.","Bonne nuit, à demain au cinéma.","Je voudrais deux places, s'il vous plaît."],"Отзыв начинают с того, что и когда посмотрели."],
+  ["pairs",[["l'histoire","сюжет"],["les images","кадры"],["les acteurs","актёры"],["pourtant","и всё же"],["je conseille","советую"]]],
+  ["gap","Le début est lent, {pourtant} la fin est {formidable}.","Начало медленное, и всё же финал отличный.",["parce","beaux"],"Pourtant противопоставляет: дальше хорошее."],
+  ["build","Je conseille ce film à toute la famille.","Советую этот фильм всей семье.",["pour","tout"],"Советовать что-то кому-то — conseiller quelque chose à quelqu'un; famille — toute."],
+  ["fix","Les images sont très beaux.","beaux","belles","Кадры очень красивые.","Image — женского рода: belles."],
+  ["pick","J'ai aimé ce film ___ les acteurs sont excellents.","Мне понравился фильм, потому что актёры отличные.",["parce que","pourquoi","pourtant"],"Причина — parce que; pourquoi — это «почему»."],
+  ["tr","Я не скучал ни минуты.",["Je ne me suis pas ennuyé une minute.","Je ne me suis pas ennuyée une minute.","Je ne me suis pas ennuyé une seule minute.","Je ne me suis pas ennuyée une seule minute."],"S'ennuyer в прошлом — с être."],
+  ["order",["Hier, j'ai vu un film avec Inès.","C'est l'histoire d'un vieux peintre.","J'ai adoré les couleurs.","Je vous conseille d'y aller !"],"Что смотрели → о чём → впечатление → совет."],
+  ["tf","Отзыв лучше начать с рассказа о том, чем всё закончилось.",false,"Финал читателям не выдают."],
+  ["dict","C'est une histoire simple et très émouvante.","Это простой и очень трогательный сюжет.","Histoire — женского рода: émouvante."]
+ ],
+ "compose":{"kind":"avis","task":"Напишите отзыв о фильме, настоящем или выдуманном: что это за фильм, о чём он, что вам понравилось или нет и советуете ли вы его.","min":45,"max":80,"check":[["Что посмотрели",["j'ai vu","j'ai regardé","c'est un","c'est une"]],["Сюжет",["histoire","raconte","personnage"]],["Впечатление",["j'ai aimé","j'ai adoré","plu","j'ai ri","j'ai pleuré","ennuy","drôle","émouvant"]],["Связка",["parce que","mais","pourtant"]],["Совет",["je conseille","je vous conseille","allez"]]],"self":["Согласованы ли прилагательные с film (он) и histoire (она)?","Есть ли в прошедшем avoir или être перед причастием?","Не раскрыли ли вы финал?"],"model":"Samedi, j'ai vu « Le Phare de Madame Rose ». C'est une comédie. L'histoire est simple : une vieille dame veut apprendre à nager. J'ai beaucoup ri, mais j'ai aussi pleuré un peu à la fin. Les images de la mer sont magnifiques. Le film est court et je ne me suis pas ennuyé. Je vous conseille de le voir en famille !","modelRu":"В субботу я посмотрел «Маяк мадам Роз». Это комедия. Сюжет простой: пожилая дама хочет научиться плавать. Я много смеялся, но в конце и немного поплакал. Виды моря великолепны. Фильм короткий, и я не заскучал. Советую посмотреть всей семьёй!"}}
+]

@@ -1,0 +1,260 @@
+[
+{"id":"a2-02-01","type":"words","goal":"Заказать кофе по своему вкусу",
+ "new":[
+  ["word","un express","эспрессо","Un express, s'il vous plaît.","Эспрессо, пожалуйста.","tasse"],
+  ["word","une noisette","эспрессо с каплей молока","Une noisette, c'est petit et doux.","Нуазет — маленький и мягкий."],
+  ["word","un crème","кофе с молоком или сливками","Le matin, je prends un crème.","Утром я беру крем."],
+  ["word","un allongé","эспрессо, разбавленный водой","Un allongé, avec plus d'eau.","Аллонже — воды побольше."],
+  ["word","un déca","кофе без кофеина","Le soir, un déca.","Вечером — без кофеина."],
+  ["word","corsé","крепкий, насыщенный","Ce café est très corsé.","Этот кофе очень крепкий."],
+  ["word","à part","отдельно","Le lait à part, s'il vous plaît.","Молоко отдельно, пожалуйста.","lait"]
+ ],
+ "tasks":[
+  ["pick","Карим хочет маленький кофе с капелькой молока. Что заказать?",null,["Une noisette, s'il vous plaît.","Un allongé, s'il vous plaît.","Un déca, s'il vous plaît."],"Название — «лесной орех», по цвету напитка."],
+  ["pairs",[["un express","эспрессо"],["un allongé","с добавкой воды"],["un crème","с молоком"],["un déca","без кофеина"],["corsé","крепкий"]]],
+  ["pick","Il est tard et Léa veut dormir cette nuit. Elle commande ___.","Уже поздно, а Леа хочет ночью спать.",["un déca","un express","un café très corsé"],"Без кофеина — décaféiné, коротко déca."],
+  ["listen","Un allongé avec le lait à part.","Что заказывают?",["Кофе с водой, молоко отдельно","Кофе с молоком, без воды","Два кофе и молоко"],"À part — подать отдельно."],
+  ["gap","Je voudrais un {crème}, mais sans {sucre}.","Мне кофе с молоком, но без сахара.",["noisette","sucré"],"Un crème — мужского рода, после sans существительное."],
+  ["img","cafe: table, tasse blanc sur table, sucre droite tasse","Что принесли?",["Une tasse et du sucre à côté","Une tasse et un verre de lait","Un sucrier sans tasse"],"На столе чашка, справа от неё сахар."],
+  ["tf","«Un crème» мужского рода, хотя «la crème» — женского.",true,"Это сокращение от un café crème, а café — мужского рода."],
+  ["build","Ce café est trop corsé pour moi.","Этот кофе для меня слишком крепкий.",["Cette","de"],"Café мужского рода — ce; «для меня» — pour moi."],
+  ["fix","Je prends une allongé.","une","un","Я беру аллонже.","Подразумевается café — мужской род."],
+  ["tr","Эспрессо и стакан воды, пожалуйста.",["Un express et un verre d'eau, s'il vous plaît.","Un expresso et un verre d'eau, s'il vous plaît."],"Verre d'eau — без артикля после de."],
+  ["dict","Une noisette, mais bien chaude.","Нуазет, только погорячее.","Noisette женского рода: chaude с e."]
+ ]},
+{"id":"a2-02-02","type":"grammar","goal":"Выбрать артикль: le, un или du",
+ "new":[
+  ["rule","Le: вообще. Un: порция","После aimer, adorer, détester — le, la, les: речь о напитке вообще. Заказываете чашку — un, une.",[["J'aime le café.","Я люблю кофе."],["Je déteste le lait chaud.","Терпеть не могу горячее молоко."],["Un café, s'il vous plaît.","Один кофе, пожалуйста."],["Une limonade pour moi.","Мне лимонад."]]],
+  ["rule","Du, de la, de l' — сколько-то","Неопределённое количество, «немного»: du (м.), de la (ж.), de l' перед гласной. По-русски артикля не слышно.",[["Je mets du lait.","Я добавляю молоко."],["Il prend de la confiture.","Он берёт варенье."],["Elle boit de l'eau.","Она пьёт воду."]]]
+ ],
+ "tasks":[
+  ["pick","Nina parle de ses goûts : « J'adore ___ chocolat chaud. »","Нина о вкусах: «Обожаю горячий шоколад».",["le","du","de"],"После adorer — напиток вообще: определённый артикль."],
+  ["pick","Поль намазывает хлеб: « Je prends ___ confiture. »","«Я беру варенье».",["de la","du","de"],"Немного варенья, а confiture — женского рода."],
+  ["gap","J'aime {le} thé, mais ce matin je bois {du} café.","Я люблю чай, но сегодня утром пью кофе.",["de","la"],"Вкус — le, выпиваемое количество — du."],
+  ["listen","Vous voulez de l'eau ?","Что предлагают?",["Воды","Молока","Вина"],"De l' — перед гласной, eau звучит как [о]."],
+  ["fix","J'aime du fromage.","du","le","Я люблю сыр.","После aimer артикль не «частичный», а определённый."],
+  ["pairs",[["du sucre","немного сахара"],["le sucre","сахар вообще"],["un sucre","один кусочек сахара"],["des sucres","несколько кусочков"]]],
+  ["build","Dans mon café, je mets du lait froid.","В кофе я добавляю холодное молоко.",["des","de"],"«Сколько-то молока» — du lait."],
+  ["tf","Во фразе « Je voudrais une limonade » слово une означает одну порцию.",true,"Une — одна бутылка или стакан, как в меню."],
+  ["img","cuisine: table, pain sur table, confiture droite pain, beurre gauche pain","Что есть на завтрак?",["du pain, du beurre et de la confiture","du pain, du fromage et de la soupe","une crêpe et du chocolat"],"Считаем то, что видно: хлеб, масло, варенье."],
+  ["tr","Я терпеть не могу молоко, но беру немного сливок.",["Je déteste le lait, mais je prends de la crème."],"Отношение — le lait, порция — de la crème."],
+  ["pick","Camille apporte le plateau : « Un croissant et ___ beurre. »","Официантка: «Круассан и масло».",["du","de","des"],"Масло не считают штуками: «сколько-то», мужской род."],
+  ["dict","Il boit de l'eau, pas de vin.","Он пьёт воду, не вино.","После pas остаётся просто de."]
+ ]},
+{"id":"a2-02-03","type":"grammar","goal":"Сказать, кто что берёт и пьёт",
+ "new":[
+  ["rule","Prendre — брать","Им же говорят о еде и напитках. Во множественном числе d пропадает, а у ils удваивается n.",[["je prends, tu prends, il prend","я беру, ты берёшь, он берёт"],["nous prenons, vous prenez","мы берём, вы берёте"],["ils prennent","они берут"]]],
+  ["rule","Boire — пить","Две основы: boi- и buv-. Buv- живёт только в nous и vous.",[["je bois, tu bois, elle boit","я пью, ты пьёшь, она пьёт"],["nous buvons, vous buvez","мы пьём, вы пьёте"],["elles boivent","они пьют"]]]
+ ],
+ "tasks":[
+  ["conj","prendre","présent",[["je","prends"],["elle","prend"],["nous","prenons"],["vous","prenez"],["ils","prennent"]],"Двойная n только у ils / elles."],
+  ["pick","Odette et son amie ___ toujours un thé à quinze heures.","Одетт с подругой в три всегда пьют чай.",["boivent","buvons","boit"],"Их двое — elles boivent."],
+  ["listen","Ils prennent une carafe d'eau.","Сколько человек берёт воду?",["Несколько","Один","Непонятно: звучит одинаково"],"Prend и prennent различаются на слух: в конце слышно [н]."],
+  ["gap","Nous {buvons} du café et les enfants {prennent} un chocolat.","Мы пьём кофе, а дети берут шоколад.",["boivons","prendent"],"Buv- с nous; prennent с двумя n."],
+  ["fix","Vous boivez du thé ou du café ?","boivez","buvez","Вы пьёте чай или кофе?","С vous основа buv-, не boiv-."],
+  ["pairs",[["tu bois","ты пьёшь"],["il prend","он берёт"],["elles boivent","они пьют"],["nous prenons","мы берём"],["vous buvez","вы пьёте"]]],
+  ["pick","«Я завтракаю в восемь» по-французски часто говорят так:",null,["Je prends le petit déjeuner à huit heures.","Je fais le petit déjeuner par huit heures.","Je bois le petit déjeuner à huit heures."],"Приём пищи с prendre; faire значило бы «готовить»."],
+  ["build","Qu'est-ce que vous prenez, messieurs ?","Что будете, господа?",["prennez","Quoi"],"Qu'est-ce que + обычный порядок слов."],
+  ["tf","В форме « ils boivent » окончание -ent не произносится.",true,"Слышно [буав]: -ent у глаголов молчит."],
+  ["order",["Qu'est-ce que vous prenez ?","Moi, je prends un thé vert.","Et pour les enfants ?","Ils boivent un jus de pomme."],"Вопрос, ответ за себя, потом за детей."],
+  ["tr","Мы берём круассаны, а они пьют только воду.",["Nous prenons des croissants et ils boivent seulement de l'eau.","On prend des croissants et ils ne boivent que de l'eau."],"Prenons и boivent — две разные «капризные» формы."],
+  ["dict","Tu prends quelque chose à boire ?","Выпьешь чего-нибудь?","Quelque chose à boire — «что-нибудь попить»."]
+ ]},
+{"id":"a2-02-04","type":"listen","goal":"Запомнить, кто что заказал",
+ "new":[
+  ["word","d'habitude","обычно","D'habitude, je prends un crème.","Обычно я беру крем."],
+  ["word","comme","как","Comme d'habitude ?","Как обычно?"],
+  ["word","changer","менять, изменять","Aujourd'hui, je change.","Сегодня меняю привычку."],
+  ["word","la même chose","то же самое","La même chose pour moi.","Мне то же самое."]
+ ],
+ "audio":[
+  ["f","Bonjour à tous les quatre ! Comme d'habitude ?","Здравствуйте всем четверым! Как обычно?"],
+  ["m","Moi, oui. Un express bien serré, je répète ce soir avec mon groupe.","Мне — да. Эспрессо покрепче, у меня вечером репетиция с группой."],
+  ["f","Noté, Hugo. Et pour toi, Léa ?","Записала, Юго. А тебе, Леа?"],
+  ["f","D'habitude je prends un crème, mais aujourd'hui je change. Un chocolat chaud, s'il te plaît.","Обычно я беру крем, но сегодня меняю. Горячий шоколад, пожалуйста."],
+  ["f","Très bien. Inès ?","Отлично. Инес?"],
+  ["f","Un allongé, avec un verre d'eau pour mes pinceaux. Non, pour moi !","Аллонже и стакан воды для кистей. То есть для меня!"],
+  ["f","Et vous, Karim ?","А вам, Карим?"],
+  ["m","La même chose que Léa. J'ai une nuit à l'hôpital, il me faut du courage.","То же, что Леа. У меня ночь в больнице, нужно мужество."],
+  ["f","Alors un express, deux chocolats et un allongé. Je reviens !","Значит, эспрессо, два шоколада и аллонже. Сейчас вернусь!"]
+ ],
+ "tasks":[
+  ["@pick","Что происходит?",null,["Официантка принимает заказ у компании","Друзья варят кофе дома","Гости просят счёт"],"Она опрашивает всех по очереди и записывает."],
+  ["@pick","Почему Юго нужен крепкий кофе?",null,["У него репетиция","У него ночная смена","Он рисует до утра"],"Je répète — он репетирует с группой."],
+  ["listen","La même chose pour moi.","Что имеет в виду гость?",["Мне то же самое","Мне что-то другое","Мне как вчера"],"Même — «тот же», chose — «вещь»."],
+  ["@pick","Qu'est-ce que Léa commande aujourd'hui ?","Что Леа берёт сегодня?",["un chocolat chaud","un crème","un express"],"Крем — это d'habitude, а сегодня je change."],
+  ["@tf","Карим заказывает то же, что и Инес.",false,"Он говорит la même chose que Léa."],
+  ["@pick","Combien de chocolats est-ce qu'on apporte ?","Сколько шоколадов принесут?",["deux","un","quatre"],"Леа плюс Карим с «тем же самым»."],
+  ["@order",["Юго подтверждает обычный заказ","Леа решает изменить привычке","Инес просит воды","Карим повторяет чужой выбор"],"Порядок, в котором спрашивают: Юго, Леа, Инес, Карим."],
+  ["pairs",[["d'habitude","обычно"],["changer","менять"],["répéter","репетировать"],["le courage","мужество"],["noté","записано"]]],
+  ["gap","D'{habitude} je bois du thé, mais aujourd'hui je {change}.","Обычно я пью чай, а сегодня изменю привычке.",["comme","changes"],"С je окончание -e, без s."],
+  ["tr","Как обычно, пожалуйста.",["Comme d'habitude, s'il vous plaît.","Comme d'habitude, s'il te plaît."],"Comme — «как», d'habitude — «обычно»."],
+  ["dict","Il me faut un verre d'eau.","Мне нужен стакан воды.","Il me faut — «мне нужно»."]
+ ]},
+{"id":"a2-02-05","type":"words","goal":"Понять цену, заплатить, оставить чаевые",
+ "new":[
+  ["word","l'addition","счёт в кафе","L'addition, s'il vous plaît !","Счёт, пожалуйста!"],
+  ["word","payer","платить","Je paie par carte.","Плачу картой."],
+  ["word","en espèces","наличными","Vous payez en espèces ?","Платите наличными?"],
+  ["word","la monnaie","сдача, мелочь","Voici votre monnaie.","Вот ваша сдача."],
+  ["word","le pourboire","чаевые","Je laisse un petit pourboire.","Оставляю небольшие чаевые."],
+  ["word","compris","включён","Le service est compris.","Обслуживание включено."],
+  ["word","ensemble","вместе","Vous payez ensemble ?","Платите вместе?"],
+  ["word","séparément","по отдельности","Non, séparément.","Нет, по отдельности."]
+ ],
+ "tasks":[
+  ["pick","Вы всё допили и ловите взгляд официанта. Что сказать?",null,["L'addition, s'il vous plaît.","La monnaie est comprise.","Un pourboire, s'il vous plaît."],"Счёт — l'addition, то есть «сложение»."],
+  ["pairs",[["l'addition","счёт"],["la monnaie","сдача"],["le pourboire","чаевые"],["en espèces","наличными"],["séparément","по отдельности"]]],
+  ["listen","Ça fait sept euros cinquante.","Сколько платить?",["7,50 €","17,50 €","7,15 €"],"Sept — семь, cinquante — пятьдесят."],
+  ["tf","Во Франции обслуживание уже входит в цену, и чаевые не обязательны.",true,"Service compris: pourboire — жест по желанию."],
+  ["gap","Vous payez {par} carte ou {en} espèces ?","Картой или наличными?",["avec","à"],"Два устойчивых сочетания: par carte, en espèces."],
+  ["pick","La note est de 4 euros, vous donnez 10 euros. La monnaie, c'est ___.","Счёт 4 евро, вы даёте 10. Сдача —",["six euros","quatre euros","quatorze euros"],"Сдача — разница: dix moins quatre."],
+  ["order",["L'addition, s'il vous plaît.","Vous payez ensemble ?","Non, séparément. Moi, c'est le thé.","Alors, trois euros pour vous."],"Просят счёт, уточняют, потом называют сумму."],
+  ["build","Le service est compris dans le prix.","Обслуживание входит в цену.",["comprise","sur"],"Service мужского рода: compris."],
+  ["fix","Voici la monnaie de ton billet, Louis : deux euro.","euro","euros","Вот сдача с твоей купюры, Луи: два евро.","Во французском у euro есть множественное число."],
+  ["tr","Мы платим вместе, картой.",["Nous payons ensemble, par carte.","On paie ensemble, par carte.","On paye ensemble, par carte.","Nous payons ensemble par carte."],"Ensemble — вместе, par carte — картой."],
+  ["dict","Gardez la monnaie, merci.","Сдачи не надо, спасибо.","Дословно «оставьте мелочь себе»."]
+ ]},
+{"id":"a2-02-06","type":"grammar","goal":"Сказать, чего нет или больше нет",
+ "new":[
+  ["rule","Ne … pas de, ne … plus de","Pas de — «нет», plus de — «больше нет». После отрицания un, une, du, de la, des превращаются в de.",[["Il y a des tartes.","Есть пироги."],["Il n'y a pas de tarte.","Пирога нет."],["Il n'y a plus de tarte.","Пирога больше нет."],["Je n'ai plus d'argent.","У меня больше нет денег."]]],
+  ["rule","Encore и не plus","На вопрос с encore («ещё?») отрицают словом plus.",[["Il y a encore du pain ?","Хлеб ещё есть?"],["Non, il n'y en a plus.","Нет, больше нет."],["Si, encore un peu.","Есть, ещё немножко."]]]
+ ],
+ "tasks":[
+  ["pick","Четыре часа, корзина пуста. Поль вздыхает: « Il n'y a ___ croissants. »","«Круассанов больше нет».",["plus de","plus des","pas les"],"«Больше нет» — plus, а des после отрицания становится de."],
+  ["gap","Je ne bois {plus} de café après midi, et je ne prends jamais {de} sucre.","После полудня я больше не пью кофе и никогда не кладу сахар.",["du","des"],"Ne … plus — «больше не»; после jamais тоже de."],
+  ["listen","Nous n'avons plus de lait.","Что сообщает официантка?",["Молоко кончилось","Молоко ещё есть","Молоко прокисло"],"Plus de — «больше нет»."],
+  ["fix","Désolée, il n'y a pas du chocolat.","du","de","Извините, шоколада нет.","После отрицания du превращается в de."],
+  ["tf","Во фразе « Il n'y a plus d'eau » форма d' стоит из-за гласной.",true,"De перед eau теряет гласную: d'eau."],
+  ["pairs",[["encore","ещё"],["ne … plus","больше не"],["ne … jamais","никогда не"],["ne … rien","ничего не"],["ne … pas","не"]]],
+  ["pick","— Il y a encore de la soupe ? — Non, ___.","— Суп ещё остался? — Нет, уже нет.",["il n'y en a plus","il y en a encore","il n'y a plus la soupe"],"En заменяет de la soupe, plus — «уже нет»."],
+  ["build","Je n'ai plus de monnaie.","У меня больше нет мелочи.",["la","pas"],"Ne … plus + de + существительное."],
+  ["tr","Пирога больше нет, но есть блинчики.",["Il n'y a plus de tarte, mais il y a des crêpes."],"Отрицание — de, утверждение — снова des."],
+  ["img","boulangerie: table, baguette sur table, homme triste","Что говорит покупатель?",["Il n'y a plus de croissants !","Il y a trop de gâteaux !","Il n'y a plus de pain !"],"Багет на столе есть — значит, хлеб не кончился."],
+  ["dict","Elle ne mange rien le matin.","Утром она ничего не ест.","Rien заменяет pas."]
+ ]},
+{"id":"a2-02-07","type":"video","goal":"Понять, чего на самом деле хочет гость",
+ "new":[
+  ["word","la mousse","пенка","J'adore la mousse.","Обожаю пенку."],
+  ["word","la cannelle","корица","Un peu de cannelle ?","Немного корицы?"],
+  ["word","s'il te plaît","пожалуйста (на «ты»)","Attends, s'il te plaît.","Подожди, пожалуйста."],
+  ["word","exactement","именно, точно","C'est exactement ça.","Именно так."]
+ ],
+ "scene":{"bg":"cafe","cast":["hugo","camille"],"lines":[
+  ["camille","Salut Hugo ! Qu'est-ce que tu prends ?","Привет, Юго! Что будешь?","joie"],
+  ["hugo","Un café. Mais sans caféine, je veux dormir cette nuit.","Кофе. Но без кофеина, ночью хочу спать.","calme","entre"],
+  ["camille","Un déca, alors.","Значит, декаф.","calme"],
+  ["hugo","Oui, mais sans le goût du café. Je n'aime pas ça.","Да, но без кофейного вкуса. Не люблю его.","pense"],
+  ["camille","Tu n'aimes pas le café ?","Ты не любишь кофе?","surprise"],
+  ["hugo","Pas du tout. Avec beaucoup de lait, de la mousse et de la cannelle.","Совсем. С большим количеством молока, пенкой и корицей.","joie"],
+  ["camille","Donc : un café sans caféine et sans café, avec du lait.","Итак: кофе без кофеина и без кофе, с молоком.","pense"],
+  ["hugo","Exactement ! Et un peu de chocolat, s'il te plaît.","Именно! И немного шоколада, пожалуйста.","joie"],
+  ["camille","Hugo, ça s'appelle un chocolat chaud.","Юго, это называется горячий шоколад.","calme"],
+  ["hugo","Chut ! Mon groupe est à la table là-bas.","Тсс! Моя группа вон за тем столиком.","surprise"],
+  ["camille","Et un rockeur ne boit pas de chocolat ?","А рокеры шоколад не пьют?","pense"],
+  ["hugo","Jamais en public.","На людях — никогда.","triste"],
+  ["camille","Alors voilà ton « café », monsieur le rockeur.","Тогда вот твой «кофе», господин рокер.","joie","+tasse"]
+ ]},
+ "tasks":[
+  ["@pick","Чего на самом деле хочет Юго?",null,["Горячего шоколада","Крепкого эспрессо","Стакана холодного молока"],"Молоко, пенка, шоколад и ни капли кофе."],
+  ["@pick","Почему он не говорит это прямо?",null,["Стесняется перед своей группой","Не знает, сколько это стоит","Боится, что шоколад кончился"],"За соседним столом — его музыканты."],
+  ["@tf","Юго любит вкус кофе.",false,"Он говорит: Je n'aime pas ça."],
+  ["@pick","Pourquoi Hugo veut un café sans caféine ?","Зачем ему кофе без кофеина?",["pour dormir la nuit","pour chanter mieux","pour payer moins"],"Он сам объясняет: хочет спать ночью."],
+  ["@order",["Юго просит кофе без кофеина","Выясняется, что вкус кофе ему не нравится","Камиль называет напиток своим именем","Камиль приносит чашку"],"От заказа к разоблачению и к чашке."],
+  ["listen","Attends, s'il te plaît.","Как обращаются к собеседнику?",["на «ты»","на «вы»","ко многим сразу"],"S'il te plaît — вариант для tu."],
+  ["pairs",[["la mousse","пенка"],["la cannelle","корица"],["le goût","вкус"],["exactement","именно"]]],
+  ["gap","Avec beaucoup {de} lait et {de} la cannelle.","С большим количеством молока и с корицей.",["du","des"],"После beaucoup — de; de la cannelle — «немного корицы»."],
+  ["fix","Tu aime vraiment le café ?","aime","aimes","Ты правда любишь кофе?","С tu на конце s."],
+  ["tr","Это называется кофе с молоком.",["Ça s'appelle un café au lait."],"Ça s'appelle — «это называется»."],
+  ["dict","Je veux un peu de mousse.","Я хочу немного пенки.","Veux: x не читается."]
+ ]},
+{"id":"a2-02-08","type":"read","goal":"Узнать, как устроено парижское кафе",
+ "new":[
+  ["word","le comptoir","барная стойка","Il boit son café au comptoir.","Он пьёт кофе у стойки."],
+  ["word","la salle","зал","La salle est calme.","В зале спокойно."],
+  ["word","debout","стоя","Ils boivent debout.","Они пьют стоя."],
+  ["word","la carafe","графин","Une carafe d'eau, s'il vous plaît.","Графин воды, пожалуйста.","verre"],
+  ["word","gratuit","бесплатный","L'eau du robinet est gratuite.","Водопроводная вода бесплатна."]
+ ],
+ "text":{"title":"Petit guide du café parisien","lines":[
+  ["Dans un café parisien, on choisit d'abord sa place, et le prix change souvent avec elle.","В парижском кафе сначала выбирают место, и цена часто меняется вместе с ним."],
+  ["Au comptoir, on boit debout et on parle avec le serveur.","У стойки пьют стоя и болтают с официантом."],
+  ["C'est rapide et, en général, c'est le moins cher.","Это быстро и, как правило, дешевле всего."],
+  ["Beaucoup de Parisiens y prennent un express avant le travail.","Многие парижане берут там эспрессо перед работой."],
+  ["Dans la salle, on est assis au calme : on peut lire, dessiner ou travailler un peu.","В зале сидят в тишине: можно почитать, порисовать или немного поработать."],
+  ["En terrasse, le même café coûte souvent plus cher.","На террасе тот же кофе часто стоит дороже."],
+  ["Mais on regarde la rue, les vélos, les chiens et les chapeaux.","Зато смотришь на улицу, велосипеды, собак и шляпы."],
+  ["Les prix sont affichés : avant de choisir, lisez la carte près de l'entrée.","Цены вывешены: прежде чем выбрать, прочитайте меню у входа."],
+  ["Avec un repas, vous pouvez demander une carafe d'eau : elle est gratuite.","К еде можно попросить графин воды: он бесплатный."],
+  ["Enfin, le serveur apporte l'addition seulement quand vous la demandez.","И наконец, официант обычно приносит счёт, когда вы его просите."]
+ ],"gl":{"d'abord":"сначала","au calme":"в тишине","coûte":"стоит","affichés":"вывешены","l'entrée":"вход","enfin":"наконец"}},
+ "tasks":[
+  ["@pick","Зачем написан этот текст?",null,["Объяснить, как выбрать место в кафе","Научить варить кофе","Рекламировать одну террасу"],"Сравниваются стойка, зал и терраса."],
+  ["@pick","Где кофе обычно дешевле всего?",null,["У стойки","В зале","На террасе"],"Про comptoir сказано: дешевле всего (le moins cher)."],
+  ["@tf","У стойки обычно пьют стоя.",true,"On boit debout — пьют стоя."],
+  ["@pick","Qu'est-ce qu'on peut faire dans la salle ?","Что можно делать в зале?",["lire et dessiner","chanter au karaoké","jouer au ballon"],"В тексте: lire, dessiner ou travailler."],
+  ["@tf","Графин воды к еде стоит как лимонад.",false,"Elle est gratuite — вода бесплатная."],
+  ["@pick","Где прочитать цены до того, как сесть?",null,["В меню у входа","В счёте","На графине"],"Ищите carte près de l'entrée — меню у входа."],
+  ["pairs",[["debout","стоя"],["assis","сидя"],["gratuit","бесплатный"],["cher","дорогой"],["rapide","быстрый"]]],
+  ["gap","En {terrasse}, le café coûte plus {cher}.","На террасе кофе стоит дороже.",["comptoir","chère"],"En terrasse — «на террасе»; café мужского рода."],
+  ["fix","La carafe d'eau est gratuit.","gratuit","gratuite","Графин воды бесплатный.","Carafe женского рода: gratuite."],
+  ["build","Au comptoir, on boit debout.","У стойки пьют стоя.",["à","le"],"Предлог à с артиклем le даёт au."],
+  ["tr","Можно нам графин воды?",["Une carafe d'eau, s'il vous plaît.","On peut avoir une carafe d'eau ?","Est-ce qu'on peut avoir une carafe d'eau ?"],"Carafe d'eau — после de без артикля."]
+ ]},
+{"id":"a2-02-09","type":"listen","goal":"Понять, как бронируют столик",
+ "new":[
+  ["word","réserver","бронировать","Je voudrais réserver une table.","Хочу забронировать столик.","table"],
+  ["word","complet","мест нет","Le samedi, c'est complet.","По субботам мест нет."],
+  ["word","une personne","человек","Une table pour deux personnes.","Столик на двоих."],
+  ["word","à quel nom","на чьё имя","C'est à quel nom ?","На чьё имя записать?"],
+  ["word","accepter","принимать, разрешать","Vous acceptez les chiens ?","С собаками можно?","chien"]
+ ],
+ "audio":[
+  ["f","Café Colette, bonjour !","Кафе «Колетт», здравствуйте!"],
+  ["m","Bonjour ! Je voudrais réserver une table pour vendredi soir.","Здравствуйте! Хочу забронировать столик на вечер пятницы."],
+  ["f","Oui. Pour combien de personnes ?","Да. На сколько человек?"],
+  ["m","Nous sommes sept. Sept personnes et un chien.","Нас семеро. Семь человек и собака."],
+  ["f","Un chien ? Il est grand ?","Собака? Большая?"],
+  ["m","Non, tout petit. Il dort dans mon sac.","Нет, крошечная. Спит у меня в сумке."],
+  ["f","Le problème, ce n'est pas la taille. La patronne est un chat.","Дело не в размере. Хозяйка у нас кошка."],
+  ["m","Ah… Alors, en terrasse ?","А… Тогда на террасе?"],
+  ["f","D'accord, en terrasse, à vingt heures. C'est à quel nom ?","Хорошо, на террасе, в восемь вечера. На чьё имя?"],
+  ["m","Au nom de Paul. Paul, le boulanger.","На имя Поля. Поля-пекаря."],
+  ["f","Parfait, Paul. C'est noté : vendredi, sept personnes, un chien. À vendredi !","Отлично, Поль. Записала: пятница, семь человек, собака. До пятницы!"]
+ ],
+ "tasks":[
+  ["@pick","Зачем звонит мужчина?",null,["Забронировать столик","Заказать доставку","Найти пропавшую собаку"],"Первые его слова: je voudrais réserver."],
+  ["@pick","Что смущает девушку?",null,["Собака и хозяйка-кошка","Слишком поздний час","Незнакомое имя"],"Дело, говорит она, не в размере собаки."],
+  ["@tf","Собака большая и сидит на полу.",false,"Она крошечная и спит в сумке."],
+  ["@pick","Pour combien de personnes est la table ?","На сколько человек стол?",["sept","six","seize"],"Nous sommes sept; собака в счёт не идёт."],
+  ["pairs",[["réserver","бронировать"],["complet","мест нет"],["vendredi","пятница"],["la taille","размер"]]],
+  ["@pick","Где и когда они будут сидеть?",null,["На террасе в 20:00","В зале в 19:00","У стойки в 20:00"],"Слушайте: en terrasse, à vingt heures."],
+  ["@order",["Мужчина называет день","Он говорит, сколько их будет","Обсуждают собаку","Девушка спрашивает имя"],"День, число гостей, собака, имя."],
+  ["listen","Désolée, samedi, c'est complet.","Что отвечают по телефону?",["В субботу мест нет","В субботу закрыто","В субботу всё свободно"],"Complet — «всё занято»."],
+  ["listen","Vous êtes combien ?","О чём спрашивают?",["Сколько вас человек","Сколько это стоит","Как вас зовут"],"Combien — «сколько», vous êtes — «вас есть»."],
+  ["gap","C'est à quel {nom} ? Au {nom} de Paul.","На чьё имя? На имя Поля.",["prénom","numéro"],"Бронь записывают au nom de…"],
+  ["build","Vous acceptez les petits chiens en terrasse ?","На террасу с маленькими собаками можно?",["petites","à"],"Chien мужского рода; «на террасе» — en terrasse."],
+  ["tr","Я хочу забронировать столик на двоих.",["Je voudrais réserver une table pour deux personnes.","Je voudrais réserver une table pour deux."],"Je voudrais + начальная форма."]
+ ]},
+{"id":"a2-02-10","type":"write","goal":"Позвать друга в любимое кафе",
+ "new":[
+  ["word","rendez-vous","встреча, «встречаемся»","Rendez-vous à dix-huit heures.","Встречаемся в восемнадцать."],
+  ["word","j'invite","я угощаю","Viens, c'est moi qui invite.","Приходи, я угощаю."],
+  ["word","au coin de","на углу","Le café est au coin de la rue.","Кафе на углу улицы."],
+  ["word","ça te dit ?","хочешь? как тебе идея?","Un chocolat, ça te dit ?","Как насчёт шоколада?"]
+ ],
+ "tasks":[
+  ["pick","Как позвать друга на кофе легко и по-дружески?",null,["Un café samedi, ça te dit ?","Voulez-vous réserver, monsieur ?","L'addition samedi, ça va ?"],"Ça te dit ? — «как тебе идея?»."],
+  ["pairs",[["rendez-vous","встречаемся"],["au coin de","на углу"],["j'invite","я угощаю"],["samedi","суббота"],["à bientôt","до скорого"]]],
+  ["build","Rendez-vous à seize heures, ça te dit ?","Встречаемся в 16:00, как тебе идея?",["au","es"],"Час вводит à; ça te dit ? — «как тебе идея?»."],
+  ["gap","Le café est {au} coin {de} la rue de Birague.","Кафе на углу улицы Бираг.",["à","du"],"Выражение au coin de: дальше la rue."],
+  ["fix","Viens, c'est moi que invite.","que","qui","Приходи, это я угощаю.","Перед глаголом, когда это подлежащее, — qui."],
+  ["listen","Il y a une tarte aux fraises incroyable.","Что хвалят?",["Клубничный пирог","Яблочный сок","Малиновое мороженое"],"Aux fraises — «с клубникой»."],
+  ["pick","Ami : « C'est où ? » Что ответить?",null,["Au coin de la rue.","À dix-huit heures.","C'est moi qui invite."],"Où — «где»: отвечаем местом, а не временем."],
+  ["tr","Ты свободна в воскресенье?",["Tu es libre dimanche ?","Est-ce que tu es libre dimanche ?"],"«В воскресенье» — просто dimanche."],
+  ["dict","On se retrouve en terrasse ?","Встретимся на террасе?","On se retrouve — «встретимся»."],
+  ["tf","« J'invite » в приглашении значит, что платит тот, кто зовёт.",true,"Inviter — пригласить и угостить."],
+  ["tr","Я знаю маленькое кафе на углу улицы.",["Je connais un petit café au coin de la rue.","Je connais un petit café à l'angle de la rue.","Je connais un petit bistrot au coin de la rue."],"Знать место — connaître; «на углу» — au coin de."]
+ ],
+ "compose":{"kind":"message","task":"Позовите друга или подругу в ваше любимое кафе: когда, где оно, что там вкусного и кто платит.","min":35,"max":70,"check":[["Приветствие",["salut","coucou","bonjour","cher","chère"]],["Когда",["lundi","mardi","mercredi","jeudi","vendredi","samedi","dimanche","demain","ce soir","heures"]],["Где",["au coin","près","rue","place","à côté","terrasse"]],["Что там есть",["café","chocolat","thé","tarte","crêpe","croissant","gâteau"]],["Приглашение",["viens","tu viens","ça te dit","j'invite","rendez-vous","tu es libre"]]],"self":["Друг понимает, где и во сколько встречаться?","Du, de la или un — там, где речь о порции?","Везде ли tu и формы на «ты»?"],"model":"Coucou Sacha ! Tu es libre samedi après-midi ? Je connais un petit café au coin de la rue de Birague. Il y a un chocolat chaud incroyable et de la tarte aux pommes. En terrasse, on regarde les passants. Rendez-vous à seize heures ? C'est moi qui invite !","modelRu":"Привет, Саша! Ты свободен в субботу днём? Я знаю маленькое кафе на углу улицы Бираг. Там невероятный горячий шоколад и яблочный пирог. На террасе разглядываем прохожих. Встречаемся в четыре? Я угощаю!"}}
+]

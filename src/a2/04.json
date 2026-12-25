@@ -1,0 +1,262 @@
+[
+{"id":"a2-n5","type":"words","goal":"Заселиться в отель без приключений",
+ "new":[
+  ["word","la réservation","бронирование","J'ai une réservation au nom de Sokolova.","У меня бронь на фамилию Соколова."],
+  ["word","la nuit","ночь","C'est pour trois nuits.","Это на три ночи.","lune"],
+  ["word","la réception","стойка регистрации","La réception est ouverte la nuit.","Стойка работает и ночью."],
+  ["word","la clé","ключ","Voici la clé de votre chambre.","Вот ключ от вашего номера.","cle"],
+  ["word","l'ascenseur","лифт","L'ascenseur est tout petit.","Лифт совсем крошечный."],
+  ["word","la douche","душ","La douche est dans la chambre.","Душ в номере."],
+  ["word","sur cour","окнами во двор","Une chambre sur cour est calme.","Номер во двор — тихий.","fenetre"],
+  ["word","la valise","чемодан","Ma valise est très lourde.","Мой чемодан очень тяжёлый.","valise"]
+ ],
+ "tasks":[
+  ["pick","Вы вошли в отель с бронью. С чего начать?",null,["Bonsoir, j'ai une réservation.","Bonsoir, j'ai une addition.","Bonsoir, je cherche le quai."],"Бронь — réservation."],
+  ["pairs",[["la clé","ключ"],["l'ascenseur","лифт"],["la douche","душ"],["la valise","чемодан"],["la réception","стойка регистрации"]]],
+  ["img","chambre: lit, valise sur lit, fenetre droite lit","Что в номере?",["La valise est sur le lit.","La valise est sous le lit.","Il n'y a pas de lit."],"Sur — на, sous — под."],
+  ["listen","Votre chambre donne sur la cour.","Что сказали о номере?",["Окна выходят во двор","Вход со двора","Двор закрыт"],"Donner sur — «выходить окнами на»."],
+  ["gap","J'ai une réservation {pour} deux {nuits}.","У меня бронь на две ночи.",["à","jours"],"Pour — «на какой срок», ночи считают nuits."],
+  ["pick","Вы плохо спите от шума. Какой номер просить?",null,["une chambre sur cour","une chambre sur rue","une chambre sans lit"],"Во дворе тише, чем на улице."],
+  ["build","Est-ce que le petit déjeuner est compris ?","Завтрак включён?",["comprise","a"],"Déjeuner мужского рода: compris."],
+  ["fix","Attention, le clé de la chambre est sur la table.","le","la","Осторожно, ключ от номера на столе.","Clé женского рода, хотя «ключ» — мужского."],
+  ["tr","Лифт не работает, а чемодан тяжёлый.",["L'ascenseur ne marche pas et la valise est lourde.","L'ascenseur ne marche pas et ma valise est lourde."],"«Не работает» — ne marche pas."],
+  ["tf","La réception — это гостиничный номер.",false,"Это стойка, где вас встречают; номер — la chambre."],
+  ["dict","Vous avez une chambre libre ?","У вас есть свободный номер?","Libre — «свободный»."]
+ ]},
+{"id":"a2-04-02","type":"grammar","goal":"Вежливо попросить о чём угодно",
+ "new":[
+  ["rule","Je voudrais, j'aimerais","«Я бы хотел(а)»: мягче, чем je veux. Дальше — вещь или глагол в начальной форме.",[["Je voudrais une serviette.","Мне бы полотенце."],["J'aimerais changer de chambre.","Хотелось бы сменить номер."],["Je voudrais payer demain.","Я бы хотел(а) заплатить завтра."]]],
+  ["rule","Vous pourriez… ?","«Не могли бы вы…» — просьба в виде вопроса. Глагол после pourriez — в начальной форме.",[["Vous pourriez m'aider ?","Не могли бы вы мне помочь?"],["Pourriez-vous répéter ?","Не повторите ли?"],["Tu pourrais venir ?","Ты бы мог(ла) прийти?"]]]
+ ],
+ "tasks":[
+  ["pick","Нужна вторая подушка. Как попросить у администратора вежливее всего?",null,["Je voudrais un autre oreiller, s'il vous plaît.","Je veux un autre oreiller, vite.","Donne un autre oreiller."],"Je voudrais звучит мягко, je veux — как требование."],
+  ["gap","{Pourriez}-vous {répéter}, s'il vous plaît ?","Не могли бы вы повторить?",["pouvez-nous","répétez"],"После pourriez — инфинитив."],
+  ["listen","J'aimerais dîner dans ma chambre.","Чего хочет гость?",["Поужинать в номере","Позавтракать в зале","Сменить номер"],"Dîner — ужинать."],
+  ["pairs",[["une serviette","полотенце"],["un oreiller","подушка"],["une couverture","одеяло"],["le savon","мыло"],["le chauffage","отопление"]]],
+  ["conj","pouvoir","conditionnel (вежливая форма)",[["je","pourrais"],["tu","pourrais"],["il / elle","pourrait"],["vous","pourriez"]],"Основа pourr- с двумя r."],
+  ["fix","Vous pourriez m'aidez avec ma valise ?","m'aidez","m'aider","Не могли бы вы помочь мне с чемоданом?","Второй глагол — в начальной форме."],
+  ["build","Je voudrais une chambre avec une baignoire.","Мне бы номер с ванной.",["veut","un"],"Chambre и baignoire женского рода."],
+  ["tf","«Je voudrais de dormir» — правильная фраза.",false,"После je voudrais инфинитив идёт без de."],
+  ["pick","Ami, un peu timide : « Tu ___ m'aider ce soir ? »","«Ты бы не помог мне вечером?»",["pourrais","pourriez","pourrait"],"С tu окончание -ais."],
+  ["tr","Не могли бы вы вызвать такси?",["Pourriez-vous appeler un taxi ?","Vous pourriez appeler un taxi ?","Est-ce que vous pourriez appeler un taxi ?"],"Appeler — звать, вызывать."],
+  ["dict","Je voudrais me reposer un peu.","Мне бы немного отдохнуть.","Me reposer — отдохнуть (о себе)."]
+ ]},
+{"id":"a2-04-03","type":"listen","goal":"Понять разговор у стойки отеля",
+ "new":[
+  ["word","porter bonheur","приносить удачу","Ce chiffre porte bonheur.","Эта цифра приносит удачу."],
+  ["word","porter malheur","приносить несчастье","Certains pensent que ça porte malheur.","Некоторые думают, что это к беде."],
+  ["word","bruyant","шумный","La rue est bruyante.","Улица шумная."],
+  ["word","prévenir","предупреждать","Je vous préviens : il y a des escaliers.","Предупреждаю: там лестницы."]
+ ],
+ "audio":[
+  ["m","Bonsoir, madame. Bienvenue à l'hôtel.","Добрый вечер, мадам. Добро пожаловать в отель."],
+  ["f","Bonsoir. J'ai une réservation au nom de Nina Roux, pour deux nuits.","Добрый вечер. У меня бронь на имя Нины Ру, на две ночи."],
+  ["m","Parfait. Vous avez la chambre treize, au quatrième étage.","Отлично. Ваш номер тринадцать, на четвёртом этаже."],
+  ["f","La treize ? Vous êtes sûr ?","Тринадцатый? Вы уверены?"],
+  ["m","Ne vous inquiétez pas. Chez nous, le treize porte bonheur.","Не волнуйтесь. У нас тринадцать приносит удачу."],
+  ["f","Et la chambre douze ? Elle est libre ?","А двенадцатый? Он свободен?"],
+  ["m","Oui, mais elle est sur rue. C'est très bruyant.","Да, но окнами на улицу. Там очень шумно."],
+  ["f","J'enregistre un podcast, il me faut du silence.","Я записываю подкаст, мне нужна тишина."],
+  ["m","Alors la treize. Elle est sur cour, avec une grande fenêtre.","Тогда тринадцатый. Он во двор, с большим окном."],
+  ["f","D'accord. L'ascenseur est où ?","Ладно. Где лифт?"],
+  ["m","Ah… Je vous préviens : nous n'avons pas d'ascenseur.","А… Предупреждаю: лифта у нас нет."],
+  ["f","Voilà le malheur !","Вот оно, несчастье!"]
+ ],
+ "tasks":[
+  ["@pick","Где находятся собеседники?",null,["У стойки отеля","В студии подкаста","В кафе на террасе"],"Бронь, номер комнаты, этаж."],
+  ["@pick","Что не нравится Нине сначала?",null,["Номер комнаты","Цена за ночь","Имя в брони"],"Она переспрашивает: «Тринадцатый?»."],
+  ["@tf","Номер двенадцать занят.",false,"Он свободен, но окнами на улицу."],
+  ["@pick","Pourquoi Nina prend-elle finalement la treize ?","Почему она всё-таки берёт тринадцатый?",["Elle a besoin de silence.","Elle adore la rue.","La douze n'est pas libre."],"Двенадцатый свободен, но там шумно."],
+  ["pairs",[["bruyant","шумный"],["le silence","тишина"],["porter bonheur","приносить удачу"],["prévenir","предупреждать"],["inquiet","встревоженный"]]],
+  ["@pick","Какое «несчастье» в конце?",null,["В отеле нет лифта","В номере нет окна","Бронь потерялась"],"Четвёртый этаж пешком."],
+  ["listen","La chambre est au quatrième étage.","На каком этаже номер?",["На четвёртом (французском)","На сороковом","На четырнадцатом"],"Quatrième — от quatre."],
+  ["@order",["Гостья называет фамилию","Она сомневается из-за номера","Обсуждают соседний номер","Выясняется, что лифта нет"],"Бронь, тринадцать, двенадцать, лифт."],
+  ["gap","Ne vous inquiétez {pas} : la chambre est {sur} cour.","Не волнуйтесь: номер во двор.",["de","sous"],"Sur cour — окнами во двор."],
+  ["build","Il me faut du silence pour travailler.","Мне нужна тишина для работы.",["de","à"],"После il me faut — du: «сколько-то» тишины."],
+  ["tr","Где здесь лифт?",["Où est l'ascenseur ?","L'ascenseur est où ?","Où se trouve l'ascenseur ?"],"Ascenseur начинается с гласной: l'."]
+ ]},
+{"id":"a2-04-04","type":"words","goal":"Назвать этаж, номер и время",
+ "new":[
+  ["word","le rez-de-chaussée","первый (наземный) этаж","La réception est au rez-de-chaussée.","Стойка на первом этаже."],
+  ["word","le premier étage","второй этаж по-русски","La salle à manger est au premier étage.","Столовая на втором этаже."],
+  ["word","le sous-sol","подвальный этаж","La cave est au sous-sol.","Погреб в подвале."],
+  ["word","l'escalier","лестница","Prenez l'escalier à droite.","Поднимайтесь по лестнице справа."],
+  ["word","midi","полдень","La chambre est libre à midi.","Номер освобождается в полдень.","horloge"],
+  ["word","minuit","полночь","La porte ferme à minuit.","Дверь закрывают в полночь."],
+  ["word","et demie","с половиной","Il est sept heures et demie.","Половина восьмого."],
+  ["word","moins le quart","без четверти","Il est neuf heures moins le quart.","Без четверти девять."]
+ ],
+ "tasks":[
+  ["pick","Русский «третий этаж» по-французски —",null,["le deuxième étage","le troisième étage","le quatrième étage"],"Наземный этаж — rez-de-chaussée, счёт идёт выше него."],
+  ["pairs",[["au rez-de-chaussée","на первом этаже"],["au premier étage","на втором этаже"],["au sous-sol","в подвале"],["au dernier étage","на последнем этаже"],["dans l'escalier","на лестнице"]]],
+  ["listen","Le petit déjeuner finit à dix heures et demie.","До какого часа завтрак?",["10:30","9:30","10:15"],"Et demie — плюс полчаса."],
+  ["pick","Il est 8 h 45. On dit :","Сейчас 8:45.",["neuf heures moins le quart","huit heures et quart","neuf heures et quart"],"Без четверти девять — считаем назад от девяти."],
+  ["gap","La chambre vingt-deux est au {deuxième} étage, la piscine au {sous-sol}.","Номер 22 на третьем этаже, бассейн в подвале.",["deux","rez-de-chaussée"],"«По-русски на третьем» — au deuxième étage."],
+  ["tf","«Midi et demi» — это половина первого дня.",true,"Полдень плюс полчаса: 12:30. После midi пишут demi без e."],
+  ["build","La salle de bains est au bout du couloir.","Ванная в конце коридора.",["à","le"],"Au bout du — в конце чего-то мужского рода."],
+  ["fix","Mon chambre est au dernier étage.","Mon","Ma","Мой номер на последнем этаже.","Chambre женского рода."],
+  ["order",["sept heures moins le quart","sept heures","sept heures et quart","sept heures et demie"],"Сначала без четверти семь, потом ровно, четверть и половина."],
+  ["tr","Который час? Уже полночь.",["Quelle heure est-il ? Il est déjà minuit.","Il est quelle heure ? Il est déjà minuit."],"Minuit — без слова heures."],
+  ["dict","Vous êtes au troisième, porte gauche.","Вам на четвёртый этаж, дверь слева.","Au troisième — слово étage часто опускают."]
+ ]},
+{"id":"a2-04-05","type":"grammar","goal":"Рассказать о своём утре",
+ "new":[
+  ["rule","Возвратные глаголы","Перед глаголом стоит своё местоимение: me, te, se, nous, vous, se. Перед гласной — m', t', s'.",[["je me réveille","я просыпаюсь"],["tu te lèves","ты встаёшь"],["elle s'habille","она одевается"],["nous nous lavons","мы умываемся"],["vous vous couchez","вы ложитесь"],["ils se reposent","они отдыхают"]]],
+  ["rule","Отрицание и инфинитив","Ne встаёт перед местоимением. В инфинитиве местоимение меняется вместе с лицом.",[["Je ne me lève pas tôt.","Я не встаю рано."],["Je vais me coucher.","Пойду лягу."],["Tu dois te réveiller.","Тебе пора проснуться."]]]
+ ],
+ "tasks":[
+  ["conj","se réveiller","présent",[["je","me réveille"],["tu","te réveilles"],["il / elle","se réveille"],["nous","nous réveillons"],["vous","vous réveillez"]],"Местоимение согласуется с лицом."],
+  ["pairs",[["se lever","вставать"],["se laver","мыться"],["s'habiller","одеваться"],["se coucher","ложиться"],["se dépêcher","торопиться"]]],
+  ["pick","Hugo n'a pas de réveil : il ___ à midi.","У Юго нет будильника: он просыпается в полдень.",["se réveille","me réveille","réveille"],"Он сам — se; без se значило бы «будит кого-то»."],
+  ["gap","Je {me} lève à sept heures, puis mes parents {se} lèvent.","Я встаю в семь, потом встают родители.",["te","nous"],"Я — me, они — se."],
+  ["fix","Je dois se coucher tôt ce soir.","se","me","Сегодня мне надо лечь пораньше.","В инфинитиве местоимение всё равно «моё»."],
+  ["listen","Elle ne se maquille jamais le matin.","Что она делает по утрам?",["Не красится","Не умывается","Не встаёт"],"Se maquiller — краситься, jamais — никогда."],
+  ["order",["Le réveil sonne.","Je me lève.","Je me douche.","Je m'habille.","Je sors de la chambre."],"Будильник, подъём, душ, одежда, выход."],
+  ["build","Vous vous levez très tôt.","Вы встаёте очень рано.",["se","lever"],"С vous местоимение тоже vous — поэтому дважды."],
+  ["tf","Во фразе « Nous nous promenons » второе nous лишнее.",false,"Первое — подлежащее, второе — возвратное местоимение."],
+  ["tr","Я не тороплюсь, у меня отпуск.",["Je ne me dépêche pas, je suis en vacances."],"Ne … pas обнимает me dépêche."],
+  ["dict","Tu te couches trop tard.","Ты ложишься слишком поздно.","Tard — d не читается."]
+ ]},
+{"id":"a2-n1","type":"grammar","goal":"Рассказать о прошлом с глаголом avoir",
+ "new":[
+  ["rule","Passé composé","Законченное действие в прошлом: avoir в настоящем + причастие. -er → é, -ir → i.",[["j'ai mangé","я поел(а)"],["tu as fini","ты закончил(а)"],["elle a vu","она увидела"],["nous avons pris","мы взяли"],["ils ont fait","они сделали"]]],
+  ["rule","Где стоит отрицание","Ne … pas обнимает avoir, причастие идёт после. Наречия bien, mal, beaucoup — тоже перед причастием.",[["Je n'ai pas dormi.","Я не спал(а)."],["Vous avez bien dormi ?","Вы хорошо спали?"],["Il a beaucoup ronflé.","Он много храпел."]]],
+  ["word","bu","выпил, выпила","J'ai bu trois cafés.","Я выпил(а) три кофе."]
+ ],
+ "tasks":[
+  ["pick","Утром хозяйка отеля спрашивает : « Vous ___ bien dormi ? »","«Вы хорошо спали?»",["avez","êtes","allez"],"Прошедшее от dormir строится с avoir."],
+  ["conj","manger","passé composé",[["j'","ai mangé"],["tu","as mangé"],["il / elle","a mangé"],["nous","avons mangé"],["ils / elles","ont mangé"]],"Меняется только avoir, mangé — нет."],
+  ["pairs",[["finir","fini"],["voir","vu"],["prendre","pris"],["faire","fait"],["boire","bu"],["dormir","dormi"]]],
+  ["gap","Hier soir, nous {avons} {pris} une soupe à l'hôtel.","Вчера вечером мы поели в отеле суп.",["sommes","prendre"],"Avoir + причастие pris."],
+  ["fix","Je n'ai pas fermer l'œil de la nuit.","fermer","fermé","Я не сомкнул(а) глаз всю ночь.","После avoir — причастие на -é, а не инфинитив."],
+  ["listen","J'ai mal dormi.","Что говорят?",["Спалось плохо","Спалось хорошо","Хочется спать пораньше"],"Mal — плохо, j'ai dormi — уже было."],
+  ["build","Elle n'a pas entendu le réveil.","Она не услышала будильник.",["est","de"],"N'a pas обнимает avoir, дальше причастие."],
+  ["tf","«Tu as finis» пишется с s, потому что подлежащее tu.",false,"Причастие после avoir за лицом не меняется: tu as fini."],
+  ["pick","Где прошедшее время?",null,["J'ai fait un beau rêve.","Je fais un beau rêve.","Je vais faire un beau rêve."],"Есть avoir (ai) и причастие fait — это passé composé."],
+  ["tr","Вчера мы посмотрели фильм в номере.",["Hier, nous avons vu un film dans la chambre.","Hier, on a vu un film dans la chambre.","Hier, nous avons regardé un film dans la chambre.","Hier, on a regardé un film dans la chambre."],"Vu или regardé — оба годятся."],
+  ["dict","Vous avez fait un bon voyage ?","Хорошо доехали?","Дежурный вопрос на стойке отеля."]
+ ]},
+{"id":"a2-04-07","type":"listen","goal":"Узнать, кто как провёл ночь",
+ "new":[
+  ["word","rêver","видеть сны, мечтать","J'ai rêvé d'un chat géant.","Мне снился гигантский кот."],
+  ["word","le bruit","шум","J'ai entendu un bruit.","Я услышал(а) шум."],
+  ["word","le voisin de chambre","сосед по этажу","Mon voisin de chambre chante.","Мой сосед за стенкой поёт."],
+  ["word","réveiller","будить","Le camion a réveillé tout le monde.","Грузовик всех разбудил."]
+ ],
+ "audio":[
+  ["f","Bonjour, monsieur Blanc ! Vous avez bien dormi ?","Доброе утро, месье Блан! Хорошо спали?"],
+  ["m","Non, pas du tout. J'ai entendu une guitare toute la nuit.","Совсем нет. Всю ночь слышал гитару."],
+  ["f","Une guitare ? Moi, j'ai dormi comme un bébé. Et j'ai rêvé d'un cheval bleu.","Гитару? А я спала как младенец. И мне снился синий конь."],
+  ["m","Vous avez de la chance. À deux heures, quelqu'un a chanté.","Вам повезло. В два часа кто-то запел."],
+  ["f","Chut, voilà le jeune homme de la chambre six.","Тсс, вот молодой человек из шестого номера."],
+  ["m","Bonjour ! J'ai très bien dormi, merci.","Доброе утро! Я отлично выспался, спасибо."],
+  ["f","Vraiment ? Vous n'avez pas entendu de guitare ?","Правда? Вы не слышали гитару?"],
+  ["m","Une guitare ? Non. J'ai fermé les yeux à neuf heures.","Гитару? Нет. Я закрыл глаза в девять."],
+  ["m","Pardon, mais vous avez une guitare à la main.","Простите, но у вас в руке гитара."],
+  ["m","Ah ça… C'est la guitare d'un ami. Un ami très bruyant.","А, это… Это гитара друга. Очень шумного друга."]
+ ],
+ "tasks":[
+  ["@pick","Где и когда происходит разговор?",null,["Утром в отеле, за завтраком","Ночью на концерте","Вечером в кафе"],"Спрашивают, как спалось."],
+  ["@pick","Что мешало спать месье Блану?",null,["Гитара и пение","Синий конь","Грузовик на улице"],"Его слова: j'ai entendu une guitare toute la nuit."],
+  ["@tf","Дама тоже не сомкнула глаз.",false,"Она спала comme un bébé."],
+  ["@pick","De quoi la dame a-t-elle rêvé ?","Что ей снилось?",["d'un cheval bleu","d'un bébé","d'une guitare"],"Rêver de — видеть во сне кого-то."],
+  ["@pick","Почему молодому человеку трудно поверить?",null,["Он держит гитару","Он зевает","Он живёт не в отеле"],"Последние реплики: гитара у него в руке."],
+  ["pairs",[["le bruit","шум"],["rêver","видеть сны"],["entendre","слышать"],["la chance","удача"],["vraiment","правда, действительно"]]],
+  ["listen","Quelqu'un a chanté dans le couloir.","Что случилось?",["Кто-то пел в коридоре","Кто-то поёт в душе","Никто не пел"],"A chanté — прошедшее, couloir — коридор."],
+  ["gap","J'ai {dormi} comme un bébé et je n'ai rien {entendu}.","Спалось как младенцу, и ничего не слышно было.",["dormir","entendre"],"После avoir — причастия."],
+  ["@order",["Месье Блан жалуется на ночь","Дама рассказывает сон","Появляется сосед из шестого","Всплывает гитара"],"Жалоба, сон, сосед, улика."],
+  ["build","Vous n'avez pas entendu la musique ?","Вы не слышали музыку?",["êtes","de"],"Определённая la музыка после отрицания сохраняет артикль."],
+  ["tr","Я ничего не слышала.",["Je n'ai rien entendu."],"Rien стоит между avoir и причастием."]
+ ]},
+{"id":"a2-04-08","type":"read","goal":"Узнать, что такое hôtel particulier",
+ "new":[
+  ["word","l'hôtel particulier","особняк","C'est un hôtel particulier.","Это особняк.","immeuble"],
+  ["word","le ministre","министр","Sully est le ministre du roi.","Сюлли — министр короля."],
+  ["word","la famille","семья","Une famille riche habite ici.","Здесь живёт богатая семья."],
+  ["word","le musée","музей","Ce musée est au Marais.","Этот музей находится в Маре."],
+  ["word","cacher","прятать","La porte cache un jardin.","За дверью прячется сад.","porte"]
+ ],
+ "text":{"title":"Un hôtel où l'on ne dort pas","lines":[
+  ["Dans le Marais, un touriste voit le mot « hôtel » et cherche la réception.","В Маре турист видит слово «hôtel» и ищет стойку регистрации."],
+  ["Mais attention : un « hôtel particulier » n'a pas de chambres à louer.","Но внимание: в «hôtel particulier» номера не сдают."],
+  ["C'est une grande maison de ville, construite autrefois pour une seule famille riche.","Это большой городской дом, построенный когда-то для одной богатой семьи."],
+  ["Souvent, on entre par une grande porte, on traverse une cour et, derrière la maison, on trouve un jardin.","Часто входят через большие ворота, пересекают двор, а за домом находят сад."],
+  ["L'hôtel de Sully, rue Saint-Antoine, date du XVIIe siècle.","Особняк Сюлли на улице Сент-Антуан относится к XVII веку."],
+  ["Il porte le nom de Sully, un célèbre ministre du roi Henri IV.","Он носит имя Сюлли, знаменитого министра короля Генриха IV."],
+  ["Au fond de son jardin, une porte mène à la place des Vosges : beaucoup de passants ne la voient pas.","В глубине его сада дверь ведёт на площадь Вогезов: многие прохожие её не замечают."],
+  ["D'autres hôtels particuliers sont devenus des musées.","Другие особняки стали музеями."],
+  ["Par exemple, le musée Picasso occupe l'hôtel Salé.","Например, музей Пикассо занимает особняк Сале."],
+  ["On ne peut pas y passer la nuit, mais on peut y passer un très bel après-midi.","Переночевать там нельзя, зато можно провести чудесный день."]
+ ],"gl":{"à louer":"в аренду","construite":"построенный","autrefois":"когда-то","date du":"датируется","mène":"ведёт","sont devenus":"стали","y":"там"}},
+ "tasks":[
+  ["@pick","О чём главная мысль текста?",null,["«Hôtel particulier» — это не гостиница","Где дёшево переночевать в Маре","Как стать министром"],"Уже заголовок: отель, где не спят."],
+  ["@pick","Pour qui construit-on un hôtel particulier autrefois ?","Для кого строили такие дома?",["pour une seule famille","pour des touristes","pour les élèves d'un musée"],"В тексте: pour une seule famille riche, для одной семьи."],
+  ["@tf","Сюлли был министром короля Генриха IV.",true,"Так сказано: ministre du roi Henri IV."],
+  ["@order",["la porte","la cour","la maison","le jardin"],"Войти в ворота, пересечь двор, за домом — сад."],
+  ["@pick","Куда ведёт дверь в глубине сада?",null,["На площадь Вогезов","В музей Пикассо","В метро"],"Про сад сказано: une porte mène à la place des Vosges."],
+  ["@tf","Музей Пикассо находится в особняке Сюлли.",false,"Он занимает hôtel Salé."],
+  ["pairs",[["la cour","двор"],["autrefois","когда-то"],["célèbre","знаменитый"],["le passant","прохожий"],["occuper","занимать"]]],
+  ["gap","On {entre} par la porte et on {traverse} la cour.","Входят через ворота и пересекают двор.",["sort","tourne"],"Entrer par — входить через."],
+  ["fix","Cet maison est très ancienne.","Cet","Cette","Этот дом очень старый.","Maison женского рода: cette."],
+  ["build","On ne peut pas dormir dans ce musée.","В этом музее нельзя ночевать.",["à","cette"],"Ne … pas обнимает peut."],
+  ["tr","За домом прячется маленький сад.",["Derrière la maison, il y a un petit jardin caché.","La maison cache un petit jardin."],"Cacher — прятать."]
+ ]},
+{"id":"a2-04-09","type":"video","goal":"Найти виновника ночного шума",
+ "new":[
+  ["word","ronfler","храпеть","Mon grand-père ronfle fort.","Мой дедушка громко храпит.","lit"],
+  ["word","le couloir","коридор","Le couloir est sombre.","В коридоре темно."],
+  ["word","sous","под","La clé est sous le lit.","Ключ под кроватью.","cle"],
+  ["word","coupable","виновный","Qui est le coupable ?","Кто виновник?"]
+ ],
+ "scene":{"bg":"chambre","cast":["louis","grand-mere","colette"],"lines":[
+  ["louis","Mamie ! Mamie ! Tu as entendu ?","Бабушка! Бабушка! Слышала?","surprise","entre"],
+  ["grand-mere","Louis, il est deux heures. Qu'est-ce qu'il y a ?","Луи, два часа ночи. Что случилось?","calme","entre"],
+  ["louis","Il y a un monstre dans la chambre. Il ronfle !","В комнате чудовище. Оно храпит!","surprise"],
+  ["grand-mere","C'est peut-être le voisin.","Может, это сосед.","calme"],
+  ["louis","Non, le bruit vient de sous mon lit.","Нет, звук идёт из-под моей кровати.","triste"],
+  ["grand-mere","Tu as regardé ?","Ты посмотрел?","pense"],
+  ["louis","Non ! J'ai fermé les yeux très fort.","Нет! Я очень крепко закрыл глаза.","triste"],
+  ["grand-mere","Bon. Passe-moi la lampe.","Ладно. Передай мне лампу.","calme","+lampe"],
+  ["louis","Attention, mamie, il a peut-être de grandes dents !","Осторожно, бабуля, у него, может, большие зубы!","surprise"],
+  ["grand-mere","Oh ! Oui, il a des dents. Et des moustaches.","О! Да, зубы есть. И усы.","surprise"],
+  ["colette","Rrrr… miaou.","Хррр… мяу.","calme","entre"],
+  ["louis","Colette ! Tu as pris ma place et mon écharpe !","Колетт! Ты заняла моё место и стащила мой шарф!","joie"],
+  ["grand-mere","Voilà le coupable. Elle ronfle comme un vieux monsieur.","Вот и виновница. Храпит, как старый дедушка.","joie"],
+  ["louis","Elle peut dormir avec moi ? Je ne ronfle pas, moi.","Можно ей спать со мной? Я-то не храплю.","joie"]
+ ]},
+ "tasks":[
+  ["@pick","Почему Луи разбудил бабушку?",null,["Он услышал храп","Он хочет пить","У него пропала лампа"],"Il ronfle! — кто-то храпит."],
+  ["@pick","Где прячется «чудовище»?",null,["Под кроватью","В шкафу","В коридоре"],"De sous mon lit — из-под кровати."],
+  ["@tf","Луи сразу смело заглянул под кровать.",false,"Он только крепко закрыл глаза."],
+  ["@pick","Qui ronfle ?","Кто храпит?",["la chatte Colette","le voisin","la grand-mère"],"Подсказка: усы и «мяу»."],
+  ["@order",["Луи зовёт бабушку","Бабушка подозревает соседа","Бабушка берёт лампу","Находится Колетт"],"Тревога, версия, проверка, разгадка."],
+  ["listen","Qu'est-ce qu'il y a ?","О чём спрашивают?",["Что случилось","Сколько времени","Кто там живёт"],"Дословно «что там есть?»."],
+  ["pairs",[["ronfler","храпеть"],["les dents","зубы"],["les moustaches","усы"],["le coupable","виновник"],["peut-être","может быть"]]],
+  ["gap","J'ai {fermé} les yeux et je n'ai pas {regardé}.","Я закрыл глаза и не смотрел.",["fermer","regarder"],"Avoir + причастие на -é."],
+  ["fix","Tu as regardez sous le lit ?","regardez","regardé","Ты посмотрел под кровать?","После as — причастие, не форма на -ez."],
+  ["build","Le bruit vient de sous mon lit.","Шум идёт из-под моей кровати.",["ma","sur"],"Lit мужского рода: mon."],
+  ["tr","Кошка заняла моё место.",["Le chat a pris ma place.","La chatte a pris ma place."],"Pris — причастие от prendre."]
+ ]},
+{"id":"a2-04-10","type":"write","goal":"Написать в отель вежливое письмо",
+ "new":[
+  ["word","Madame, Monsieur","Уважаемые дамы и господа","Madame, Monsieur, j'ai une question.","Здравствуйте, у меня вопрос."],
+  ["word","arriver","прибывать, приезжать","Je vais arriver vers minuit.","Я приеду около полуночи."],
+  ["word","si possible","если можно","Une chambre calme, si possible.","Тихий номер, если можно."],
+  ["word","d'avance","заранее (когда благодарят)","Merci d'avance.","Заранее спасибо."],
+  ["word","Cordialement","с уважением","Cordialement, Alina Petrova.","С уважением, Алина Петрова."]
+ ],
+ "tasks":[
+  ["pick","Письмо незнакомому администратору начинают так:",null,["Madame, Monsieur,","Coucou toi,","Salut tout le monde !"],"Официальное обращение, когда имя неизвестно."],
+  ["pairs",[["si possible","если можно"],["d'avance","заранее"],["Cordialement","с уважением"],["arriver","приезжать"],["vers minuit","около полуночи"]]],
+  ["build","J'ai réservé une chambre pour le 3 mai.","У меня забронирован номер на 3 мая.",["à","suis"],"J'ai réservé — passé composé; на дату — pour."],
+  ["gap","{Serait}-il possible d'{avoir} un lit pour mon chat ?","Можно ли получить кроватку для кота?",["Sera","ai"],"Serait-il possible de + инфинитив — очень вежливо."],
+  ["pick","Как вежливее сообщить о позднем приезде?",null,["Je vais arriver tard, est-ce que c'est possible ?","J'arrive tard, attendez-moi !","Je viens la nuit, ouvrez."],"Вопрос о возможности вместо приказа."],
+  ["fix","Pourriez-vous garder ma valise jusqu'à cette soir ?","cette","ce","Не могли бы вы подержать мой чемодан до вечера?","Soir мужского рода; «до сегодняшнего вечера» — jusqu'à ce soir."],
+  ["listen","Nous vous attendons avec plaisir.","Что отвечает отель?",["Рады будем вас видеть","Просят подождать снаружи","Мест нет, извините"],"Attendre — ждать; avec plaisir — с радостью."],
+  ["tr","Мне бы тихий номер, если можно.",["Je voudrais une chambre calme, si possible.","J'aimerais une chambre calme, si possible."],"Calme ставят после существительного."],
+  ["tf","«Cordialement» ставят в конце письма перед подписью.",true,"Это дежурное вежливое прощание."],
+  ["dict","Je vous remercie d'avance.","Заранее вас благодарю.","Remercier — благодарить."],
+  ["pick","Que veut dire « Serait-il possible de… ? »","Что значит эта фраза?",["Можно ли было бы…","Это совершенно невозможно…","Вы обязаны…"],"Serait — вежливое «было бы»."]
+ ],
+ "compose":{"kind":"lettre","task":"Напишите письмо в отель с не совсем обычной просьбой (кот, гитара, подушка из дома…): даты, просьба, благодарность.","min":35,"max":80,"check":[["Обращение",["madame","monsieur","bonjour"]],["Бронь",["réservé","réservation"]],["Вежливая просьба",["je voudrais","j'aimerais","pourriez-vous","vous pourriez","serait-il possible"]],["Благодарность",["merci","remercie"]],["Прощание",["cordialement","à bientôt","au revoir"]]],"self":["Есть ли обращение и подпись?","Просьба в вежливой форме, без je veux?","Указаны ли даты и число ночей?"],"model":"Madame, Monsieur, j'ai réservé une chambre pour deux nuits, du 3 au 5 mai. Je voyage avec mon violon. Serait-il possible d'avoir une chambre calme, sur cour ? J'aimerais jouer un peu le soir, mais pas après vingt heures. Je vous remercie d'avance. Cordialement, Alina Petrova","modelRu":"Уважаемые дамы и господа, я забронировала номер на две ночи, с 3 по 5 мая. Я путешествую со скрипкой. Можно ли получить тихий номер во двор? Мне хотелось бы немного поиграть вечером, но не позже восьми. Заранее благодарю. С уважением, Алина Петрова"}}
+]

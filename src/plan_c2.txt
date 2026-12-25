@@ -1,0 +1,100 @@
+@C2 | L'Opéra | Опера
+# Avenue de l'Opéra | Искусство беседы
+words | L'esprit de l'escalier | Остроумие на лестнице | Отвечать остроумно и вовремя | c2-n11
+grammar | Advienne que pourra | Будь что будет | Вставлять застывшие обороты с subjonctif
+grammar | Les temps qui mentent | Времена, которые лукавят | Увидеть во времени вежливость или догадку
+listen | Le dîner des malentendus | Ужин недоразумений | Проследить за перекрёстной беседой гостей
+read | Dans le salon de madame Geoffrin | В салоне мадам Жоффрен | Понять очерк о салонах XVIII века
+video | L'invité que personne ne connaît | Гость, которого никто не знает | Понять намёки и неловкие паузы
+write | Contre la question « Ça va ? » | Против вопроса «Как дела?» | Написать остроумную колонку о привычке
+listen | L'interview qui tourne court | Интервью не задалось | Понять, как гость уходит от ответа
+talk | Couper court avec grâce | Изящно закончить разговор | Прервать болтуна и никого не обидеть
+write | Dialogue de sourds | Разговор глухих | Сочинить комический диалог с двойным смыслом
+# Rue de la Paix | Точное слово
+grammar | Les mains qu'elle s'est lavées | Трудное согласование | Согласовать причастие в сложных случаях | c2-n10
+words | Éventuellement, incessamment | Коварные слова | Избежать ловушек в знакомых словах | c2-n3
+grammar | Tout étonnée, quelque peu perdue | Слова-хамелеоны | Верно писать tout, même и quelque
+read | Monsieur Poubelle et monsieur Silhouette | Господа Пубель и Силуэт | Узнать, как фамилии стали словами
+write | La dictée de Monsieur Blanc | Диктант месье Блана | Записать текст с орфографическими ловушками
+video | La bague n'est pas à vendre | Кольцо не продаётся | Понять, как слово меняет смысл сцены
+listen | Un mot passe l'examen | Слово сдаёт экзамен | Понять спор лексикографов о новом слове
+write | Sans être ni avoir | Без être и avoir | Описать сцену, избегая частых глаголов
+read | Les synonymes n'existent pas | Синонимов не бывает | Проследить за доводами эссе о языке
+write | Le mot qui manque au dictionnaire | Слово, которого нет в словаре | Придумать слово и дать ему определение
+# Place de l'Opéra | Философия за стойкой
+words | Le zinc et le néant | Стойка и небытие | Рассуждать о свободе, абсурде и совести | c2-n5
+grammar | Avant qu'il ne pleuve | Особое «ne» | Понять ne без отрицания и книжное ne | c2-n4
+grammar | Dites qu'il vient, dites qu'il vienne | Наклонение меняет смысл | Выбрать indicatif или subjonctif по смыслу
+listen | Un chauffeur de taxi stoïcien | Таксист-стоик | Понять притчу о пробке и терпении
+read | Éloge de l'ennui | Похвала скуке | Проследить за ходом мысли эссеиста
+write | Peut-on rire seul ? | Можно ли смеяться в одиночку? | Построить рассуждение: тезис, антитезис, вывод
+listen | Le procès de la ponctualité | Суд над пунктуальностью | Сопоставить речи обвинения и защиты
+talk | Penser à voix haute | Думать вслух | Рассуждать три минуты без подготовки
+read | Le chat du philosophe | Кот философа | Понять притчу и её двойное дно
+write | Journal d'un pessimiste heureux | Дневник счастливого пессимиста | Передать мысль через парадокс и тон
+# Boulevard des Capucines | Свет, кадр, штрих
+grammar | Une phrase en plan-séquence | Фраза без единой склейки | Построить длинную фразу и не запутаться
+words | Peindre avec les mots | Рисовать словами | Описать свет, линию и цвет | c2-n12
+video | En vidéo : la naissance du cinématographe | Видео: рождение кинематографа | Понять рассказ о первом киносеансе
+read | Avril 1874, chez Nadar | Апрель 1874-го, у Надара | Понять очерк о первой выставке импрессионистов
+listen | Celle qui raconte les images | Та, что рассказывает кино | Понять ремесло автора аудиоописания
+write | Décrire sans nommer | Описать, не называя | Нарисовать предмет словами-намёками
+video | Ne bougeons plus ! | Замрите! | Уловить подтекст в споре о портрете
+talk | Défendre un navet | Защитить плохой фильм | Хвалить провал убедительно и забавно
+listen | Coloriser le passé | Раскрасить прошлое | Взвесить доводы о цвете старых фильмов
+write | Critique d'un film jamais tourné | Рецензия на неснятый фильм | Написать рецензию с иронией и вкусом
+# Rue Scribe | Перо и стиль
+grammar | Bien qu'il fît nuit | Имперфект сослагательного | Читать классику: qu'il fût, qu'elle vînt | c2-n2
+words | À brûle-pourpoint | Редкие выражения | Понять редкий оборот и ввернуть его | c2-n9
+grammar | Il perdit ses clés et son calme | Он потерял ключи и самообладание | Играть зевгмой, хиазмом и эллипсисом
+read | Un chat traverse trois siècles | Кот идёт через три века | Узнать стиль эпохи по отрывку
+write | Une tragédie pour un café froid | Трагедия из-за остывшего кофе | Написать пародию высоким слогом
+listen | Confessions d'une prête-plume | Исповедь невидимого автора | Понять, как пишут от чужого имени
+write | Trois registres pour une tache | Одно пятно, три регистра | Пересказать случай разговорно, нейтрально и книжно
+video | La panne d'inspiration | Творческий ступор | Понять игру слов и иронию героев
+read | Une lettre dans le piano | Письмо в рояле | Прочитать старинное письмо между строк
+write | Autoportrait à la troisième personne | Автопортрет в третьем лице | Описать себя глазами насмешливого автора
+# Boulevard Haussmann | Искусство убеждать
+words | La langue de bois | Казённый язык | Разоблачать пустые слова и увёртки | c2-n6
+grammar | On ne peut plus simple | Проще некуда | Усилить мысль: on ne peut plus, des plus
+listen | Le discours du directeur | Речь директора | Расслышать плохую новость за красивыми словами
+read | Le magasin où l'on entre pour rien | Магазин, куда заходят просто так | Понять, как универмаг изменил город
+video | Le vendeur de nuages | Продавец облаков | Оценить уловки продавца и ответы клиентки
+write | Discours pour l'inauguration d'un banc | Речь на открытии скамейки | Написать торжественную речь с юмором
+listen | Pourquoi n'y a-t-il pas d'horloge ? | Почему здесь нет часов? | Понять приёмы скрытого убеждения
+read | Ce que le communiqué ne dit pas | О чём молчит пресс-релиз | Перевести казённый текст на человеческий
+talk | Répondre à une question piège | Ответить на каверзный вопрос | Выиграть время и перехватить инициативу
+write | Rapport d'étonnement | Отчёт удивлённого новичка | Составить деловой отчёт с предложениями
+# Rue Drouot | Право и подлинность
+words | Lu et approuvé | Прочитано и одобрено | Понять договор и обсудить спорный пункт | c2-n8
+grammar | Ci-gît un verbe | Здесь покоится глагол | Узнать неполные глаголы: gésir, échoir, seoir
+grammar | Ledit chat, la bête, ce tyran | Как не повторяться | Менять имена героя и точку зрения
+video | En vidéo : une vente aux enchères à Drouot | Видео: торги в доме Друо | Понять ход торгов и роль аукциониста
+read | Les petites lignes du contrat | Мелкий шрифт договора | Найти ловушку в условиях продажи
+write | L'affaire du perroquet | Дело о попугае | Составить отчёт о заседании суда
+listen | Le notaire lit le testament | Нотариус читает завещание | Понять последнюю волю с сюрпризом
+video | Le cadre vaut plus que le tableau | Рама дороже картины | Понять, что на самом деле ценно
+read | Plus vrai que l'original | Подлиннее оригинала | Проследить расследование о подделке
+write | Note de synthèse pour un juge pressé | Справка для занятого судьи | Сжать дело из трёх документов
+# Boulevard des Italiens | Наука и сомнение
+grammar | Non que je doute, mais… | Que на все случаи | Освоить que: причина, замена, ограничение
+words | Preuve, biais, hypothèse | Наука и неопределённость | Обсуждать данные и степень уверенности | c2-n7
+grammar | Et Colette de s'enfuir | А Колетт — бежать | Оживить рассказ инфинитивом: et lui de rire
+listen | L'illusion du souvenir | Обман памяти | Понять беседу о ложных воспоминаниях
+write | Un arc-en-ciel expliqué à Louis | Радуга для Луи | Объяснить сложное просто и точно
+read | Robert-Houdin, horloger et magicien | Робер-Уден, часовщик и фокусник | Понять очерк об отце современной магии
+video | Le cabinet des miroirs | Зеркальная комната | Следить за спором о том, что реально
+read | Moyenne, médiane et mauvaise foi | Среднее, медиана и лукавство | Разоблачить уловки со статистикой
+listen | Le tiroir de Becquerel | Ящик Беккереля | Проследить, как случай привёл к открытию
+write | La tartine tombe-t-elle du côté du beurre ? | Падает ли бутерброд маслом вниз? | Написать шуточную научную статью
+# Palais Garnier | Сцена и слово
+words | Diaphane, suranné, lancinant | Литературные оттенки | Выбрать редкий эпитет без вычурности | c2-n1
+grammar | Il eût suffi d'un mot | Хватило бы одного слова | Понять книжное условное: il eût fallu
+words | Côté cour, côté jardin | Язык сцены | Говорить о спектакле, танце и голосе
+video | En vidéo : les coulisses du Palais Garnier | Видео: за кулисами Дворца Гарнье | Понять рассказ о театре и его мастерских
+listen | Répétition générale | Генеральная репетиция | Понять указания режиссёра и колкости труппы
+write | Une nouvelle en une page | Рассказ на одну страницу | Написать рассказ с неожиданной развязкой
+read | Des ruches sur le toit de l'Opéra | Ульи на крыше Оперы | Понять репортаж о пчёлах над Парижем
+listen | Une voix perdue à dix-huit heures | Голос пропал в шесть вечера | Понять цепочку срочных сообщений
+talk | Le dernier toast | Последний тост | Произнести короткую речь с чувством
+write | Lettre à mes premiers mots | Письмо моим первым словам | Подвести итог пути во французском

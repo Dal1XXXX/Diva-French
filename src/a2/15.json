@@ -1,0 +1,262 @@
+[
+{"id":"a2-n9","type":"words","goal":"Описать характер друзей",
+ "new":[
+  ["word","gentil / gentille","добрый, милый","Camille est très gentille.","Камий очень милая."],
+  ["word","drôle","забавный","Paul est drôle le matin.","По утрам Поль забавный."],
+  ["word","timide","застенчивый","Louis n'est pas timide.","Луи не стеснительный."],
+  ["word","bavard / bavarde","болтливый","Odette est bavarde au téléphone.","По телефону Одетт болтлива.","telephone"],
+  ["word","courageux / courageuse","смелый","Il faut être courageux.","Надо быть смелым."],
+  ["word","têtu / têtue","упрямый","Hugo est têtu comme une mule.","Юго упрям как осёл."],
+  ["word","rêveur / rêveuse","мечтательный","Léa est un peu rêveuse.","Леа немного мечтательна.","nuage"]
+ ],
+ "tasks":[
+  ["pairs",[["gentil","добрый"],["drôle","забавный"],["timide","застенчивый"],["bavard","болтливый"],["courageux","смелый"],["têtu","упрямый"]]],
+  ["pick","Paul raconte des blagues à tout le monde. Il est ___.","Поль всем рассказывает анекдоты.",["drôle","timide","têtu"],"Blague — шутка."],
+  ["pick","Inès rougit et ne parle pas aux inconnus. Elle est ___.","Инес краснеет и не говорит с незнакомцами.",["timide","bavarde","drôle"],"Молчит и краснеет."],
+  ["listen","Il ne change jamais d'avis.","Какой это человек?",["Упрямый","Застенчивый","Болтливый"],"Changer d'avis — менять мнение."],
+  ["fix","Nina est très bavard.","bavard","bavarde","Нина очень болтлива.","Женщине нужна женская форма."],
+  ["tr","Мой брат упрям как осёл.",["Mon frère est têtu comme une mule.","Mon frère est têtu comme un âne."],"Французы вспоминают мула (или осла)."],
+  ["gap","Il parle {beaucoup} : il est très {bavard}.","Он много говорит: он большой болтун.",["bavarde","peu"],"Он — мужская форма; смысл — много."],
+  ["tf","«Gentille» — это женская форма слова «gentil».",true,"Удваиваем l и добавляем e."],
+  ["build","Mon voisin est un peu timide.","Мой сосед немного застенчив.",["ma","peux"],"Voisin — он; un peu — «немного»."],
+  ["img","parc: fille assis content, garcon debout triste droite fille","Что на картинке?",["Девочка сидит довольная, мальчик стоит грустный.","Девочка стоит сердитая, мальчик сидит весёлый.","Мальчик спит, а девочка танцует."],"Проверьте позы и настроение."],
+  ["dict","Ma voisine est drôle et courageuse.","Моя соседка забавная и смелая.","Courageuse: в конце слышится «з»."],
+  ["pick","Louis monte sur la scène sans avoir le trac. Il est ___.","Луи выходит на сцену без всякого страха.",["courageux","rêveur","gentil"],"Без trac — значит не боится."]
+ ]},
+{"id":"a2-15-02","type":"grammar","goal":"Сказать то же о женщине",
+ "new":[
+  ["rule","-eur → -euse, -eux → -euse","Многие прилагательные на -eur и -eux в женском роде получают -euse.",[["rêveur → rêveuse","мечтательный, -ая"],["menteur → menteuse","лживый, -ая"],["heureux → heureuse","счастливый, -ая"],["sérieux → sérieuse","серьёзный, -ая"]]],
+  ["rule","-if → -ive, -ien → -ienne","Ещё две частые пары. Особые случаи: beau → belle, vieux → vieille, doux → douce.",[["sportif → sportive","спортивный, -ая"],["créatif → créative","творческий, -ая"],["italien → italienne","итальянский, -ая"],["doux → douce","мягкий, -ая"]]]
+ ],
+ "tasks":[
+  ["pick","Léa est très ___.","Леа очень мечтательна.",["rêveuse","rêveur","rêveure"],"Женский род от -eur здесь — не простое добавление e."],
+  ["pick","Karim est sportif. Sa sœur est ___ aussi.","Карим спортивный. Сестра тоже.",["sportive","sportife","sportif"],"F на конце меняется на другую согласную."],
+  ["conj","heureux","мужской и женский род",[["il","est heureux"],["elle","est heureuse"],["ils","sont heureux"],["elles","sont heureuses"]],"У -eux множественное мужское не меняется."],
+  ["gap","Odette est {douce} et très {créative}.","Одетт мягкая и очень творческая.",["doux","créatif"],"Оба слова согласуются с Одетт."],
+  ["fix","Ma grand-mère est très sérieux.","sérieux","sérieuse","Моя бабушка очень серьёзная.","Бабушка — женский род."],
+  ["listen","C'est une menteuse, mais elle est drôle.","О ком речь?",["О женщине, которая привирает","О мужчине, который привирает","О женщине, которая не шутит"],"Menteuse и elle подсказывают род."],
+  ["tr","Она итальянка и очень счастливая.",["Elle est italienne et très heureuse."],"Italien удваивает n, heureux → heureuse."],
+  ["build","Ma voisine est une femme très active.","Моя соседка — очень деятельная женщина.",["actif","un"],"Femme требует une и женскую форму."],
+  ["pairs",[["beau","belle"],["vieux","vieille"],["doux","douce"],["gentil","gentille"],["neuf","neuve"]]],
+  ["tf","У слова «timide» мужская и женская формы одинаковы.",true,"Оно уже кончается на -e."],
+  ["dict","Elle est heureuse et un peu rêveuse.","Она счастлива и немного мечтательна.","-euse звучит с «з» на конце."],
+  ["gap","Nina est {curieuse} et Hugo est {paresseux}.","Нина любопытна, а Юго ленив.",["curieux","paresseuse"],"Кто она, кто он?"]
+ ]},
+{"id":"a2-15-03","type":"words","goal":"Описать лицо, взгляд и улыбку",
+ "new":[
+  ["word","un croquis","набросок","Inès fait un croquis en cinq minutes.","Инес делает набросок за пять минут.","crayon"],
+  ["word","un visage","лицо","Il a un visage rond.","У него круглое лицо."],
+  ["word","le regard","взгляд","Elle a un regard doux.","У неё мягкий взгляд."],
+  ["word","le sourire","улыбка","Quel beau sourire !","Какая красивая улыбка!"],
+  ["word","une barbe","борода","Le monsieur a une barbe grise.","У мужчины седая борода."],
+  ["word","frisé","кудрявый","Elle a les cheveux frisés.","У неё кудрявые волосы."],
+  ["word","le nez","нос","Son nez est très fin.","Нос у него очень тонкий."],
+  ["word","un inconnu / une inconnue","незнакомец / незнакомка","Qui est cet inconnu ?","Кто этот незнакомец?"]
+ ],
+ "tasks":[
+  ["pairs",[["un visage","лицо"],["le regard","взгляд"],["le sourire","улыбка"],["le nez","нос"],["une barbe","борода"],["frisé","кудрявый"]]],
+  ["pick","Elle a les cheveux ___.","У неё кудрявые волосы.",["frisés","frisé","frisée"],"Cheveux — мужской род, множественное число."],
+  ["listen","L'inconnu a une barbe blanche et des lunettes rondes.","Кого описывают?",["Человека с белой бородой и в круглых очках","Человека с чёрной бородой и без очков","Человека в белой шляпе и круглых очках"],"Blanche — о бороде, rondes — об очках."],
+  ["gap","Il a {les} yeux verts et {un} grand sourire.","У него зелёные глаза и широкая улыбка.",["une","aux"],"Про глаза: avoir les…; sourire — он."],
+  ["img","atelier: ines assis dessine, chevalet devant ines, homme debout droite chevalet","Что на картинке?",["Инес сидит и рисует, а мужчина стоит рядом с мольбертом.","Инес стоит и поёт, а мужчина сидит за столом.","Инес спит, а мужчина рисует её портрет."],"Кто с карандашом, а кто позирует."],
+  ["fix","Elle a un regarde très doux.","regarde","regard","У неё очень мягкий взгляд.","Существительное пишется без -e, это не глагол."],
+  ["tr","У него круглое лицо.",["Il a un visage rond.","Il a le visage rond."],"Visage мужского рода: rond."],
+  ["order",["Inès voit un inconnu au café.","Elle sort son crayon.","Elle dessine son visage.","L'inconnu voit le croquis et sourit."],"Заметить, достать, нарисовать, показать."],
+  ["tf","«Un croquis» — это законченная картина маслом.",false,"Это быстрый рисунок."],
+  ["build","Il porte une barbe et des lunettes.","У него борода и очки.",["un","a"],"Barbe женского рода; porter годится и для бороды."],
+  ["dict","Son sourire est vraiment magnifique.","Улыбка у этого человека просто великолепная.","Sourire мужского рода: son."]
+ ]},
+{"id":"a2-15-04","type":"grammar","goal":"Поставить местоимение при двух глаголах",
+ "new":[
+  ["rule","Местоимение — перед инфинитивом","Если глаголов два, местоимение обычно стоит перед тем, к которому относится, — перед инфинитивом.",[["Je vais vous dessiner.","Сейчас я вас нарисую."],["Tu peux m'aider ?","Можешь мне помочь?"],["Je veux le voir.","Хочу это увидеть."],["Elle doit lui écrire.","Ей надо ему написать."]]],
+  ["rule","Отрицание","Ne… pas обнимает первый глагол, местоимение остаётся при инфинитиве.",[["Je ne vais pas le garder.","Я не буду это хранить."],["Tu ne peux pas me voir.","Ты не можешь меня видеть."]]]
+ ],
+ "tasks":[
+  ["pick","Ce portrait ? Je vais ___ offrir à Odette.","Этот портрет? Я подарю его Одетт.",["l'","les","leur"],"Портрет один; Одетт уже названа после à."],
+  ["pick","Vous avez un joli profil. Je peux ___ dessiner ?","У вас красивый профиль. Можно вас нарисовать?",["vous","à vous","votre"],"Dessiner кого-то — прямое дополнение."],
+  ["gap","Je vais {te} montrer un dessin, mais je ne veux pas {les} montrer tous.","Я покажу тебе один рисунок, но все показывать не хочу.",["toi","leur"],"Кому — «тебе»; что — «их», рисунки."],
+  ["fix","Karim est là ? Je veux lui voir.","lui","le","Карим здесь? Я хочу его увидеть.","Voir кого? Дополнение прямое, без à."],
+  ["build","Je ne veux pas vous déranger.","Не хочу вам мешать.",["à","votre"],"Ne… pas вокруг veux, vous перед déranger."],
+  ["listen","Vous pouvez me regarder, mais ne me parlez pas.","Что просит художница?",["Смотреть на неё, но молчать","Говорить, но не смотреть","Не смотреть и не говорить"],"Первое можно, второе нельзя."],
+  ["tr","Я хочу это увидеть.",["Je veux le voir.","Je voudrais le voir.","J'ai envie de le voir."],"Le стоит перед voir."],
+  ["tf","Фраза «Tu peux m'aider ?» построена правильно.",true,"Местоимение перед инфинитивом aider."],
+  ["order",["Je peux vous dessiner ?","Oui, mais je dois partir à midi.","Ne vous inquiétez pas, je vais faire vite.","Bon, je vais m'asseoir là."],"Просьба, условие, обещание, согласие."],
+  ["pairs",[["je vais le faire","я это сделаю"],["je viens de le faire","я только что это сделал"],["je dois le faire","мне надо это сделать"],["je peux le faire","я могу это сделать"]]],
+  ["dict","Je vais vous montrer le résultat.","Сейчас покажу вам результат.","Vous перед montrer."],
+  ["pick","Ce dessin ? Je ne peux pas ___ vendre.","Этот рисунок? Я не могу его продать.",["le","lui","la"],"Dessin мужского рода, продают «что»."]
+ ]},
+{"id":"a2-15-05","type":"listen","goal":"Понять, что просит художница",
+ "new":[
+  ["word","bouger","двигаться","Ne bougez pas !","Не двигайтесь!"],
+  ["word","le menton","подбородок","Levez un peu le menton.","Чуть приподнимите подбородок."],
+  ["word","tourner la tête","повернуть голову","Tournez la tête vers la fenêtre.","Поверните голову к окну.","fenetre"],
+  ["word","de profil","в профиль","Je vous dessine de profil.","Я рисую вас в профиль."],
+  ["word","se gratter","чесаться","Je peux me gratter le nez ?","Можно почесать нос?"]
+ ],
+ "audio":[
+  ["f","Asseyez-vous là, Paul, près de la fenêtre. Je vais faire votre portrait.","Садитесь сюда, Поль, к окну. Я нарисую ваш портрет."],
+  ["m","Vous avez combien de temps ? Mon pain est au four.","Сколько у вас это займёт? У меня хлеб в печи."],
+  ["f","Vingt minutes. Tournez un peu la tête. Non, de l'autre côté.","Двадцать минут. Чуть поверните голову. Нет, в другую сторону."],
+  ["m","Comme ça ?","Вот так?"],
+  ["f","Parfait. Levez un peu le menton et ne bougez plus.","Отлично. Чуть поднимите подбородок и больше не шевелитесь."],
+  ["m","Je peux me gratter le nez ?","Можно почесать нос?"],
+  ["f","Une fois, et vite.","Один раз и быстро."],
+  ["m","Et parler ? Je peux parler ?","А говорить? Говорить можно?"],
+  ["f","Vous parlez déjà. Oh, ça sent le pain brûlé, non ?","Вы уже говорите. Ой, пахнет горелым хлебом, нет?"],
+  ["m","Oh non, mes baguettes ! Attendez-moi ici, je reviens tout de suite !","О нет, мои багеты! Подождите меня, я сейчас вернусь!"]
+ ],
+ "tasks":[
+  ["@pick","Что происходит?",null,["Поль позирует для портрета","Поль учится рисовать","Поль заказывает хлеб"],"Первая реплика всё объясняет."],
+  ["@tf","Le portrait va prendre deux heures.",false,"Художница называет число минут."],
+  ["@pick","Что беспокоит Поля с самого начала?",null,["У него хлеб в печи","У него болит шея","Ему холодно у окна"],"Au four — в печи."],
+  ["@pick","Que demande-t-elle avec le menton ?","Что сделать с подбородком?",["le lever","le baisser","le gratter"],"Слушайте глагол перед le menton."],
+  ["pairs",[["bouger","двигаться"],["le menton","подбородок"],["le four","печь"],["brûlé","горелый"],["de profil","в профиль"]]],
+  ["@pick","Что Полю разрешили один раз?",null,["Почесать нос","Встать со стула","Позвонить в булочную"],"Une fois — один раз."],
+  ["@pick","Чем всё заканчивается?",null,["Багеты подгорают","Портрет готов и висит","Художница уходит"],"Подсказка — запах: ça sent le pain brûlé."],
+  ["@listen","Vous parlez déjà.","Что художница хочет сказать?",["Спрашивать поздно: он и так болтает","Ему разрешено петь во время сеанса","Она хочет услышать его историю"],"Это ответ на вопрос «можно говорить?»."],
+  ["gap","{Levez} le menton et ne {bougez} plus.","Поднимите подбородок и не шевелитесь.",["lève","bouger"],"Просьба на vous."],
+  ["tr","Поверните голову к окну.",["Tournez la tête vers la fenêtre.","Tournez la tête vers la fenêtre, s'il vous plaît."],"Vers — в сторону; части тела с артиклем."],
+  ["dict","Ne bougez plus, s'il vous plaît !","Больше не двигайтесь, пожалуйста!","Ne… plus — «больше не»."]
+ ]},
+{"id":"a2-15-06","type":"grammar","goal":"Сказать «каждый», «несколько», «ни один»",
+ "new":[
+  ["rule","Chaque, plusieurs, quelques","Chaque — каждый, всегда с единственным числом. Plusieurs — несколько (немало), quelques — несколько (немного).",[["chaque détail","каждая деталь"],["plusieurs portraits","несколько портретов"],["quelques minutes","несколько минут"]]],
+  ["rule","Aucun, aucune — ни один","С aucun нужно ne, а pas не ставят. Существительное в единственном числе.",[["Je n'ai aucune idée.","Понятия не имею."],["Aucun dessin n'est fini.","Ни один рисунок не закончен."]]]
+ ],
+ "tasks":[
+  ["pick","Inès regarde ___ visage avec attention.","Инес внимательно смотрит на каждое лицо.",["chaque","plusieurs","quelques"],"Visage стоит в единственном числе."],
+  ["pick","J'ai dessiné ___ mains, mais elles sont toutes ratées.","Я нарисовал несколько рук, и все неудачные.",["plusieurs","chaque","aucune"],"Mains — множественное число."],
+  ["gap","Je n'ai {aucune} idée. Donne-moi {quelques} minutes.","Понятия не имею. Дай мне пару минут.",["aucun","chaque"],"Idée — женский род; минут несколько."],
+  ["fix","Chaque portraits raconte une histoire.","portraits","portrait","Каждый портрет рассказывает историю.","После chaque — только единственное число."],
+  ["build","Aucun modèle n'est parfait.","Ни одна модель не идеальна.",["pas","aucune"],"Modèle мужского рода; pas не нужно."],
+  ["listen","Il reste quelques croquis sur la table.","Что на столе?",["Несколько набросков","Один набросок","Ни одного наброска"],"Quelques — несколько."],
+  ["pairs",[["chaque jour","каждый день"],["plusieurs fois","несколько раз"],["aucune envie","никакого желания"],["quelques mots","пара слов"]]],
+  ["tf","Фраза «Je n'ai pas aucun crayon» правильная.",false,"Aucun уже заменяет pas."],
+  ["tr","Каждая деталь важна.",["Chaque détail compte.","Chaque détail est important."],"Détail мужского рода, глагол в единственном числе."],
+  ["gap","{Chaque} jour, je dessine pendant {quelques} minutes.","Каждый день я рисую по несколько минут.",["aucun","tous"],"Jour в единственном числе; минут немного."],
+  ["dict","Plusieurs personnes attendent devant l'atelier.","Несколько человек ждут у мастерской.","Людей несколько: у глагола на конце -ent, его не слышно."],
+  ["pick","Tu as vu des scènes du film ? — Non, je n'en ai vu ___.","Видел какие-то сцены из фильма? — Нет, ни одной.",["aucune","aucun","chaque"],"Scène женского рода."]
+ ]},
+{"id":"a2-15-07","type":"read","goal":"Узнать историю художницы Сюзанны Валадон",
+ "new":[
+  ["word","une acrobate","акробатка","Elle rêve d'être acrobate.","Она мечтает стать акробаткой."],
+  ["word","un cirque","цирк","Le cirque arrive en ville.","В город приезжает цирк."],
+  ["word","une chute","падение","Après sa chute, elle change de vie.","После падения её жизнь меняется."],
+  ["word","un modèle","натурщик, натурщица","Le modèle ne bouge pas.","Натурщица не шевелится."],
+  ["word","un atelier","мастерская художника","Son atelier est à Montmartre.","Мастерская находится на Монмартре.","chevalet"]
+ ],
+ "text":{"title":"Suzanne Valadon : de l'autre côté de la toile","lines":[
+  ["Suzanne Valadon a grandi à Montmartre, dans une famille très pauvre.","Сюзанна Валадон выросла на Монмартре в очень бедной семье."],
+  ["Enfant, elle aimait déjà dessiner.","Ещё ребёнком она любила рисовать."],
+  ["Adolescente, elle a travaillé dans un cirque comme acrobate.","Подростком она работала в цирке акробаткой."],
+  ["Mais après une chute, elle a dû arrêter.","Но после падения с этим пришлось покончить."],
+  ["Elle est alors devenue modèle pour des peintres, par exemple Renoir et Toulouse-Lautrec.","Тогда она стала натурщицей у художников, например у Ренуара и Тулуз-Лотрека."],
+  ["Pendant les séances, elle ne restait pas seulement immobile.","Во время сеансов она не просто сидела неподвижно."],
+  ["Elle observait : les couleurs, les gestes, la façon de tenir le pinceau.","Она наблюдала: за цветами, жестами, за тем, как держат кисть."],
+  ["Le peintre Degas a vu ses dessins et les a beaucoup aimés.","Художник Дега увидел её рисунки, и они ему очень понравились."],
+  ["Il l'a encouragée à continuer.","Он поддержал её и убедил не бросать."],
+  ["Peu à peu, le modèle est devenu une grande artiste.","Постепенно натурщица стала большой художницей."],
+  ["Son fils, Maurice Utrillo, a lui aussi été peintre.","Её сын, Морис Утрилло, тоже стал живописцем."],
+  ["Il a beaucoup peint les rues de Montmartre.","Он много писал улицы Монмартра."]
+ ],"gl":{"toile":"холст","pauvre":"бедный","séances":"сеансы","immobile":"неподвижный","gestes":"жесты","a dû":"пришлось","a encouragée":"поддержал"}},
+ "tasks":[
+  ["@pick","О чём этот текст?",null,["О том, как натурщица стала художницей","О том, как художник открыл цирк","О том, как Ренуар учил своего сына"],"Заголовок: другая сторона холста."],
+  ["@tf","Comme modèle, elle regardait comment travaillaient les peintres.",true,"Найдите глагол observait."],
+  ["@pick","Где выросла Сюзанна?",null,["На Монмартре","В Маре","В деревне у моря"],"Первая строка."],
+  ["@pick","Pourquoi a-t-elle quitté le cirque ?","Почему она ушла из цирка?",["à cause d'une chute","pour étudier à l'école","parce que Degas l'a demandé"],"Слово после «après une…»."],
+  ["pairs",[["une chute","падение"],["un atelier","мастерская"],["un pinceau","кисть"],["peu à peu","постепенно"],["pauvre","бедный"]]],
+  ["@pick","Qui l'a encouragée ?","Кто её поддержал?",["Degas","Utrillo","un directeur de cirque"],"Он увидел её рисунки."],
+  ["@tf","Maurice Utrillo était son mari.",false,"Последняя строка называет родство."],
+  ["@order",["elle dessine enfant","elle travaille dans un cirque","elle devient modèle","elle devient une artiste reconnue"],"Идите по годам жизни."],
+  ["gap","Elle {est} devenue modèle et elle {a} observé les peintres.","Она стала натурщицей и наблюдала за художниками.",["sont","ont"],"Devenir — с être, observer — с avoir."],
+  ["tr","Она рисовала каждый день.",["Elle dessinait tous les jours.","Elle dessinait chaque jour."],"Привычка в прошлом — imparfait."],
+  ["build","Degas l'a encouragée à continuer.","Дега вдохновил её продолжать.",["lui","de"],"Encourager quelqu'un à + инфинитив — подбодрить что-то делать."]
+ ]},
+{"id":"a2-15-08","type":"listen","goal":"Узнать сладкоежку по описанию",
+ "new":[
+  ["word","un éclair","эклер","Un éclair au chocolat, s'il vous plaît.","Шоколадный эклер, пожалуйста.","gateau"],
+  ["word","gourmand","сладкоежка, лакомка","Louis est très gourmand.","Луи большой сладкоежка."],
+  ["word","un témoin","свидетель","Il y a un témoin.","Есть свидетель."],
+  ["word","une moustache","усы","Il a une moustache de chocolat.","У него шоколадные усы."],
+  ["word","accuser","обвинять","Ne m'accusez pas !","Не обвиняйте меня!"]
+ ],
+ "audio":[
+  ["m","Il y avait un éclair au chocolat sur le comptoir. Il a disparu ! Qui l'a mangé ?","На стойке лежал шоколадный эклер. Он исчез! Кто его съел?"],
+  ["f","Pas moi. Je n'aime pas le chocolat.","Не я. Я не люблю шоколад."],
+  ["m","J'ai un témoin. Louis, qu'est-ce que tu as vu ?","У меня есть свидетель. Луи, что ты видел?"],
+  ["m","J'ai vu quelqu'un de grand, avec un chapeau noir et des lunettes.","Я видел кого-то высокого, в чёрной шляпе и очках."],
+  ["m","Monsieur Blanc ! Vous avez un chapeau noir !","Месье Блан! У вас чёрная шляпа!"],
+  ["m","Et des lunettes, oui. Mais je suis arrivé il y a cinq minutes.","И очки, да. Но я пришёл пять минут назад."],
+  ["f","Attendez. Louis, tu as une moustache marron, toi.","Подождите. А у тебя, Луи, коричневые усы."],
+  ["m","Euh… Le monsieur au chapeau m'a donné la moitié ?","Э-э… Господин в шляпе отдал мне половину?"],
+  ["f","Il n'y a pas de monsieur, Louis. Il y a un gourmand.","Нет никакого господина, Луи. Есть один сладкоежка."]
+ ],
+ "tasks":[
+  ["@pick","Что ищут герои?",null,["Того, кто съел эклер","Того, кто взял чёрную шляпу","Того, кто сломал очки"],"Вопрос в самом начале."],
+  ["@tf","Monsieur Blanc est au café depuis ce matin.",false,"Он говорит, когда пришёл."],
+  ["@pick","Кто оказывается виновным?",null,["Свидетель Луи","Месье Блан","Девушка, не любящая шоколад"],"Улика — на лице."],
+  ["@pick","Comment Louis décrit-il la personne ?","Как Луи описывает человека?",["grand, avec un chapeau noir","petit, avec une barbe blanche","jeune, avec un pull rouge"],"Рост и головной убор."],
+  ["pairs",[["un témoin","свидетель"],["gourmand","сладкоежка"],["accuser","обвинять"],["un comptoir","стойка"],["la moitié","половина"]]],
+  ["@pick","Что выдаёт Луи?",null,["Шоколадные «усы»","Очки в кармане","Крошки на столе"],"Смотрите, что заметили у него на лице: moustache marron."],
+  ["@listen","Pas moi. Je n'aime pas le chocolat.","Почему это оправдание?",["Эклер был шоколадный","Она тогда спала","Она ест только дома"],"Вспомните, с чем был эклер."],
+  ["gap","L'éclair {a} disparu : quelqu'un l'{a} mangé.","Эклер исчез: кто-то его съел.",["est","as"],"Оба глагола здесь спрягаются с avoir."],
+  ["build","J'ai vu quelqu'un de très grand.","Я видел кого-то очень высокого.",["grande","à"],"Quelqu'un de + мужская форма."],
+  ["tr","Это не я !",["Ce n'est pas moi !","C'est pas moi !"],"После c'est нужна ударная форма moi."],
+  ["dict","Qui a mangé mon éclair au chocolat ?","Кто съел мой шоколадный эклер?","Mon éclair: перед гласной не ma."]
+ ]},
+{"id":"a2-15-09","type":"write","goal":"Описать человека, которым восхищаюсь",
+ "new":[
+  ["word","admirer","восхищаться","J'admire ma grand-mère.","Я восхищаюсь бабушкой."],
+  ["word","généreux / généreuse","щедрый","Il est généreux avec tout le monde.","Он щедр со всеми."],
+  ["word","patient / patiente","терпеливый","Elle est très patiente.","Она очень терпеливая."],
+  ["word","grâce à","благодаря","Grâce à elle, je dessine.","Благодаря ей я рисую."]
+ ],
+ "tasks":[
+  ["pick","J'admire ma tante parce qu'elle est très ___.","Я восхищаюсь тётей: она очень щедрая.",["généreuse","généreux","généreure"],"Тётя — женский род."],
+  ["pairs",[["admirer","восхищаться"],["patient","терпеливый"],["grâce à","благодаря"],["généreux","щедрый"],["les rides","морщинки"]]],
+  ["gap","Grâce {à} lui, j'{ai} appris la guitare.","Благодаря ему я освоил гитару.",["de","suis"],"Устойчивый предлог; apprendre — с avoir."],
+  ["build","C'est la personne que j'admire le plus.","Этим человеком я восхищаюсь больше всего.",["qui","très"],"Que — дополнение; с глаголом «больше всего» — le plus."],
+  ["fix","Elle a les yeux marron et un sourire douce.","douce","doux","У неё карие глаза и мягкая улыбка.","Sourire — мужского рода."],
+  ["tr","Он всегда мне помогает.",["Il m'aide toujours.","Il m'aide tout le temps."],"Me перед гласной — m', и стоит перед глаголом."],
+  ["order",["Je vais vous parler de mon oncle.","Il est grand, avec une barbe grise.","Derrière sa barbe, il est patient et drôle.","Voilà pourquoi je l'admire beaucoup."],"О ком речь, внешность, характер, вывод."],
+  ["listen","Elle ne dit jamais non, et elle rit tout le temps.","Какой это человек?",["Отзывчивый и весёлый","Молчаливый и строгий","Упрямый и грустный"],"Rire — смеяться."],
+  ["tf","«Elle a les cheveux courts» значит, что у неё короткие волосы.",true,"Court — короткий."],
+  ["dict","Ma voisine est patiente et généreuse.","Моя соседка терпеливая и щедрая.","Patiente: t слышно только в женской форме."],
+  ["pick","Comment commencer un portrait ?","Как начать портрет человека?",["La personne que j'admire, c'est…","Je voudrais échanger…","Pourriez-vous rembourser…"],"Нужно представить героя рассказа."]
+ ],
+ "compose":{"kind":"essai","task":"Опишите человека, которым вы восхищаетесь: кто это, как выглядит, какой у него характер и за что вы ему благодарны.","min":35,"max":90,"check":[["Кто это",["j'admire","c'est ma","c'est mon"]],["Внешность",["les cheveux","les yeux","sourire","grand","petit"]],["Характер",["gentil","patient","généreu","drôle","courageu","têtu","timide"]],["Почему",["parce que","grâce à","car"]]],"self":["Согласованы ли прилагательные с родом человека?","Есть ли avoir les yeux / les cheveux?","Объясняете ли вы, почему восхищаетесь?"],"model":"J'admire ma grand-mère. Elle est petite, avec des cheveux blancs et un grand sourire. Elle a les yeux doux. Elle est patiente, drôle et un peu têtue. Grâce à elle, je sais faire les crêpes. Je l'admire parce qu'elle n'abandonne jamais.","modelRu":"Я восхищаюсь бабушкой. Она невысокая, с седыми волосами и широкой улыбкой. У неё ласковые глаза. Она терпеливая, забавная и немного упрямая. Благодаря ей я умею печь блины. Я восхищаюсь ею, потому что она никогда не сдаётся."}},
+{"id":"a2-15-10","type":"video","goal":"Понять, на что обиделся месье Блан",
+ "new":[
+  ["word","ressemblant","похожий (о портрете)","Le portrait est très ressemblant.","Портрет очень похож."],
+  ["word","vexé","обиженный, задетый","Il est un peu vexé.","Он немного задет."],
+  ["word","un ventre","живот","Il a un petit ventre.","У него небольшой животик."],
+  ["word","flatter","льстить","Un bon portrait ne doit pas flatter.","Хороший портрет не должен льстить."]
+ ],
+ "scene":{"bg":"musee","cast":["blanc","ines","louis"],"lines":[
+  ["ines","Monsieur Blanc, votre portrait est prêt. Regardez !","Месье Блан, ваш портрет готов. Смотрите!","joie","+tableau"],
+  ["blanc","Mais qui est ce vieux monsieur ?","А кто этот пожилой господин?","surprise"],
+  ["ines","C'est vous.","Это вы.","calme"],
+  ["blanc","Moi ? Avec ce gros nez et ce petit ventre ?","Я? С этим большим носом и животиком?","colere"],
+  ["louis","C'est super ressemblant !","Очень похоже!","joie","entre"],
+  ["blanc","Louis, personne ne t'a rien demandé.","Луи, тебя никто не спрашивал.","colere"],
+  ["ines","Qu'est-ce qui vous dérange ? Le nez ?","Что вас смущает? Нос?","pense"],
+  ["blanc","Non, le nez, je le connais. Ce sont les cheveux.","Нет, нос мне знаком. Дело в волосах.","triste"],
+  ["louis","Mais il n'y a pas de cheveux !","Но тут же нет волос!","surprise"],
+  ["blanc","Justement. J'en ai encore trois.","Вот именно. У меня их ещё три.","triste"],
+  ["ines","Pardon ! Voilà : un, deux, trois.","Простите! Вот: один, два, три.","joie"],
+  ["blanc","Magnifique. Maintenant, c'est vraiment moi.","Великолепно. Теперь это действительно я.","joie"]
+ ]},
+ "tasks":[
+  ["@pick","Что происходит?",null,["Инес показывает месье Блану его портрет","Месье Блан рисует портрет Инес","Луи дарит музею свою картину"],"Первая реплика всё объясняет."],
+  ["@pick","Какое первое впечатление у месье Блана?",null,["Он не узнаёт себя и недоволен","Он сразу в полном восторге","Он думает, что это портрет Луи"],"Он спрашивает, кто этот господин."],
+  ["@tf","Louis trouve que le portrait n'est pas ressemblant.",false,"Найдите слово ressemblant."],
+  ["@pick","Qu'est-ce qui le vexe vraiment ?","Что задело его по-настоящему?",["les cheveux","le nez","le ventre"],"Нос ему, по его словам, уже знаком."],
+  ["@order",["Inès montre le portrait.","Louis dit que c'est ressemblant.","Monsieur Blanc parle de ses cheveux.","Inès ajoute trois cheveux."],"Показ, мнение, жалоба, исправление."],
+  ["@listen","Personne ne t'a rien demandé.","Что имеет в виду месье Блан?",["Луи не спрашивали, пусть помолчит","Никто не просил Луи уходить","Луи ни о чём не хочет спросить"],"Две отрицательные частицы: никто ничего."],
+  ["pairs",[["ressemblant","похожий"],["vexé","обиженный"],["le ventre","живот"],["justement","вот именно"],["prêt","готовый"]]],
+  ["gap","Le nez, je {le} connais. Des cheveux, j'{en} ai trois.","Нос мне знаком. А волос у меня три.",["la","y"],"Nez — он; перед числом — en."],
+  ["build","Qu'est-ce qui vous dérange ?","Что вас смущает?",["que","à"],"Когда «что» — подлежащее, нужно qui."],
+  ["tr","Портрет очень похож.",["Le portrait est très ressemblant.","C'est très ressemblant."],"Ressemblant — о сходстве."],
+  ["fix","Monsieur Blanc est un peu vexée.","vexée","vexé","Месье Блан немного задет.","Месье — мужчина."]
+ ]}
+]

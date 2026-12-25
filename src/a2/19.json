@@ -1,0 +1,252 @@
+[
+{"id":"a2-n15","type":"words","goal":"Объяснить врачу, что болит",
+ "new":[
+  ["rule","Avoir mal à…","«У меня болит» — j'ai mal à + часть тела с артиклем: au, à la, à l', aux.",[["J'ai mal à la tête.","Болит голова."],["J'ai mal au dos.","Болит спина."],["J'ai mal à l'épaule.","Болит плечо."],["J'ai mal aux pieds.","Болят ноги (ступни)."]]],
+  ["word","la tête","голова","Ma tête est lourde.","Голова тяжёлая."],
+  ["word","la gorge","горло","J'ai la gorge sèche.","У меня пересохло в горле."],
+  ["word","le dos","спина","Il dort sur le dos.","Он спит на спине."],
+  ["word","le ventre","живот","Le chat dort sur mon ventre.","Кот спит у меня на животе.","chat"],
+  ["word","le genou","колено","Louis a une bosse sur le genou.","У Луи шишка на колене."],
+  ["word","la dent","зуб","Il a une dent qui bouge.","У него шатается зуб."]
+ ],
+ "tasks":[
+  ["pick","Hugo a porté un piano. Il a mal ___ dos.","Юго таскал пианино и сорвал спину.",["au","à la","aux"],"Le dos — мужской род: à + le = au."],
+  ["pick","Inès a trop marché : elle a mal ___ pieds.","Инес слишком много ходила.",["aux","au","à la"],"Pieds во множественном: aux."],
+  ["pairs",[["la tête","голова"],["la gorge","горло"],["le ventre","живот"],["le genou","колено"],["la dent","зуб"]]],
+  ["listen","J'ai mal à la gorge depuis hier.","На что жалуются?",["Болит горло","Болит голова","Болит колено"],"La gorge — горло."],
+  ["img","chambre: louis lit, chocolat droite louis","Почему у Луи мог заболеть живот?",["Il y a du chocolat près de Louis.","Louis mange une pomme verte.","Louis joue du piano debout."],"На картинке рядом с Луи шоколад."],
+  ["gap","J'ai mal {à la} tête et {au} ventre.","Болит голова и живот.",["aux","à le"],"Голова — она: à la tête; живот — он: au ventre."],
+  ["fix","Louis a mal à genou.","à","au","У Луи болит колено.","Genou мужского рода: à + le = au."],
+  ["build","Où est-ce que vous avez mal ?","Где у вас болит?",["êtes","du"],"Avoir mal — с глаголом avoir."],
+  ["tr","У меня болят зубы.",["J'ai mal aux dents."],"Несколько зубов: aux dents."],
+  ["tf","Фраза « Ma tête a mal » — обычный способ сказать «болит голова».",false,"Говорят от лица человека: j'ai mal à la tête."],
+  ["order",["Louis mange tout le chocolat.","Il a mal au ventre.","Il appelle sa mère.","Elle lui donne un thé chaud."],"Причина, боль, зов, помощь."],
+  ["dict","J'ai mal à l'épaule.","У меня болит плечо.","Перед гласной — à l'."]
+ ]},
+{"id":"a2-19-02","type":"grammar","goal":"Сказать «нужно», «хочется», «боюсь»",
+ "new":[
+  ["rule","Avoir besoin / envie / peur de","Три выражения с avoir и de. Дальше — инфинитив или существительное.",[["J'ai besoin de dormir.","Мне нужно поспать."],["J'ai besoin d'un café.","Мне нужен кофе."],["J'ai envie de danser.","Хочется танцевать."],["J'ai peur de tomber.","Боюсь упасть."],["Tu as peur des araignées ?","Ты боишься пауков?"]]]
+ ],
+ "tasks":[
+  ["pick","Karim a travaillé toute la nuit. Il a ___ de dormir.","Карим работал всю ночь.",["besoin","peur","mal"],"После ночной смены сон необходим."],
+  ["pick","Louis ne monte pas sur la chaise : il a ___ de tomber.","Луи не лезет на стул.",["peur","envie","besoin"],"Не лезет, потому что боится."],
+  ["gap","J'ai {envie} d'une glace, mais j'ai surtout {besoin} d'un pull.","Хочется мороженого, но нужнее свитер.",["mal","froid"],"Envie — желание, besoin — необходимость."],
+  ["conj","avoir besoin","présent",[["j'","ai besoin"],["tu","as besoin"],["il / elle","a besoin"],["nous","avons besoin"],["ils / elles","ont besoin"]],"Меняется только avoir."],
+  ["listen","J'ai envie de marcher un peu.","Чего хочется?",["Немного пройтись","Немного поспать","Поехать на машине"],"Marcher — ходить пешком."],
+  ["fix","Nous sommes besoin de repos.","sommes","avons","Нам нужен отдых.","Besoin — всегда с avoir."],
+  ["build","Elle a peur des chiens.","Она боится собак.",["de","les"],"Предлог de и артикль les сливаются: des."],
+  ["pairs",[["avoir besoin de","нуждаться"],["avoir envie de","хотеть"],["avoir peur de","бояться"],["avoir mal à","испытывать боль"]]],
+  ["tr","Тебе нужно больше спать.",["Tu as besoin de dormir plus.","Tu as besoin de plus dormir.","Tu as besoin de dormir davantage.","Vous avez besoin de dormir plus.","Vous avez besoin de dormir davantage."],"Besoin de + инфинитив."],
+  ["tf","В « J'ai besoin d'un café » перед un предлог de пишется d'.",true,"Перед гласной de сокращается: d'un."],
+  ["order",["Nina regarde l'écran depuis six heures.","Elle a mal à la tête.","Elle a besoin d'une pause.","Elle sort marcher."],"Долгий экран, боль, перерыв, прогулка."],
+  ["dict","Je n'ai pas envie de sortir.","Мне не хочется выходить.","Отрицание окружает ai."]
+ ]},
+{"id":"a2-19-03","type":"words","goal":"Выбрать спорт по душе",
+ "new":[
+  ["word","l'escrime","фехтование","Odette regarde l'escrime à la télé.","Одетт смотрит фехтование по телевизору."],
+  ["word","la natation","плавание","La natation est bonne pour le dos.","Плавание полезно для спины."],
+  ["word","la randonnée","поход, пешая прогулка","Nous faisons une randonnée dimanche.","В воскресенье идём в поход."],
+  ["word","la course","бег","La course, ce n'est pas pour moi.","Бег — не моё."],
+  ["word","la salle de sport","спортзал","La salle de sport ouvre à sept heures.","Спортзал открывается в семь."],
+  ["word","s'inscrire","записаться","Je m'inscris à un cours de danse.","Записываюсь на танцы.","stylo"],
+  ["rule","Faire du, de la, de l'","Занятия спортом — faire + частичный артикль. После отрицания — de.",[["faire du vélo","кататься на велосипеде"],["faire de la natation","плавать"],["faire de l'escrime","фехтовать"],["Je ne fais pas de sport.","Не занимаюсь спортом."]]]
+ ],
+ "tasks":[
+  ["pick","Camille fait ___ escrime le mardi.","Камиль по вторникам фехтует.",["de l'","du","de la"],"Перед гласной — de l'."],
+  ["pick","Karim fait ___ natation avant le travail.","Карим плавает перед работой.",["de la","du","de l'"],"Natation женского рода."],
+  ["pairs",[["l'escrime","фехтование"],["la natation","плавание"],["la randonnée","поход"],["la course","бег"],["s'inscrire","записаться"]]],
+  ["img","parc: hugo court, chien droite hugo, arbre gauche hugo","Что на картинке?",["Hugo fait de la course à pied avec un chien.","Hugo fait du vélo avec un ami.","Hugo fait la sieste sous un arbre."],"Court — бежит; рядом собака."],
+  ["listen","Je m'inscris à la salle de sport.","Что делает человек?",["Записывается в спортзал","Уходит из спортзала","Ищет спортзал"],"S'inscrire — записываться."],
+  ["gap","Je ne fais pas {de} sport, mais je fais {du} vélo pour aller au café.","Спортом не занимаюсь, но до кафе езжу на велике.",["la","des"],"После pas — de; le vélo — du."],
+  ["fix","Inès fait du randonnée en été.","du","de la","Инес летом ходит в походы.","Randonnée женского рода: de la."],
+  ["tr","Ты занимаешься спортом?",["Tu fais du sport ?","Est-ce que tu fais du sport ?","Fais-tu du sport ?"],"«Заниматься спортом» — faire du sport."],
+  ["build","Je préfère faire la sieste.","Я предпочитаю вздремнуть.",["de","à"],"Préférer + инфинитив без предлога."],
+  ["tf","Выражение « faire la sieste » значит «вздремнуть днём».",true,"Это тоже дисциплина, только тихая."],
+  ["order",["Camille cherche un sport.","Elle essaie un cours d'escrime.","Elle adore.","Elle s'inscrit pour toute l'année."],"Поиск, проба, восторг, запись."],
+  ["dict","Tu fais de la danse depuis longtemps ?","Давно занимаешься танцами?","Depuis longtemps — настоящее время."]
+ ]},
+{"id":"a2-19-04","type":"listen","goal":"Понять команды на тренировке",
+ "new":[
+  ["word","lever","поднимать","Levez la main.","Поднимите руку."],
+  ["word","plier","сгибать","Pliez les genoux.","Согните колени."],
+  ["word","le bras","рука (от плеча до кисти)","J'ai les bras fatigués.","Руки устали."],
+  ["word","la jambe","нога","La chaise a perdu une jambe ? Non, un pied !","У стула отвалилась нога? По-французски это pied!","chaise"],
+  ["word","respirer","дышать","Respirez doucement.","Дышите медленно."]
+ ],
+ "audio":[
+  ["m","Bonjour à tous ! Vous êtes prêts ? On commence doucement. Levez les bras très haut, vers le plafond.","Всем привет! Готовы? Начинаем мягко. Руки высоко вверх, к потолку."],
+  ["m","Très bien. Maintenant, pliez les genoux, encore et encore, dix fois. Un, deux, trois…","Отлично. Теперь приседаем, сгибая колени, десять раз. Раз, два, три…"],
+  ["f","Coach, on peut faire une pause ?","Тренер, можно перерыв?"],
+  ["m","Une pause ? Nous avons commencé il y a deux minutes !","Перерыв? Мы начали две минуты назад!"],
+  ["f","Mais j'ai déjà mal aux jambes.","Но у меня уже болят ноги."],
+  ["m","C'est tout à fait normal. Respirez bien. Et maintenant, courez autour de la salle.","Это совершенно нормально. Дышите как следует. А теперь бегом по залу."],
+  ["f","Et vous, coach, vous ne courez pas ?","А вы, тренер, не побежите?"],
+  ["m","Moi ? Je suis assis. Quelqu'un doit compter.","Я? Я сижу. Кто-то же должен считать."]
+ ],
+ "tasks":[
+  ["@pick","Где это происходит?",null,["На тренировке в зале","На приёме у врача","На уроке танцев по телефону"],"Coach, salle, команды — это тренировка."],
+  ["@pick","Кто просит паузу?",null,["Женщина из группы","Сам тренер","Врач тренера"],"Женский голос: on peut faire une pause ?"],
+  ["@order",["Levez les bras.","Pliez les genoux.","La demande de pause.","Courez autour de la salle."],"Руки, колени, просьба, бег."],
+  ["@tf","La séance a commencé il y a une heure.",false,"Звучит: il y a deux minutes, «две минуты назад»."],
+  ["@pick","Où la femme a-t-elle mal ?","Что у неё болит?",["aux jambes","aux bras","au dos"],"Она говорит: mal aux jambes."],
+  ["@pick","Почему тренер не бежит?",null,["Он сидит и считает","У него болит колено","Он уходит на перерыв"],"Его довод: quelqu'un doit compter."],
+  ["pairs",[["lever","поднимать"],["plier","сгибать"],["respirer","дышать"],["le bras","рука"],["la jambe","нога"]]],
+  ["gap","{Levez} les bras et {pliez} les genoux.","Поднимите руки и согните колени.",["Lever","plier"],"Команда на «вы» — форма на -ez."],
+  ["listen","Courez autour de la table.","Что велят?",["Бегать вокруг стола","Сидеть за столом","Убрать со стола"],"Autour de — вокруг."],
+  ["dict","On peut faire une pause ?","Можно сделать перерыв?","On peut — можно."],
+  ["fix","Nous avons commencé depuis deux minutes.","depuis","il y a","Мы начали две минуты назад.","Для «назад» нужно il y a, а depuis не годится."],
+  ["tr","Дышите медленно.",["Respirez doucement.","Respirez lentement."],"Повелительное от respirer."]
+ ]},
+{"id":"a2-19-05","type":"grammar","goal":"Дать мягкий совет",
+ "new":[
+  ["rule","Tu devrais + инфинитив","Devoir в conditionnel звучит как «тебе бы следовало». Это мягче, чем tu dois.",[["Tu devrais te reposer.","Тебе бы отдохнуть."],["Vous devriez boire de l'eau.","Вам бы попить воды."],["Je devrais dormir.","Мне бы поспать."],["Il devrait arrêter.","Ему пора бы бросить."]]],
+  ["rule","Tu pourrais + инфинитив","Pourrais — «мог бы»: предлагает вариант и совсем не давит.",[["Tu pourrais marcher.","Ты бы мог ходить пешком."],["Vous pourriez essayer.","Вы могли бы попробовать."]]]
+ ],
+ "tasks":[
+  ["pick","Tu tousses beaucoup. Tu ___ voir un médecin.","Ты сильно кашляешь. Сходи бы к врачу.",["devrais","devrait","devriez"],"С tu окончание -ais."],
+  ["pick","Monsieur Blanc, vous ___ vous asseoir.","Мсье Блан, вам бы присесть.",["devriez","devrais","devraient"],"С vous — devriez."],
+  ["conj","devoir","conditionnel",[["je","devrais"],["tu","devrais"],["il / elle","devrait"],["nous","devrions"],["vous","devriez"],["ils / elles","devraient"]],"Основа devr- + окончания imparfait."],
+  ["listen","Tu pourrais faire une sieste.","Что это?",["Мягкое предложение вздремнуть","Строгий приказ лечь спать","Вопрос, спал ли кто-то"],"Pourrais — мог бы: совет без давления."],
+  ["build","Vous devriez boire plus d'eau.","Вам бы пить больше воды.",["de","à"],"После devriez — инфинитив напрямую."],
+  ["gap","Tu {devrais} te coucher tôt. On {pourrait} regarder le film demain.","Лечь бы тебе пораньше. Фильм можно и завтра.",["devriez","pourrais"],"С tu окончание -ais, с on — -ait."],
+  ["fix","Tu devrais de te reposer.","de","bien","Тебе бы хорошенько отдохнуть.","После devrais не нужен de."],
+  ["pick","Quel conseil est le plus doux ?","Какой совет самый мягкий?",["Tu pourrais essayer le yoga.","Fais du yoga tout de suite !","Tu dois faire du yoga."],"Conditionnel смягчает."],
+  ["tf","« Tu dois dormir » звучит мягче, чем « tu devrais dormir ».",false,"Наоборот: conditionnel мягче."],
+  ["pairs",[["tu devrais","тебе бы следовало"],["tu pourrais","ты бы мог"],["tu dois","ты должен"],["se reposer","отдыхать"],["se coucher","ложиться"]]],
+  ["tr","Тебе бы отдохнуть.",["Tu devrais te reposer.","Vous devriez vous reposer."],"Возвратное местоимение перед инфинитивом."],
+  ["dict","On devrait ouvrir la fenêtre.","Надо бы открыть окно.","On devrait — окончание -ait."]
+ ]},
+{"id":"a2-19-06","type":"words","goal":"Купить лекарство в аптеке",
+ "new":[
+  ["word","la pharmacie","аптека","La pharmacie a une croix verte.","У аптеки зелёный крест."],
+  ["word","une ordonnance","рецепт врача","Avez-vous une ordonnance ?","У вас есть рецепт?","journal"],
+  ["word","le sirop","сироп","Un sirop pour la toux.","Сироп от кашля.","bouteille"],
+  ["word","des pastilles","пастилки","Des pastilles pour la gorge.","Пастилки для горла."],
+  ["word","un pansement","пластырь, повязка","Louis veut un pansement bleu.","Луи хочет синий пластырь."],
+  ["word","le rhume","насморк, простуда","J'ai un gros rhume.","У меня сильная простуда."],
+  ["word","la toux","кашель","La toux m'empêche de dormir.","Кашель не даёт спать."],
+  ["word","la fièvre","жар, температура","Tu as de la fièvre ?","У тебя температура?"]
+ ],
+ "tasks":[
+  ["pairs",[["la pharmacie","аптека"],["une ordonnance","рецепт врача"],["le rhume","простуда"],["la toux","кашель"],["la fièvre","жар"],["un pansement","пластырь"]]],
+  ["pick","Louis s'est coupé le doigt. Il lui faut ___ .","Луи порезал палец.",["un pansement","une ordonnance","un sirop"],"На порез клеят пластырь."],
+  ["pick","En France, quel signe montre une pharmacie ?","Что обозначает аптеку во Франции?",["une croix verte","un panneau jaune","une lampe bleue"],"Зелёный крест виден издалека."],
+  ["listen","Vous avez une ordonnance ?","Что спрашивает фармацевт?",["Есть ли рецепт врача","Есть ли температура","Есть ли аллергия"],"Ordonnance — назначение врача."],
+  ["img","magasin: femme debout, bouteille droite femme, vendeuse droite bouteille","Что на картинке?",["Une cliente attend à côté d'une bouteille de sirop.","Une cliente dort à côté d'un gâteau énorme.","Une vendeuse danse avec un parapluie."],"Бутылка стоит между покупательницей и продавщицей."],
+  ["gap","J'ai une {toux} terrible et un peu de {fièvre}.","Ужасный кашель и небольшая температура.",["pansement","pharmacie"],"Une toux и de la fièvre — симптомы."],
+  ["build","Je voudrais des pastilles pour la gorge.","Мне пастилки для горла.",["de","à"],"Для чего — pour."],
+  ["fix","J'ai de fièvre depuis hier.","de","de la","У меня жар со вчерашнего дня.","Нужен артикль: j'ai de la fièvre или une fièvre."],
+  ["tr","У меня простуда.",["J'ai un rhume.","Je suis enrhumé.","Je suis enrhumée.","J'ai attrapé un rhume."],"«Быть простуженным» — avoir un rhume."],
+  ["tf","« Une ordonnance » — это бумага от врача с назначением.",true,"Её показывают в аптеке."],
+  ["order",["Inès tousse toute la nuit.","Elle va à la pharmacie.","Elle explique son problème.","Elle paie son sirop."],"Кашель, аптека, объяснение, оплата."],
+  ["dict","La pharmacie est au coin de la rue.","Аптека на углу улицы.","Au coin de — на углу."]
+ ]},
+{"id":"a2-19-07","type":"talk","goal":"Объяснить аптекарю, что нужно",
+ "new":[
+  ["word","Vous avez quelque chose contre… ?","У вас есть что-нибудь от…?","Vous avez quelque chose contre le rhume ?","Есть что-нибудь от простуды?"],
+  ["word","Je n'arrête pas de tousser.","Я всё время кашляю.","La nuit, je n'arrête pas de tousser.","Ночью кашляю без остановки."],
+  ["word","J'ai le nez bouché.","У меня заложен нос.","Depuis lundi, j'ai le nez bouché.","С понедельника заложен нос."],
+  ["word","trois fois par jour","три раза в день","Une pastille trois fois par jour.","Пастилка три раза в день."],
+  ["word","Ça fait combien ?","Сколько с меня?","Merci. Ça fait combien ?","Спасибо. Сколько с меня?"]
+ ],
+ "tasks":[
+  ["say","Bonjour, j'ai un gros rhume.","Здравствуйте, у меня сильная простуда."],
+  ["say","Vous avez quelque chose contre la toux ?","Есть что-нибудь от кашля?"],
+  ["say","J'ai le nez bouché depuis deux jours.","Нос заложен уже два дня."],
+  ["say","Je le prends combien de fois par jour ?","Сколько раз в день это принимать?"],
+  ["say","Merci pour le conseil, bonne journée !","Спасибо за совет, хорошего дня!"],
+  ["pick","Le pharmacien demande : « Vous avez de la fièvre ? »","Фармацевт спрашивает про температуру.",["Non, je n'en ai pas.","Non, je n'y ai pas.","Non, je ne l'ai."],"De la fièvre заменяется на en."],
+  ["order",["Bonjour, je peux vous aider ?","Oui, j'ai mal à la gorge.","Depuis quand ?","Depuis hier soir.","Alors, prenez ces pastilles."],"Предложение помощи, жалоба, уточнение, совет."],
+  ["listen","Prenez une pastille trois fois par jour.","Как принимать?",["Три раза в день","Раз в три дня","Три штуки на ночь"],"Fois — раз; par jour — в день."],
+  ["pairs",[["le nez bouché","заложенный нос"],["tousser","кашлять"],["contre","от, против"],["un conseil","совет"]]],
+  ["gap","Je n'arrête pas {de} tousser. Vous avez quelque chose {contre} ça ?","Всё кашляю. Есть что-нибудь от этого?",["à","depuis"],"Arrêter de; contre — от."],
+  ["tr","Сколько с меня?",["Ça fait combien ?","C'est combien ?","Je vous dois combien ?","Combien je vous dois ?"],"О цене — ça fait combien."]
+ ]},
+{"id":"a2-19-08","type":"listen","goal":"Понять врача на приёме",
+ "new":[
+  ["word","tousser","кашлять","Toussez, s'il vous plaît.","Покашляйте, пожалуйста."],
+  ["word","ouvrir la bouche","открыть рот","Ouvrez la bouche et dites « a ».","Откройте рот и скажите «а»."],
+  ["word","grave","серьёзный, опасный","Ce n'est pas grave.","Ничего страшного."],
+  ["word","la grippe","грипп","Ce n'est pas la grippe.","Это не грипп."],
+  ["word","se reposer","отдыхать","Reposez-vous ce week-end.","Отдохните на выходных.","lit"]
+ ],
+ "audio":[
+  ["m","Bonjour, madame Odette. Qu'est-ce qui ne va pas ?","Здравствуйте, мадам Одетт. Что случилось?"],
+  ["f","Docteur, je tousse depuis trois jours et je suis très fatiguée.","Доктор, я три дня кашляю и очень устала."],
+  ["m","Voyons ça. Ouvrez la bouche. Bien. Maintenant, respirez fort et toussez.","Посмотрим. Откройте рот. Хорошо. Теперь глубоко вдохните и покашляйте."],
+  ["m","Vous avez de la fièvre ?","Температура есть?"],
+  ["f","Non, pas de fièvre.","Нет, температуры нет."],
+  ["m","Alors ce n'est pas grave. C'est un petit rhume. Reposez-vous et buvez chaud.","Тогда ничего страшного. Небольшая простуда. Отдыхайте и пейте тёплое."],
+  ["f","Je ne peux pas me reposer. Ce soir, il y a un film au cinéma.","Отдыхать не могу. Вечером в кинотеатре сеанс."],
+  ["m","Quelqu'un d'autre peut vendre les billets ?","Кто-то другой может продавать билеты?"],
+  ["f","Oui, mais qui va pleurer à la fin avec le public ?","Может, но кто будет плакать в конце вместе с залом?"]
+ ],
+ "tasks":[
+  ["@pick","Кто разговаривает?",null,["Врач и Одетт","Фармацевт и ребёнок","Кассир и зритель"],"Docteur, toussez, fièvre — это приём."],
+  ["@pick","С чем пришла Одетт?",null,["Кашель и усталость","Боль в спине и колене","Жар и боль в животе"],"Звучат je tousse и très fatiguée."],
+  ["@tf","Odette a de la fièvre.",false,"Ответ пациентки: pas de fièvre."],
+  ["@pick","Que dit le docteur ?","Каков вывод врача?",["C'est un petit rhume.","C'est une grosse grippe.","C'est très grave."],"Врач говорит: ce n'est pas grave."],
+  ["@pick","Pourquoi Odette refuse-t-elle de se reposer ?","Почему она не хочет отдыхать?",["Il y a un film ce soir.","Elle part en voyage.","Elle n'aime pas son lit."],"Причина в словах un film au cinéma."],
+  ["@order",["ouvrir la bouche","respirer et tousser","parler de la fièvre","recevoir un conseil"],"Осмотр, дыхание, вопрос, совет."],
+  ["pairs",[["grave","серьёзный"],["la grippe","грипп"],["tousser","кашлять"],["se reposer","отдыхать"],["la bouche","рот"]]],
+  ["gap","{Ouvrez} la bouche et {respirez} fort.","Откройте рот и глубоко вдохните.",["Ouvrir","respirer"],"Просьба на «вы» — форма на -ez."],
+  ["listen","Qu'est-ce qui ne va pas ?","О чём спрашивают?",["Что беспокоит","Куда вы идёте","Что не продаётся"],"Так врач начинает приём."],
+  ["dict","Ce n'est pas grave.","Ничего страшного.","Ce n'est pas — отрицание от c'est."],
+  ["fix","Je tousse pour trois jours.","pour","depuis","Я кашляю уже три дня.","Действие ещё длится — depuis."],
+  ["tr","Отдохните хорошенько.",["Reposez-vous bien.","Repose-toi bien."],"После глагола — дефис и местоимение."]
+ ]},
+{"id":"a2-19-09","type":"read","goal":"Отличить полезный совет от мифа",
+ "new":[
+  ["word","un pas","шаг","Encore un pas !","Ещё шаг!"],
+  ["word","la santé","здоровье","La marche est bonne pour la santé.","Ходьба полезна для здоровья."],
+  ["word","un mythe","миф","C'est un mythe.","Это миф."],
+  ["word","un objectif","цель","Mon objectif : marcher chaque jour.","Моя цель — ходить каждый день."]
+ ],
+ "text":{"title":"Dix mille pas : une règle magique ?","lines":[
+  ["Beaucoup de montres disent : « Faites dix mille pas par jour ! »","Многие часы твердят: «Делайте десять тысяч шагов в день!»"],
+  ["Alors Karim, notre médecin préféré, répond aux questions des clients du café.","Карим, наш любимый врач, отвечает на вопросы посетителей кафе."],
+  ["« Est-ce que c'est une loi de la médecine ? » demande Inès.","«Это что, закон медицины?» — спрашивает Инес."],
+  ["« Non, dit Karim. Le chiffre est facile à retenir, mais il n'est pas magique. »","«Нет, — говорит Карим. — Число легко запомнить, но волшебства в нём нет»."],
+  ["« Mais alors, on arrête de marcher ? » demande Paul, plein d'espoir. « Surtout pas ! »","«Так что, бросаем ходить?» — с надеждой спрашивает Поль. «Ни в коем случае!»"],
+  ["Marcher est bon pour le cœur, pour le dos et pour le moral.","Ходьба полезна для сердца, спины и настроения."],
+  ["Si vous marchez peu aujourd'hui, ajoutez seulement quelques minutes.","Если сейчас вы ходите мало, добавьте всего несколько минут."],
+  ["Descendez du métro une station plus tôt, ou prenez l'escalier.","Выйдите из метро на станцию раньше или поднимитесь по лестнице."],
+  ["Le meilleur objectif est celui qu'on peut garder longtemps.","Лучшая цель — та, которой можно держаться долго."],
+  ["Et Colette ? Elle fait douze pas par jour : du canapé à son assiette.","А Колетт? Двенадцать шагов в день: от дивана до миски."]
+ ],"gl":{"retenir":"запомнить","cœur":"сердце","moral":"настроение","celui":"та, тот","loi":"закон","chiffre":"число"}},
+ "tasks":[
+  ["@pick","Quelle est l'idée principale du texte ?","Главная мысль?",["Marcher plus est utile, sans chiffre magique.","Il faut marcher dix mille pas, pas un de moins.","La marche est mauvaise pour le dos."],"Число не волшебное, а ходьба полезна."],
+  ["@tf","Karim dit que dix mille pas est une loi de la médecine.",false,"Он отвечает: non."],
+  ["@pick","Qui pose la question à Karim ?","Кто задаёт вопрос?",["Inès","Nina","Colette"],"Слова demande Inès идут после вопроса."],
+  ["@pick","Quel conseil donne le texte ?","Какой совет есть в тексте?",["prendre l'escalier","acheter une montre","courir toute la nuit"],"Один из советов: prenez l'escalier."],
+  ["@tf","D'après le texte, la marche est bonne aussi pour le moral.",true,"Перечислены cœur, dos и moral."],
+  ["@pick","Почему про Колетт смешно?",null,["Она проходит всего двенадцать шагов","Она прошла десять тысяч шагов","Она носит спортивные часы"],"Маршрут: от дивана до миски."],
+  ["pairs",[["un pas","шаг"],["la santé","здоровье"],["un mythe","миф"],["un objectif","цель"],["le cœur","сердце"]]],
+  ["gap","La marche est {bonne} pour la {santé}.","Ходьба полезна для здоровья.",["bon","pas"],"Marche женского рода: bonne."],
+  ["build","Vous devriez descendre une station plus tôt.","Вам бы выйти на станцию раньше.",["de","tard"],"После devriez — инфинитив."],
+  ["listen","Ajoutez seulement quelques minutes.","Что советуют?",["Добавить всего несколько минут","Ходить ровно минуту","Ничего не менять"],"Seulement — только, всего."],
+  ["fix","Marcher est bon pour la moral.","la","le","Ходьба поднимает настроение.","Le moral — настрой; la morale — это мораль."],
+  ["tr","Я стараюсь ходить каждый день.",["J'essaie de marcher tous les jours.","J'essaie de marcher chaque jour."],"Essayer de + инфинитив."]
+ ]},
+{"id":"a2-19-10","type":"write","goal":"Посоветовать, как лучше спать",
+ "new":[
+  ["word","un couche-tard","полуночник, «сова»","Hugo est un vrai couche-tard.","Юго — настоящая сова."],
+  ["word","le sommeil","сон","Le sommeil est important.","Сон важен.","lune"],
+  ["word","un écran","экран","Pas d'écran au lit !","Никаких экранов в постели!","ordinateur"],
+  ["word","s'endormir","засыпать","Je m'endors avec un livre.","Я засыпаю с книгой.","livre"]
+ ],
+ "compose":{"kind":"message","task":"Ваш друг ложится под утро и весь день зевает. Напишите ему сообщение: посочувствуйте и дайте три мягких совета.","min":35,"max":80,"check":[["Приветствие",["salut","coucou","bonjour","cher","chère"]],["Мягкий совет",["tu devrais","tu pourrais"]],["Сон",["dormir","sommeil","coucher","t'endormir","lit"]],["Экран или напитки",["écran","téléphone","café","tisane","livre"]],["Пожелание",["bonne nuit","courage","bises","à demain","repose-toi"]]],"self":["Есть ли три разных совета?","Использованы ли devrais или pourrais?","Стоит ли инфинитив после devrais без de?","Звучит ли сообщение дружелюбно?"],"model":"Coucou Hugo ! Tu as l'air très fatigué. Tu devrais te coucher avant minuit. Tu pourrais aussi laisser ton téléphone dans la cuisine et lire un livre au lit. Et ne bois pas de café le soir ! Bonne nuit et courage.","modelRu":"Привет, Юго! Вид у тебя очень усталый. Тебе бы ложиться до полуночи. А ещё можно оставлять телефон на кухне и читать в постели. И не пей кофе вечером! Спокойной ночи и держись."},
+ "tasks":[
+  ["pick","Hugo se couche à quatre heures. C'est un ___ .","Юго ложится в четыре утра. Настоящий полуночник.",["couche-tard","lève-tôt","gardien de phare"],"Couche-tard — тот, кто поздно ложится."],
+  ["pairs",[["le sommeil","сон"],["un écran","экран"],["s'endormir","засыпать"],["une tisane","травяной чай"]]],
+  ["gap","Tu {devrais} éteindre ton {écran} plus tôt.","Выключай-ка экран пораньше.",["devriez","sommeil"],"С tu — devrais; éteindre можно экран."],
+  ["build","Tu pourrais lire avant de dormir.","Можно почитать перед сном.",["à","pour"],"Avant de + инфинитив."],
+  ["fix","Ne bois pas du café le soir.","du","de","Не пей кофе по вечерам.","После отрицания — de."],
+  ["listen","Je n'arrive pas à m'endormir.","В чём проблема?",["Не получается заснуть","Не получается проснуться","Нет времени на сон"],"Ne pas arriver à — не получаться."],
+  ["tr","Тебе бы ложиться раньше.",["Tu devrais te coucher plus tôt.","Tu devrais aller au lit plus tôt.","Vous devriez vous coucher plus tôt."],"Se coucher — ложиться; plus tôt — раньше."],
+  ["order",["À huit heures, je dîne.","À dix heures, je range mon téléphone.","À onze heures, je lis un peu au lit.","Vers minuit, je m'endors."],"Порядок подсказывают часы: от ужина до полуночи."],
+  ["tf","« Repose-toi » — это совет отдохнуть.",true,"Se reposer в повелительном."],
+  ["pick","Comment finir un message à un ami fatigué ?","Как закончить сообщение другу?",["Bonne nuit et courage !","Veuillez agréer, Monsieur.","Bon appétit et merci !"],"Другу пишут тепло и по делу."],
+  ["dict","Le sommeil, c'est très important.","Сон очень важен.","Sommeil: двойное m, на конце -eil."]
+ ]}
+]

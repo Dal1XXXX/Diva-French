@@ -1,0 +1,238 @@
+[
+{"id":"a2-n6","type":"words","goal":"Спросить дорогу и понять ответ",
+ "new":[
+  ["word","tout droit","прямо","Allez tout droit.","Идите прямо."],
+  ["word","à gauche","налево","La boulangerie est à gauche.","Булочная слева."],
+  ["word","à droite","направо","Le métro est à droite.","Метро справа."],
+  ["word","le carrefour","перекрёсток","Au carrefour, regardez bien.","На перекрёстке смотрите внимательно."],
+  ["word","traverser","переходить (улицу)","Il faut traverser la rue.","Нужно перейти улицу."],
+  ["word","tourner","поворачивать","Vous devez tourner ici.","Вам надо повернуть здесь."],
+  ["word","le feu","светофор","Arrêtez-vous au feu.","Остановитесь у светофора."],
+  ["word","loin","далеко","C'est loin d'ici ?","Это далеко отсюда?"]
+ ],
+ "tasks":[
+  ["pick","Вы ищете Лувр. Как вежливо начать разговор с прохожим?",null,["Excusez-moi, je cherche le Louvre.","Allez, je cherche le Louvre.","Merci, au revoir, le Louvre."],"Сначала извинение, потом что вы ищете."],
+  ["pairs",[["tout droit","прямо"],["à gauche","налево"],["à droite","направо"],["le carrefour","перекрёсток"],["traverser","переходить"],["le feu","светофор"]]],
+  ["listen","C'est à cinq minutes à pied.","Что говорит прохожий?",["Пешком пять минут","На метро пять остановок","До пятого дома"],"À pied — пешком."],
+  ["gap","Excusez-moi, c'est {loin} d'ici ? Non, c'est tout {près}.","Извините, это далеко? Нет, совсем рядом.",["droite","loup"],"Loin — далеко, tout près — совсем рядом."],
+  ["pick","«Tout droit» и «à droite» — в чём разница?",null,["прямо — и направо","направо — и прямо","обе значат «направо»"],"Droit без e и без à — это «прямо»."],
+  ["build","Vous savez où est le métro Saint-Paul ?","Вы знаете, где метро Сен-Поль?",["ou","a"],"Où с ударением — «где», без него — «или»."],
+  ["img","rue: femme debout, panneau droite femme","Что видит прохожая?",["Un panneau à côté d'elle","Un banc devant elle","Un vélo derrière elle"],"Panneau — указатель; à côté de — рядом с."],
+  ["fix","La boulangerie est à gauche de cinéma.","de","du","Булочная слева от кинотеатра.","Предлог de и артикль le сливаются: du cinéma."],
+  ["order",["Excusez-moi, je cherche la place des Vosges.","Allez tout droit jusqu'au feu.","Puis tournez à droite.","Merci beaucoup, bonne journée !"],"Вопрос, первый шаг, второй шаг, благодарность."],
+  ["tr","Это далеко отсюда?",["C'est loin d'ici ?","Est-ce que c'est loin d'ici ?"],"Loin d'ici — «далеко отсюда»."],
+  ["dict","Traversez au carrefour.","Переходите на перекрёстке.","Carrefour: две r, ou читается [у]."]
+ ]},
+{"id":"a2-03-02","type":"grammar","goal":"Дать указание: идите, не ходите",
+ "new":[
+  ["rule","Повелительное наклонение","Берём форму tu, nous или vous и убираем подлежащее. У глаголов на -er в форме tu пропадает s.",[["Prends le bus.","Садись на автобус."],["Prenons à gauche.","Давайте свернём налево."],["Prenez la deuxième rue.","Сверните на вторую улицу."],["Tourne ici.","Поверни здесь."]]],
+  ["rule","Не делайте этого","Отрицание обнимает глагол: ne … pas. Два важных исключения: être → sois, soyez; avoir → aie, ayez.",[["Ne traversez pas.","Не переходите."],["Ne tourne pas là.","Не поворачивай там."],["Soyez prudents !","Будьте осторожны!"],["N'ayez pas peur.","Не бойтесь."]]]
+ ],
+ "tasks":[
+  ["pick","Карим объясняет незнакомой даме дорогу : « ___ la première rue à gauche. »","«Сверните на первую улицу слева».",["Prenez","Prends","Prenons"],"Даме говорят «вы»."],
+  ["conj","tourner","impératif",[["(tu)","tourne"],["(nous)","tournons"],["(vous)","tournez"]],"У -er в форме tu нет s."],
+  ["fix","Louis, ne traverses pas sans regarder !","traverses","traverse","Луи, не переходи не глядя!","Повелительное с tu у -er — без s."],
+  ["listen","Continuez jusqu'à la fontaine.","Что просят сделать?",["Идти дальше до фонтана","Остановиться у фонтана сейчас","Обойти фонтан справа"],"Continuer — продолжать путь, jusqu'à — до."],
+  ["gap","Ne {prenez} pas le bus, {allez} à pied.","Не садитесь в автобус, идите пешком.",["prendre","allons"],"Обращение на «вы»: prenez, allez."],
+  ["tf","В приказе « Allez tout droit » нет подлежащего.",true,"В повелительном vous не произносится."],
+  ["build","N'ayez pas peur du carrefour.","Не бойтесь перекрёстка.",["Ne","de"],"Перед гласной ne сжимается в n'."],
+  ["pairs",[["Viens !","Иди сюда!"],["Venez !","Идите сюда!"],["Venons !","Давайте придём!"],["Ne viens pas !","Не приходи!"],["Sois là !","Будь там!"]]],
+  ["pick","Друг опаздывает. Что ему написать?",null,["Ne sois pas en retard !","Ne soyons pas un retard !","N'es pas en retard !"],"У être особая форма: sois."],
+  ["tr","Поверни направо у светофора.",["Tourne à droite au feu.","Au feu, tourne à droite."],"С tu — tourne без s; au feu — у светофора."],
+  ["dict","Passez devant la mairie.","Пройдите мимо мэрии.","Passer devant — «пройти мимо»."]
+ ]},
+{"id":"a2-03-03","type":"words","goal":"Проехать на метро с пересадкой",
+ "new":[
+  ["word","la ligne","линия","Prenez la ligne 1.","Садитесь на первую линию.","metro"],
+  ["word","la direction","направление","Quelle direction, La Défense ?","Какое направление — Дефанс?"],
+  ["word","la station","станция метро","Descendez à la station Bastille.","Выходите на станции «Бастилия»."],
+  ["word","la correspondance","пересадка","Il y a une correspondance à Châtelet.","На «Шатле» есть пересадка."],
+  ["word","descendre","выходить (из транспорта)","Je descends à Concorde.","Я выхожу на «Конкорд»."],
+  ["word","monter","садиться, входить","Montez dans le train.","Садитесь в поезд."],
+  ["word","le quai","платформа","Attendez sur le quai.","Ждите на платформе."],
+  ["word","le ticket","билет на метро","Gardez bien votre ticket.","Не выбрасывайте билет.","billet"]
+ ],
+ "tasks":[
+  ["pick","На схеме метро направление обозначают названием…",null,["конечной станции","следующей станции","самой большой площади"],"Direction La Défense: конец линии в эту сторону."],
+  ["pairs",[["la correspondance","пересадка"],["descendre","выходить"],["monter","садиться"],["le quai","платформа"],["la direction","направление"]]],
+  ["listen","Changez à Châtelet et prenez la ligne 4.","Что нужно сделать?",["Пересесть на «Шатле»","Выйти в город у «Шатле»","Проехать четыре остановки"],"Changer — пересесть; ligne 4 — номер линии."],
+  ["gap","Vous {montez} à Saint-Paul et vous {descendez} à Concorde.","Садитесь на «Сен-Поль», выходите на «Конкорд».",["traversez","descends"],"Монтируемся в вагон — monter, выходим — descendre."],
+  ["order",["Prendre un ticket","Attendre sur le quai","Monter dans le train","Descendre à la bonne station"],"Билет, платформа, посадка, выход."],
+  ["pick","De Saint-Paul à Bastille, vous prenez la ligne 1, direction ___.","От «Сен-Поль» до «Бастилии» по первой линии —",["Château de Vincennes","La Défense","Concorde"],"Бастилия к востоку; конечная там — Венсенский замок."],
+  ["build","Il y a une correspondance avec la ligne 4 ?","Есть пересадка на четвёртую линию?",["à","un"],"Пересадка на линию — correspondance avec la ligne."],
+  ["tf","«Je descends à la prochaine» значит, что человек выходит на следующей станции.",true,"La prochaine — следующая (station)."],
+  ["fix","Je descend à la station Bastille.","descend","descends","Я выхожу на станции «Бастилия».","С je на конце ds."],
+  ["tr","Пересадки нет, это напрямую.",["Il n'y a pas de correspondance, c'est direct."],"После pas вместо une — de."],
+  ["dict","Attention à la marche !","Осторожно, ступенька!","La marche — ступенька; так говорят в транспорте."]
+ ]},
+{"id":"a2-03-04","type":"listen","goal":"Проследить маршрут по подсказкам",
+ "new":[
+  ["word","la voix","голос","Le GPS a une voix calme.","У навигатора спокойный голос."],
+  ["word","le rond-point","круговой перекрёсток","Au rond-point, continuez.","На круге продолжайте прямо."],
+  ["word","demi-tour","разворот","Faites demi-tour.","Развернитесь.","voiture"],
+  ["word","arrivé","прибывший","Vous êtes arrivé.","Вы прибыли."]
+ ],
+ "audio":[
+  ["f","Dans cent mètres, tournez à gauche.","Через сто метров поверните налево."],
+  ["m","À gauche ? Mais c'est une rue à sens unique !","Налево? Но там одностороннее движение!"],
+  ["f","Tournez à gauche.","Поверните налево."],
+  ["m","Non, je continue tout droit. Paul, qu'est-ce qu'on fait ?","Нет, еду прямо. Поль, что делаем?"],
+  ["m","Écoute la dame. Elle a toujours raison.","Слушайся даму. Она всегда права."],
+  ["f","Faites demi-tour.","Развернитесь."],
+  ["m","Au rond-point, alors. Et maintenant ?","Значит, на круге. А теперь?"],
+  ["f","Prenez la deuxième sortie, puis allez tout droit.","Поезжайте по второму съезду, затем прямо."],
+  ["m","Regarde, il y a une grande place et une fontaine.","Смотри, большая площадь и фонтан."],
+  ["f","Vous êtes arrivé. Votre destination est à droite.","Вы прибыли. Пункт назначения справа."],
+  ["m","À droite, c'est une boulangerie. Et moi, je cherche le garage !","Справа булочная. А я ищу гараж!"],
+  ["m","La dame a raison : moi, je cherche des croissants.","Дама права: я-то ищу круассаны."]
+ ],
+ "tasks":[
+  ["@pick","Кто разговаривает в записи?",null,["Двое мужчин и навигатор","Полицейский и прохожая","Гид и туристы"],"Женский голос только командует, мужчины спорят."],
+  ["@pick","Что ищет водитель?",null,["Гараж","Булочную","Фонтан"],"Водитель прямо говорит: je cherche le garage."],
+  ["@tf","Водитель сразу послушно поворачивает налево.",false,"Он отвечает: je continue tout droit."],
+  ["pairs",[["la voix","голос"],["la sortie","выход, съезд"],["demi-tour","разворот"],["à sens unique","односторонний"],["avoir raison","быть правым"]]],
+  ["@pick","Au rond-point, quelle sortie faut-il prendre ?","Какой съезд нужен на круге?",["la deuxième","la première","la dixième"],"Навигатор: prenez la deuxième sortie."],
+  ["@order",["Просьба повернуть налево","Водитель едет прямо","Требование развернуться","Сообщение о прибытии"],"Маршрут: налево, отказ, разворот, финиш."],
+  ["@pick","Почему доволен Поль?",null,["Он хотел круассанов","Он нашёл гараж","Он выиграл спор о фонтане"],"Последняя реплика: je cherche des croissants."],
+  ["listen","Faites demi-tour dès que possible.","Что советуют?",["Развернуться, когда получится","Сбавить скорость на круге","Остановиться справа у дома"],"Dès que possible — как только получится."],
+  ["gap","Au rond-point, {prenez} la troisième {sortie}.","На круге — третий съезд.",["faites","station"],"Prendre la sortie — съехать с круга."],
+  ["build","Cette voix a toujours raison.","Этот голос всегда прав.",["est","ce"],"«Быть правым» — avoir raison."],
+  ["tr","Поезжайте прямо до площади.",["Allez tout droit jusqu'à la place.","Continuez tout droit jusqu'à la place."],"Jusqu'à — «до»."]
+ ]},
+{"id":"a2-03-05","type":"grammar","goal":"Сказать, откуда и куда иду",
+ "new":[
+  ["rule","Куда и где: à","À сливается с артиклем: à + le = au, à + les = aux. À la и à l' не меняются.",[["Je vais au musée.","Я иду в музей."],["Il est à la gare.","Он на вокзале."],["Nous allons à l'hôtel.","Мы идём в отель."],["Elle va aux toilettes.","Она идёт в туалет."]]],
+  ["rule","Откуда: de","De + le = du, de + les = des. К людям ходят и от людей приходят с chez.",[["Je viens du bureau.","Я иду с работы."],["Elle sort de la piscine.","Она выходит из бассейна."],["Il rentre de chez Paul.","Он возвращается от Поля."],["Je vais chez le médecin.","Я иду к врачу."]]]
+ ],
+ "tasks":[
+  ["pick","Леа пишет маме : « Je sors ___ cinéma. »","«Выхожу из кино».",["du","au","de"],"Откуда — de, а de + le = du."],
+  ["pick","Карим закончил смену : « Je rentre ___ l'hôpital. »","«Возвращаюсь из больницы».",["de","du","à la"],"Перед l' предлог de не сливается."],
+  ["gap","Le matin, je vais {à} la boulangerie, puis {chez} Inès.","Утром иду в булочную, потом к Инес.",["au","de"],"Место — à la, человек — chez."],
+  ["fix","Nina vient de studio.","de","du","Нина идёт из студии.","Studio мужского рода: de + le = du."],
+  ["listen","Il revient des Vosges.","Откуда он возвращается?",["Из Вогезов","В Вогезы","Из одного дома"],"Des = de + les: откуда."],
+  ["pairs",[["au marché","на рынок"],["du marché","с рынка"],["chez moi","ко мне"],["de chez moi","от меня"],["à la maison","домой"]]],
+  ["build","À midi, les enfants sortent de l'école.","В полдень дети выходят из школы.",["du","la"],"École начинается с гласной: de l'."],
+  ["tf","«Je vais chez la boulangerie» — правильная фраза.",false,"Chez — только к людям: chez le boulanger, но à la boulangerie."],
+  ["img","rue: femme marche, immeuble gauche femme, arbre droite femme","Что происходит?",["Elle passe entre un immeuble et un arbre.","Elle dort devant un immeuble.","Elle est assise sous un arbre."],"Женщина идёт: слева дом, справа дерево."],
+  ["tr","Я иду из мастерской домой.",["Je rentre de l'atelier à la maison.","Je vais de l'atelier à la maison.","Je rentre de l'atelier chez moi."],"De l'atelier — откуда, à la maison — куда."],
+  ["dict","On va au parc ou aux Halles ?","Пойдём в парк или в Ле-Аль?","Aux Halles — связка со звуком [з] не делается."]
+ ]},
+{"id":"a2-n17","type":"grammar","goal":"Понять правила и объяснить их",
+ "new":[
+  ["rule","Нужно, можно, нельзя","После il faut, on peut, je dois ставят глагол в начальной форме.",[["Il faut partir.","Надо идти."],["On peut entrer.","Можно войти."],["Il ne faut pas crier.","Нельзя кричать."],["Je dois travailler.","Мне надо работать."]]],
+  ["rule","Interdit и obligatoire","Il est interdit de + глагол — запрещено. Il est obligatoire de + глагол — обязательно.",[["Il est interdit de fumer.","Курить запрещено."],["Le casque est obligatoire.","Шлем обязателен."],["C'est permis.","Это разрешено."]]],
+  ["word","la règle","правило","Voici la règle du jardin.","Вот правило сада."],
+  ["word","le conseil","совет","Un petit conseil : arrivez tôt.","Маленький совет: приходите пораньше."]
+ ],
+ "tasks":[
+  ["pick","В библиотеке Монсьё Блан шепчет : « Ici, il ___ parler doucement. »","«Здесь надо говорить тихо».",["faut","fait","peut"],"«Надо» без указания кому — il faut."],
+  ["conj","devoir","présent",[["je","dois"],["tu","dois"],["il / elle","doit"],["nous","devons"],["ils / elles","doivent"]],"Основа меняется: doi-, dev-, doiv-."],
+  ["gap","Il est interdit {de} nourrir les pigeons, mais on {peut} les regarder.","Кормить голубей запрещено, но смотреть можно.",["à","peux"],"Interdit de + глагол; с on — peut."],
+  ["fix","Nous devons réservons une table.","réservons","réserver","Нам нужно забронировать столик.","После devoir второй глагол стоит в начальной форме."],
+  ["pairs",[["obligatoire","обязательно"],["interdit","запрещено"],["permis","разрешено"],["la règle","правило"],["le conseil","совет"]]],
+  ["listen","On ne peut pas entrer avec un vélo.","Что запрещено?",["Входить с велосипедом","Кататься на велосипеде вдали","Оставлять велосипед у входа"],"Entrer avec — входить вместе с чем-то."],
+  ["build","Il ne faut pas courir dans le musée.","В музее нельзя бегать.",["de","à"],"Ne … pas обнимает faut."],
+  ["tf","«Il ne faut pas» значит «не обязательно».",false,"Это запрет: «нельзя». «Не обязательно» — ce n'est pas obligatoire."],
+  ["pick","Карим советует другу с кашлем : « Tu ___ boire de l'eau. »","«Тебе надо пить воду».",["dois","faut","doit"],"С tu — dois; faut бывает только с il."],
+  ["tr","Здесь нельзя курить.",["Il est interdit de fumer ici.","On ne peut pas fumer ici.","Il ne faut pas fumer ici.","Ici, il est interdit de fumer."],"Подходят все три конструкции запрета."],
+  ["dict","Vous devez attendre votre tour.","Вам нужно дождаться своей очереди.","Votre tour — «ваша очередь»."]
+ ]},
+{"id":"a2-03-07","type":"read","goal":"Разобраться в табличках сквера",
+ "new":[
+  ["word","le panneau","табличка, указатель","Lisez le panneau à l'entrée.","Прочитайте табличку у входа.","panneau"],
+  ["word","nourrir","кормить","Ne nourrissez pas les pigeons.","Не кормите голубей.","oiseau"],
+  ["word","en laisse","на поводке","Les chiens sont en laisse.","Собаки на поводке.","chien"],
+  ["word","la poubelle","урна, мусорное ведро","Il y a une poubelle près du banc.","Возле скамейки есть урна."],
+  ["word","à partir de","начиная с","Ouvert à partir de huit heures.","Открыто с восьми."]
+ ],
+ "text":{"title":"Square des Trois Moineaux : règlement","lines":[
+  ["Bienvenue dans notre petit square !","Добро пожаловать в наш скверик!"],
+  ["Le jardin est ouvert tous les jours à partir de huit heures.","Сад открыт каждый день с восьми часов."],
+  ["Il ferme à la tombée de la nuit : le gardien siffle deux fois.","Закрывается с наступлением темноты: смотритель свистит дважды."],
+  ["Les chiens sont acceptés, mais en laisse.","С собаками можно, но на поводке."],
+  ["Les vélos doivent rester à l'entrée ; les enfants de moins de six ans peuvent garder leur trottinette.","Велосипеды остаются у входа; дети младше шести лет могут не расставаться с самокатом."],
+  ["Il est interdit de nourrir les pigeons. Oui, même avec un tout petit morceau de croissant.","Кормить голубей запрещено. Да, даже крошечным кусочком круассана."],
+  ["On peut pique-niquer sur la pelouse, sauf en hiver : l'herbe se repose.","Пикники на газоне разрешены, кроме зимы: трава отдыхает."],
+  ["Il faut mettre les papiers dans les poubelles.","Бумажки нужно бросать в урны."],
+  ["La musique est permise, à condition de ne pas réveiller Monsieur Dupuis, qui dort sur le troisième banc.","Музыка разрешена, если не будить месье Дюпюи, который спит на третьей скамейке."],
+  ["Merci, et bonne promenade !","Спасибо и приятной прогулки!"]
+ ],"gl":{"à la tombée de la nuit":"с наступлением темноты","siffle":"свистит","une trottinette":"самокат","sauf":"кроме","à condition de":"при условии, что"}},
+ "tasks":[
+  ["@pick","Что это за текст?",null,["Правила сквера","Меню пикника","Расписание автобусов"],"Règlement и перечень разрешений и запретов."],
+  ["@pick","Comment sait-on que le jardin ferme ?","Как узнать, что сад закрывается?",["Le gardien siffle.","Une cloche sonne huit fois.","Les pigeons partent."],"Смотритель свистит два раза."],
+  ["@tf","С собакой в сквер нельзя.",false,"Можно, но en laisse — на поводке."],
+  ["@pick","Кому можно оставить при себе самокат?",null,["Ребёнку пяти лет","Подростку","Любому взрослому"],"Moins de six ans — младше шести."],
+  ["@tf","Зимой на газоне не устраивают пикники.",true,"Sauf en hiver: трава отдыхает."],
+  ["@pick","Qu'est-ce qu'on ne doit pas faire avec un croissant ?","Чего нельзя делать с круассаном?",["le donner aux pigeons","le manger sur la pelouse","l'apporter dans le square"],"Запрет касается только кормления голубей."],
+  ["pairs",[["la poubelle","урна"],["en laisse","на поводке"],["nourrir","кормить"],["sauf","кроме"],["le banc","скамейка"]]],
+  ["gap","La musique est {permise}, mais il ne faut pas {réveiller} Monsieur Dupuis.","Музыка разрешена, но нельзя будить месье Дюпюи.",["permis","dort"],"Musique женского рода: permise."],
+  ["fix","Il est interdit à nourrir les pigeons.","à","de","Кормить голубей запрещено.","Il est interdit de + инфинитив."],
+  ["build","Le jardin est ouvert à partir de huit heures.","Сад открыт начиная с восьми часов.",["pour","des"],"С такого-то часа — à partir de."],
+  ["tr","Мусор надо бросать в урну.",["Il faut mettre les déchets dans la poubelle.","Il faut mettre les papiers dans la poubelle."],"Il faut + инфинитив mettre."]
+ ]},
+{"id":"a2-03-08","type":"video","goal":"Узнать улицы и дворики района",
+ "yt":{"id":"kxeP4u_zasY","title":"1966 : balade dans le Marais 🍃 | Archive INA","author":"INA Paris Vintage","start":180,"end":342,"hint":"Это архив 1966 года, речь живая и быстрая: ловите знакомые слова. Ищите танцовщицу, площадь Вогезов и террасы кафе."},
+ "new":[
+  ["word","un quartier","квартал, район","Le Marais est un vieux quartier.","Маре — старинный квартал."],
+  ["word","une place","площадь","Nous traversons la place.","Мы переходим площадь."],
+  ["word","flâner","гулять не спеша","J'aime flâner le soir.","Я люблю бродить по вечерам."],
+  ["word","un impôt","налог","Il faut payer ses impôts.","Нужно платить налоги."],
+  ["word","tard","поздно","La boutique ferme tard.","Магазинчик закрывается поздно."]
+ ],
+ "tasks":[
+  ["@pick","Lily, la jeune danseuse, vient d'où ?","Откуда юная танцовщица Лили?",["des États-Unis","d'Italie","de Russie"],"В ролике её называют американкой двадцати лет."],
+  ["@tf","Лили двадцать лет.",true,"Прислушайтесь к числу рядом со словом « Américaine »."],
+  ["@pick","La place des Vosges porte le nom d'un département. Pourquoi ?","Почему площадь названа в честь департамента?",["Il a payé ses impôts le premier.","Le roi est né dans ce département.","On y a trouvé les pierres de la place."],"Ключевое слово в рассказе — « impôts »."],
+  ["@tf","По вечерам во время фестиваля лавки на площади закрываются очень поздно.",true,"Слушайте : « les boutiques ne ferment que fort tard » — ne… que значит «только»."],
+  ["@pick","Qu'est-ce qu'on voit sur la place, le soir ?","Что есть на площади вечером?",["des terrasses de cafés","une grande plage","un marché aux poissons"],"В ролике говорят : « on est bien à la terrasse des cafés »."],
+  ["pairs",[["un quartier","квартал"],["une cour","двор"],["une ruelle","переулок"],["une façade","фасад"],["un toit","крыша"]]],
+  ["gap","Pour voir la cour, {poussez} la porte, puis {entrez}.","Чтобы увидеть двор, толкните дверь и войдите.",["tirez","sortez"],"Двор внутри, значит, в дверь входят. Это повелительное на vous."],
+  ["fix","Nous flânons sur le quartier.","sur","dans","Мы гуляем по кварталу.","«По кварталу» — dans le quartier: мы внутри него, а не на нём."],
+  ["build","Prenez la première ruelle à gauche.","Сверните в первый переулок налево.",["le","allez"],"La ruelle женского рода, отсюда la première."],
+  ["listen","Ne traversez pas la place, longez les arcades.","Что советуют сделать?",["Идти вдоль арок, не пересекая площадь","Перейти площадь и свернуть к аркам","Ждать под арками посреди площади"],"Ne… pas стоит при первом глаголе; longer — идти вдоль."],
+  ["tr","Мне нравится бродить по старым кварталам.",["J'aime flâner dans les vieux quartiers.","J'aime me promener dans les vieux quartiers.","J'adore flâner dans les vieux quartiers.","J'adore me promener dans les vieux quartiers."],"Vieux во множественном не меняется и стоит перед словом."],
+  ["dict","La boutique au coin de la place ferme tard.","Магазинчик на углу площади закрывается поздно.","Au coin de — на углу; tard пишется с немой d."]
+ ]},
+{"id":"a2-03-09","type":"write","goal":"Объяснить, как найти мою дверь",
+ "new":[
+  ["word","le livreur","курьер","Le livreur arrive à vélo.","Курьер едет на велосипеде.","velo"],
+  ["word","le code","код двери","Le code de la porte est 24B7.","Код двери 24B7."],
+  ["word","la cour","двор","Traversez la cour.","Пройдите через двор."],
+  ["word","au fond","в глубине, в конце","Mon escalier est au fond.","Мой подъезд в глубине."],
+  ["word","sonner","звонить в дверь","Sonnez deux fois.","Позвоните два раза.","porte"]
+ ],
+ "tasks":[
+  ["pick","Курьер стоит у запертой двери дома. Что ему нужно в первую очередь?",null,["le code","le quai","la monnaie"],"Дверь парижского дома часто открывают кодом."],
+  ["pairs",[["le livreur","курьер"],["la cour","двор"],["au fond","в глубине"],["sonner","звонить"],["l'escalier","лестница"]]],
+  ["listen","Je suis devant la porte bleue.","Где курьер?",["Перед синей дверью","За синей дверью","Под синим навесом"],"Devant — перед."],
+  ["gap","Entrez dans la {cour}, l'escalier B est au {fond} à gauche.","Войдите во двор, подъезд B в глубине слева.",["cours","fin"],"Cour без s — двор; au fond — в глубине."],
+  ["build","Ma porte est la deuxième à droite.","Моя дверь — вторая справа.",["deux","au"],"Порядковое: deuxième."],
+  ["order",["Faites le code","Traversez la cour","Montez au deuxième étage","Sonnez à la porte rouge"],"Снаружи внутрь: код, двор, этаж, звонок."],
+  ["fix","Ne sonnez pas, le bébé dormir.","dormir","dort","Не звоните, малыш спит.","Нужна личная форма: le bébé dort."],
+  ["tr","Позвоните мне, когда приедете.",["Appelez-moi quand vous arrivez.","Quand vous arrivez, appelez-moi."],"В повелительном moi ставят после глагола через дефис."],
+  ["pick","Как вежливо закончить сообщение курьеру?",null,["Merci et bon courage !","Bon appétit et bonne nuit !","Enchanté de rien !"],"Работающему человеку желают bon courage."],
+  ["dict","L'ascenseur ne marche pas.","Лифт не работает.","Ne marche pas — «не работает», не только «не ходит»."],
+  ["tf","Во фразе « Appelez-moi » дефис обязателен.",true,"Местоимение после повелительного пишут через дефис."]
+ ],
+ "compose":{"kind":"message","task":"Напишите курьеру, как найти вашу дверь: код, двор, этаж, чего делать не надо.","min":35,"max":70,"check":[["Приветствие",["bonjour","bonsoir","salut"]],["Код",["code"]],["Маршрут",["traversez","allez","montez","entrez","tournez","prenez"]],["Где дверь",["à gauche","à droite","au fond","étage","porte"]],["Благодарность",["merci"]]],"self":["Все указания в форме vous?","Шаги идут по порядку, как идёт курьер?","Есть ли вежливое «спасибо»?"],"model":"Bonjour ! Le code de la porte est 24B7. Entrez et traversez la cour. L'escalier C est au fond, à gauche. Montez au deuxième étage : ma porte est verte. Ne sonnez pas, mon chat a peur. Appelez-moi, s'il vous plaît. Merci et bon courage !","modelRu":"Здравствуйте! Код двери 24B7. Войдите и пройдите через двор. Подъезд C в глубине слева. Поднимитесь на второй этаж (по-нашему третий): моя дверь зелёная. Не звоните, мой кот боится. Позвоните мне, пожалуйста. Спасибо и удачи в работе!"}},
+{"id":"a2-03-10","type":"talk","goal":"Подсказать дорогу туристам",
+ "new":[
+  ["word","Je peux vous aider ?","Вам помочь?","Vous cherchez quelque chose ? Je peux vous aider ?","Что-то ищете? Вам помочь?"],
+  ["word","C'est tout près.","Это совсем рядом.","La place ? C'est tout près.","Площадь? Это совсем рядом."],
+  ["word","Suivez-moi.","Идите за мной.","J'y vais aussi, suivez-moi.","Мне туда же, идите за мной."],
+  ["word","Vous ne pouvez pas le manquer.","Мимо не пройдёте.","La colonne est là, vous ne pouvez pas la manquer.","Колонна там, мимо не пройдёте."]
+ ],
+ "tasks":[
+  ["say","Vous êtes perdus ? Je peux vous aider ?","Вы заблудились? Вам помочь?"],
+  ["pick","Туристы : « Nous cherchons la place de la Bastille. » Ваш ответ :",null,["C'est tout près, au bout de la rue.","C'est tout bon, au revoir.","C'est à quel nom ?"],"Отвечаем, где это: близко и в конце улицы."],
+  ["say","C'est tout près, à deux minutes.","Это рядом, в двух минутах."],
+  ["listen","On est perdus, on tourne en rond.","Что случилось?",["Люди заблудились и ходят кругами","Люди ищут круглую площадь","Люди опаздывают на поезд"],"Tourner en rond — ходить по кругу."],
+  ["say","Suivez la rue Saint-Antoine jusqu'à la colonne.","Идите по улице Сент-Антуан до колонны."],
+  ["order",["Excusez-moi, on est un peu perdus.","Pas de problème. Vous cherchez quoi ?","Le métro Saint-Paul.","Prenez à gauche, c'est juste là."],"Жалоба, уточнение, цель, указание."],
+  ["say","Vous ne pouvez pas la manquer.","Мимо неё не пройдёте."],
+  ["gap","Je vais par là aussi, {suivez}-{moi}.","Мне тоже туда, идите за мной.",["me","suivre"],"После повелительного — moi, а не me."],
+  ["say","Bonne visite et à bientôt !","Приятной экскурсии и до скорого!"],
+  ["pick","«Juste là» — это…",null,["прямо тут, совсем рядом","только завтра","очень далеко"],"Juste усиливает là: «вот здесь, рядом»."],
+  ["tr","Вы идёте не в ту сторону.",["Vous allez dans la mauvaise direction.","Vous n'allez pas dans la bonne direction."],"Mauvaise direction — не то направление."]
+ ]}
+]
