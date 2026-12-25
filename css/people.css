@@ -1,0 +1,44 @@
+/* Le petit café · жизнь персонажей: только transform и opacity, у анимируемых групп нет атрибута transform */
+.colette{display:block;overflow:visible}
+.c-body,.c-head,.c-ear,.c-tail,.c-lid,.c-lash,.c-wh,.c-in,.p-in,.p-top,.p-head,.p-eyes,.p-ges,.p-steam,.p-zzz path{transform-box:fill-box}
+/* Colette */
+.c-body{transform-origin:50% 100%;animation:c-breath 4.2s ease-in-out infinite}
+.c-head{animation:c-nod 4.2s ease-in-out infinite}
+.c-lid{animation:c-lid 6.5s ease-in-out infinite}
+.c-lash{transform-origin:50% 100%;animation:c-lash 6.5s ease-in-out infinite}
+.c-ear.r{transform-origin:45% 95%;animation:c-ear 7.3s ease-in-out infinite}
+.c-tail{transform-origin:0 100%;animation:c-tail 3.8s ease-in-out infinite}
+.c-wh{transform-origin:50% 50%;animation:c-wh 5.1s ease-in-out infinite}
+.c-happy .c-in{animation:c-hop .52s cubic-bezier(.3,.7,.4,1) 3}
+.c-happy .c-tail{animation-duration:1.5s}
+.c-sad .c-tail{animation-duration:7s}
+.c-surprise .c-in{transform-origin:50% 100%;animation:c-jump .45s ease-out}
+@keyframes c-breath{50%{transform:scale(1.008,1.018)}}
+@keyframes c-nod{50%{transform:translateY(-.7px)}}
+@keyframes c-lid{0%,84%,100%{transform:none}89%,93%{transform:translateY(17px)}}
+@keyframes c-lash{0%,84%,100%{transform:none}89%,93%{transform:translateY(2px) scaleY(-.62)}}
+@keyframes c-ear{0%,60%,72%,100%{transform:none}63%,69%{transform:rotate(-9deg)}66%{transform:rotate(5deg)}}
+@keyframes c-tail{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(7deg)}}
+@keyframes c-wh{0%,40%,60%,100%{transform:none}45%,55%{transform:scaleY(.86)}50%{transform:scaleY(1.1)}}
+@keyframes c-hop{40%{transform:translateY(-4px)}}
+@keyframes c-jump{0%{transform:scale(1.03,.95)}45%{transform:translateY(-5px) scale(.98,1.04)}}
+/* пар и сон */
+.p-steam{animation:p-steam 3.2s ease-in-out infinite}
+.p-zzz path{animation:p-zzz 3s ease-in-out infinite}.p-zzz path:nth-child(2){animation-delay:.35s}.p-zzz path:nth-child(3){animation-delay:.7s}
+@keyframes p-steam{0%{transform:translateY(2px);opacity:0}40%{opacity:1}100%{transform:translateY(-4px);opacity:0}}
+@keyframes p-zzz{0%,100%{transform:translateY(1.5px);opacity:.25}50%{transform:translateY(-1.5px);opacity:1}}
+/* актёры сцены */
+.actor .p-top{animation:p-breath 3.6s ease-in-out infinite}
+.actor .p-eyes{transform-origin:50% 50%;animation:p-blink 4.7s linear infinite}
+.talking .p-m0{animation:p-m0 .46s steps(1) infinite}
+.talking .p-m1{animation:p-m0 .46s steps(1) -.23s infinite}
+.talking .p-head,.talking .c-head{animation:p-nod 1.3s ease-in-out infinite}
+.talking .p-ges{animation:p-ges 1.7s ease-in-out infinite}
+.actor.enter .p-in,.actor.enter .c-in{animation:p-enter .9s ease-out both}
+@keyframes p-breath{50%{transform:translateY(-.6px)}}
+@keyframes p-blink{0%,94%,100%{transform:none}97%{transform:scaleY(.12)}}
+@keyframes p-m0{0%{opacity:1}50%,100%{opacity:0}}
+@keyframes p-nod{25%{transform:translateY(.9px)}60%{transform:translateY(-.8px)}}
+@keyframes p-ges{30%{transform:rotate(-5deg)}65%{transform:rotate(3deg)}}
+@keyframes p-enter{0%{transform:translate(-64px,0);opacity:0}22%{transform:translate(-46px,-4px);opacity:1}40%{transform:translate(-30px,0)}60%{transform:translate(-15px,-3px)}80%{transform:translate(-4px,0)}}
+@media (prefers-reduced-motion:reduce){.colette,.colette *,.pp *{animation:none!important}}

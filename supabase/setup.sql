@@ -131,3 +131,71 @@ grant execute on function public.is_admin() to authenticated;
 -- =============================================================
 insert into public.admins (email) values ('ВАШ_EMAIL@gmail.com')
 on conflict do nothing;
+
+
+-- =============================================================
+--  Дополнение (декабрь 2026): тексты учеников, экзамены
+-- =============================================================
+create table if not exists public.writings (
+  id bigint generated always as identity primary key,
+  student_id uuid not null default auth.uid() references public.students(id) on delete cascade,
+  lesson_id text not null check (char_length(lesson_id) <= 40),
+  title text check (char_length(title) <= 200),
+  body text not null check (char_length(body) between 1 and 8000),
+  words int default 0,
+  score int check (score between 0 and 100),
+  created_at timestamptz not null default now()
+);
+create index if not exists writings_student_idx on public.writings (student_id, created_at desc);
+create table if not exists public.exams (
+  id bigint generated always as identity primary key,
+  student_id uuid not null references public.students(id) on delete cascade,
+  level text not null check (level in ('A1','A2','B1','B2','C1','C2')),
+  parts jsonb not null, score int not null check (score between 0 and 100), passed boolean not null,
+  created_at timestamptz not null default now()
+);
+create index if not exists exams_student_idx on public.exams (student_id, created_at desc);
+alter table public.writings enable row level security;
+alter table public.exams enable row level security;
+drop policy if exists "writings read" on public.writings;
+drop policy if exists "writings insert" on public.writings;
+drop policy if exists "exams read" on public.exams;
+create policy "writings read" on public.writings for select to authenticated using (student_id = (select auth.uid()) or public.is_admin());
+create policy "writings insert" on public.writings for insert to authenticated with check (student_id = (select auth.uid()));
+create policy "exams read" on public.exams for select to authenticated using (student_id = (select auth.uid()) or public.is_admin());
+revoke all on public.writings, public.exams from anon, authenticated;
+grant select, insert on public.writings to authenticated;
+grant select on public.exams to authenticated;
+
+-- Экзамен засчитывает сервер: баллы 0–25 за часть, нужно 50 всего и не меньше 5 в каждой; открывает следующий уровень
+create or replace function public.submit_exam(p_level text, p_parts jsonb) returns json
+language plpgsql security definer set search_path to 'public' as $function$
+declare
+  uid uuid := auth.uid(); lv text[] := array['A1','A2','B1','B2','C1','C2'];
+  i int; k text; v numeric; total numeric := 0; ok boolean := true; nxt text; un text[];
+begin
+  if uid is null then raise exception 'not signed in'; end if;
+  i := array_position(lv, p_level);
+  if i is null then raise exception 'bad level'; end if;
+  select unlocked into un from public.students where id = uid;
+  if un is null or not (p_level = any(un)) then raise exception 'level is locked'; end if;
+  foreach k in array array['co','ce','pe','po'] loop
+    v := (p_parts ->> k)::numeric;
+    if v is null or v < 0 or v > 25 then raise exception 'bad part'; end if;
+    total := total + v; if v < 5 then ok := false; end if;
+  end loop;
+  ok := ok and total >= 50;
+  insert into public.exams (student_id, level, parts, score, passed)
+  values (uid, p_level, jsonb_build_object('co', p_parts->'co', 'ce', p_parts->'ce', 'pe', p_parts->'pe', 'po', p_parts->'po'), round(total)::int, ok);
+  if ok and i < 6 then
+    nxt := lv[i + 1];
+    if not (nxt = any(un)) then
+      perform set_config('app.exam_unlock', 'on', true);
+      update public.students set unlocked = array_append(unlocked, nxt) where id = uid;
+      perform set_config('app.exam_unlock', '', true);
+    end if;
+  end if;
+  return json_build_object('score', round(total)::int, 'passed', ok, 'unlocked', (select unlocked from public.students where id = uid));
+end $function$;
+revoke all on function public.submit_exam(text, jsonb) from public, anon;
+grant execute on function public.submit_exam(text, jsonb) to authenticated;

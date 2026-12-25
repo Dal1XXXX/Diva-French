@@ -1,0 +1,34 @@
+/* Le petit café · Париж: размеры и тихая жизнь картинок. Движение ступенчатое (steps) — как кукольный театр и почти без нагрузки. */
+.paris{display:block;width:100%;height:auto;overflow:hidden}
+.pa-hero{-webkit-mask-image:linear-gradient(#000 85%,transparent 99%);mask-image:linear-gradient(#000 85%,transparent 99%)}
+.pa-dist{-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}
+.pa-steam{opacity:.75}
+@media (prefers-reduced-motion:no-preference){
+.pa-cl,.pa-cl2,.pa-m1,.pa-m2,.pa-fl,.pa-tw,.pa-tw1,.pa-tw2,.pa-sw,.pa-steam,.pa-vane,.pa-tail,.pa-taild,.pa-mill,.pa-wat,.paris .colette{transform-box:fill-box;transform-origin:50% 50%}
+.pa-cl{animation:pa-dr 60s steps(150) infinite alternate}
+.pa-cl2{animation:pa-dr 44s steps(110) infinite alternate-reverse}
+.pa-m1{animation:pa-mi 26s steps(130) infinite alternate}
+.pa-m2{animation:pa-mi 34s steps(170) infinite alternate-reverse}
+.pa-fl{animation:pa-fl 5s steps(4) infinite}
+.pa-tw,.pa-tw1,.pa-tw2{animation:pa-tw 4.6s steps(9) infinite alternate}
+.pa-tw1{animation-delay:-1.7s}.pa-tw2{animation-delay:-3.1s;animation-duration:6s}
+.pa-sw{transform-origin:50% 0;animation:pa-sw 3.4s steps(14) infinite alternate}
+.pa-steam{animation:pa-st 3.8s steps(12) infinite}
+.pa-vane{animation:pa-va 9s steps(24) infinite alternate}
+.pa-tail{transform-origin:12% 4%;animation:pa-ta 2.8s steps(12) infinite alternate}
+.pa-taild{transform-origin:0 100%;animation:pa-ta 3.2s steps(12) infinite alternate}
+.pa-mill{animation:pa-mill 48s steps(384) infinite}
+.pa-wat{animation:pa-mi 9s steps(36) infinite alternate}
+.paris .colette{transform-origin:50% 100%}
+.paris .colette.hop{animation:pa-hop .5s ease-out}
+}
+@keyframes pa-dr{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
+@keyframes pa-mi{from{transform:translateX(-12px);opacity:.65}to{transform:translateX(12px);opacity:1}}
+@keyframes pa-fl{0%,100%{opacity:1}22%{opacity:.78}40%{opacity:.96}58%{opacity:.7}76%{opacity:.92}}
+@keyframes pa-tw{from{opacity:.2;transform:scale(.65)}to{opacity:1;transform:scale(1)}}
+@keyframes pa-sw{from{transform:rotate(-2.6deg)}to{transform:rotate(2.6deg)}}
+@keyframes pa-st{0%{transform:translateY(4px);opacity:0}35%{opacity:.85}100%{transform:translateY(-6px);opacity:0}}
+@keyframes pa-va{from{transform:scaleX(1)}to{transform:scaleX(.55)}}
+@keyframes pa-ta{from{transform:rotate(-5deg)}to{transform:rotate(8deg)}}
+@keyframes pa-mill{to{transform:rotate(360deg)}}
+@keyframes pa-hop{40%{transform:translateY(-7px) scale(.97,1.04)}75%{transform:translateY(0) scale(1.05,.94)}}

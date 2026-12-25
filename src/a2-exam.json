@@ -1,0 +1,100 @@
+{"parts":[
+{"k":"co","fr":"Compréhension de l'oral","ru":"Понимание на слух","pts":25,"blocks":[
+{"intro":"Объявления в общественных местах.","audio":[
+["f","Mesdames et messieurs, le train pour Nantes de quatorze heures dix partira avec vingt minutes de retard. Il partira voie sept et non voie trois. Merci de votre compréhension.","Дамы и господа, поезд на Нант в 14:10 отправится с опозданием на двадцать минут. Он отправится с седьмого пути, а не с третьего. Спасибо за понимание."],
+["m","Chers clients, votre magasin ferme ses portes dans un quart d'heure. Les caisses du premier étage sont déjà fermées. Merci de passer aux caisses du rez-de-chaussée.","Уважаемые покупатели, магазин закрывается через пятнадцать минут. Кассы на втором этаже уже закрыты. Пройдите, пожалуйста, к кассам на первом этаже."],
+["f","Votre attention, s'il vous plaît. Une écharpe verte a été trouvée devant la salle des peintures italiennes. Vous pouvez la récupérer à l'accueil du musée.","Внимание. Перед залом итальянской живописи найден зелёный шарф. Его можно забрать на стойке информации музея."]],
+"tasks":[
+["@pick","À quelle heure part le train pour Nantes ?","Во сколько отправляется поезд на Нант?",["À quatorze heures trente","À quatorze heures dix","À quatorze heures vingt"],"Время по расписанию плюс двадцать минут опоздания."],
+["@pick","De quelle voie part-il ?","С какого пути?",["De la voie sept","De la voie trois","De la voie dix"],"Прозвучало: voie sept et non voie trois."],
+["@pick","Où les clients peuvent-ils encore payer ?","Где покупатели ещё могут заплатить?",["Au rez-de-chaussée","Au premier étage","À l'extérieur"],"Кассы premier étage уже закрыты."],
+["@pick","Qu'est-ce qu'on a trouvé au musée ?","Что нашли в музее?",["Une écharpe","Un sac","Des lunettes"],"Une écharpe verte — зелёный шарф."]]},
+{"intro":"Сообщение на автоответчике.","audio":[
+["f","Salut Hugo, c'est Inès. Pour ce soir, il y a un petit changement. Le concert commence à vingt heures trente, mais je finis le travail plus tard que prévu.","Привет, Юго, это Инес. Насчёт сегодняшнего вечера: небольшое изменение. Концерт начинается в 20:30, но я заканчиваю работу позже, чем думала."],
+["f","On se retrouve donc directement devant la salle, et pas au restaurant. Est-ce que tu peux acheter deux sandwichs en chemin ?","Поэтому встречаемся сразу у зала, а не в ресторане. Можешь купить по дороге два сэндвича?"],
+["f","J'ai déjà les billets, ne t'inquiète pas. Et prends un pull : l'année dernière, il faisait très froid dans cette salle ! À tout à l'heure !","Билеты уже у меня, не волнуйся. И возьми свитер: в прошлом году в этом зале было очень холодно! До скорого!"]],
+"tasks":[
+["@pick","Pourquoi Inès appelle-t-elle ?","Зачем звонит Инес?",["Pour changer le lieu du rendez-vous","Pour annuler le concert","Pour inviter Hugo au restaurant"],"Встреча переносится: у зала, а не в ресторане."],
+["@tf","Hugo doit acheter les billets.",false,"Инес говорит: j'ai déjà les billets."],
+["@pick","Que doit acheter Hugo ?","Что должен купить Юго?",["Deux sandwichs","Deux billets","Un pull"],"Она просит купить сэндвичи по дороге."],
+["@pick","Pourquoi faut-il prendre un pull ?","Зачем брать свитер?",["Parce qu'il fait froid dans la salle","Parce qu'il va pleuvoir","Parce que le concert est dehors"],"Она вспоминает прошлый год: il faisait très froid."]]},
+{"intro":"Радио: Нина рассказывает о выходных.","audio":[
+["f","Bonjour à tous ! Ce week-end, le quartier du Marais fête le dessin. Samedi, une vingtaine d'ateliers d'artistes ouvrent leurs portes gratuitement, de onze heures à dix-neuf heures.","Всем привет! В эти выходные квартал Маре отмечает праздник рисунка. В субботу около двадцати мастерских художников бесплатно открывают двери с 11 до 19 часов."],
+["f","Dimanche matin, les enfants peuvent dessiner sur le sol de la grande cour avec des craies de couleur. Il faut s'inscrire avant vendredi, car il n'y a que cinquante places.","В воскресенье утром дети могут рисовать цветными мелками на земле большого двора. Записаться нужно до пятницы: мест всего пятьдесят."],
+["f","Et s'il pleut ? Pas de problème : tout le monde ira dessiner sous les arcades. Moi, j'y serai dimanche avec mon carnet. Venez me dire bonjour !","А если дождь? Не беда: все пойдут рисовать под аркады. Я буду там в воскресенье со своим блокнотом. Подходите поздороваться!"]],
+"tasks":[
+["@pick","De quoi parle Nina ?","О чём говорит Нина?",["D'une fête du dessin","D'un nouveau musée","D'un cours pour adultes"],"Le quartier du Marais fête le dessin."],
+["@pick","Combien coûte la visite des ateliers ?","Сколько стоит посещение мастерских?",["C'est gratuit","Vingt euros","Cinquante euros"],"Прозвучало слово gratuitement."],
+["@pick","Pourquoi faut-il s'inscrire vite ?","Почему нужно записаться быстро?",["Parce que les places sont limitées","Parce que c'est plus cher après","Parce que Nina part en voyage"],"Il n'y a que cinquante places — всего пятьдесят мест."],
+["@tf","S'il pleut, la fête est annulée.",false,"В дождь все идут под аркады."]]},
+{"intro":"Разговор в магазине.","audio":[
+["f","Bonjour, monsieur. Je peux vous aider ?","Здравствуйте. Вам помочь?"],
+["m","Oui, bonjour. J'ai acheté ce manteau samedi dernier, mais il est trop petit. Je voudrais l'échanger.","Да, здравствуйте. Я купил это пальто в прошлую субботу, но оно мало. Я бы хотел его обменять."],
+["f","Bien sûr. Vous avez le ticket de caisse ?","Конечно. Чек у вас с собой?"],
+["m","Oui, le voilà. Vous avez la taille au-dessus ?","Да, вот он. Есть на размер больше?"],
+["f","En gris, non, malheureusement. Mais il me reste un manteau bleu dans votre taille.","В сером, к сожалению, нет. Но осталось одно синее пальто вашего размера."],
+["m","Bleu… Ma femme va être contente, elle déteste le gris ! Je peux l'essayer ?","Синее… Жена обрадуется, она терпеть не может серый! Можно примерить?"],
+["f","Les cabines sont au fond, à gauche.","Примерочные в глубине зала, слева."]],
+"tasks":[
+["@pick","Quel est le problème avec le manteau ?","Что не так с пальто?",["Il est trop petit","Il est trop cher","Il est abîmé"],"Мужчина говорит: il est trop petit."],
+["@pick","Qu'est-ce que le client veut faire ?","Чего хочет покупатель?",["Échanger le manteau","Se faire rembourser","Acheter un cadeau"],"Je voudrais l'échanger — хочу обменять."],
+["@pick","Quelle couleur reste-t-il dans sa taille ?","Какой цвет остался в его размере?",["Le bleu","Le gris","Le noir"],"Серого нет, осталось синее."],
+["@tf","Sa femme aime beaucoup le gris.",false,"Elle déteste le gris — терпеть не может."]]}]},
+{"k":"ce","fr":"Compréhension des écrits","ru":"Понимание текстов","pts":25,"blocks":[
+{"intro":"Объявление на двери мастерской.","text":{"title":"Cours de dessin pour tous","lines":[
+["Vous avez envie de dessiner, mais vous n'osez pas ? Inès vous attend dans son atelier, au fond de la cour.","Хочется рисовать, но не решаетесь? Инес ждёт вас в своей мастерской в глубине двора."],
+["Les cours ont lieu le mardi et le jeudi, de 18 h 30 à 20 h 30. Groupes de huit personnes maximum.","Занятия по вторникам и четвергам с 18:30 до 20:30. Группы не больше восьми человек."],
+["Le premier cours est gratuit. Ensuite, dix séances coûtent 180 euros. Le papier et les crayons sont compris.","Первое занятие бесплатное. Затем десять занятий стоят 180 евро. Бумага и карандаши включены."],
+["Il n'y a pas de cours pendant les vacances scolaires.","Во время школьных каникул занятий нет."]]},
+"tasks":[
+["@pick","À qui s'adresse cette annonce ?","Кому адресовано объявление?",["Aux débutants et à tous les curieux","Aux artistes professionnels","Aux enfants seulement"],"Pour tous и «n'osez pas» — для всех, даже кто не решается."],
+["@pick","Que faut-il apporter ?","Что нужно принести?",["Rien : le matériel est compris","Du papier","Des crayons"],"Le papier et les crayons sont compris."],
+["@tf","On peut essayer une fois sans payer.",true,"Le premier cours est gratuit."]]},
+{"intro":"Письмо от хозяйки квартиры.","text":{"title":"Votre arrivée samedi","lines":[
+["Bonjour Karim, je suis heureuse de vous accueillir dans mon appartement ce week-end.","Здравствуйте, Карим, рада принять вас в своей квартире в эти выходные."],
+["Je ne serai pas là samedi, mais mon voisin du deuxième, Monsieur Blanc, vous donnera les clés. Il est chez lui à partir de 15 heures.","В субботу меня не будет, но ключи вам даст сосед с третьего этажа, месье Блан. Он дома с 15 часов."],
+["L'ascenseur est en panne depuis mardi. Je suis désolée : l'appartement est au cinquième étage !","Лифт не работает со вторника. Мне жаль: квартира на шестом этаже!"],
+["Avant de partir dimanche, fermez bien les fenêtres et laissez les clés dans la boîte aux lettres.","Перед отъездом в воскресенье закройте окна и оставьте ключи в почтовом ящике."],
+["Bon séjour ! Odette","Приятного отдыха! Одетта"]]},
+"tasks":[
+["@pick","Qui donne les clés à Karim ?","Кто даёт Кариму ключи?",["Le voisin","La propriétaire","Le gardien de l'immeuble"],"Mon voisin du deuxième vous donnera les clés."],
+["@pick","Quel problème y a-t-il dans l'immeuble ?","Какая проблема в доме?",["L'ascenseur ne marche pas","Il n'y a pas d'eau","La porte est cassée"],"L'ascenseur est en panne — лифт не работает."],
+["@pick","Où Karim doit-il laisser les clés dimanche ?","Где Карим должен оставить ключи в воскресенье?",["Dans la boîte aux lettres","Chez Monsieur Blanc","Sur la table"],"Последняя просьба хозяйки: dans la boîte aux lettres."]]},
+{"intro":"Правила в библиотеке.","text":{"title":"Bibliothèque du quartier : mode d'emploi","lines":[
+["L'inscription est gratuite. Apportez une pièce d'identité et une photo.","Запись бесплатная. Принесите удостоверение личности и фотографию."],
+["Vous pouvez emprunter dix livres et quatre films pour trois semaines.","Можно взять десять книг и четыре фильма на три недели."],
+["Vous n'avez pas fini votre livre ? Prolongez l'emprunt sur notre site, une seule fois.","Не дочитали книгу? Продлите срок на нашем сайте, но только один раз."],
+["Dans la salle de lecture, on ne téléphone pas et on ne mange pas. Les bouteilles d'eau fermées sont autorisées.","В читальном зале не говорят по телефону и не едят. Закрытые бутылки с водой разрешены."]]},
+"tasks":[
+["@pick","Combien de temps peut-on garder un livre au début ?","На сколько сначала выдают книгу?",["Trois semaines","Une semaine","Dix jours"],"Pour trois semaines."],
+["@tf","On peut prolonger un emprunt plusieurs fois.",false,"Une seule fois — только один раз."],
+["@pick","Qu'est-ce qui est permis dans la salle de lecture ?","Что разрешено в читальном зале?",["Une bouteille d'eau fermée","Un sandwich","Un appel rapide"],"Les bouteilles d'eau fermées sont autorisées."]]},
+{"intro":"Статья в районной газете.","text":{"title":"Le petit cinéma qui ne voulait pas fermer","lines":[
+["Il y a deux ans, le cinéma de Madame Odette était presque vide. Certains soirs, il n'y avait que trois spectateurs dans la salle.","Два года назад кинотеатр мадам Одетты почти пустовал. В некоторые вечера в зале было всего три зрителя."],
+["La propriétaire, quatre-vingts ans, voulait vendre. Puis des étudiants du quartier ont eu une idée : organiser chaque jeudi une soirée avec un film ancien, un débat et une soupe.","Восьмидесятилетняя хозяйка хотела продать его. Потом студентам квартала пришла идея: устраивать каждый четверг вечер со старым фильмом, обсуждением и супом."],
+["Le succès a été immédiat. Aujourd'hui, il faut réserver une semaine à l'avance.","Успех был мгновенным. Сегодня места надо бронировать за неделю."],
+["« Les gens viennent pour le film, mais ils restent pour parler », explique Odette. Elle ne pense plus à la retraite.","«Люди приходят на фильм, а остаются поговорить», — объясняет Одетта. О пенсии она больше не думает."]]},
+"tasks":[
+["@pick","De quoi parle l'article ?","О чём статья?",["D'un cinéma sauvé par son quartier","D'une école de cinéma","De la fermeture d'un cinéma"],"Кинотеатр хотели продать, но вечера его спасли."],
+["@pick","Qui a eu l'idée des soirées du jeudi ?","Кто придумал вечера по четвергам?",["Des étudiants","Madame Odette","Un réalisateur"],"Des étudiants du quartier ont eu une idée."],
+["@order",["Зал почти пустой","Хозяйка хочет продать кинотеатр","Студенты предлагают вечера с супом","Места бронируют за неделю"],"Порядок подсказывают слова il y a deux ans, puis, aujourd'hui."],
+["@tf","Odette veut bientôt prendre sa retraite.",false,"Elle ne pense plus à la retraite."]]}]},
+{"k":"pe","fr":"Production écrite","ru":"Письмо","pts":25,"blocks":[
+{"pts":13,"compose":{"kind":"journal","task":"Расскажите о вчерашнем дне, который пошёл не по плану: что случилось, где вы были, с кем и что почувствовали. 60–80 слов.","min":60,"max":110,
+"check":[["Время: вчера, сначала, потом",["hier","d'abord","ensuite","puis","enfin","après"]],["Прошедшее время",["j'ai","je suis allé","je suis arrivé","nous avons","on a","il a","elle a"]],["Описание в imparfait",["c'était","il y avait","il faisait","j'étais","était"]],["Чувство или мнение",["content","triste","surpris","fatigué","drôle","heureu","peur","déçu","génial"]]],
+"self":["Есть ли начало, середина и конец истории?","Согласовали ли вы причастия после être?","Поставили ли вы артикли перед существительными?","Перечитали ли вы текст вслух?"],
+"model":"Hier, je voulais passer une journée tranquille. D'abord, j'ai pris le métro pour aller au musée, mais il était fermé. Ensuite, il a commencé à pleuvoir et je n'avais pas de parapluie. Je suis entrée dans un petit café où il y avait beaucoup de monde. Une vieille dame m'a proposé une place à sa table. Nous avons parlé de cinéma pendant deux heures. Finalement, c'était la plus belle journée de la semaine et j'étais très contente.",
+"modelRu":"Вчера я хотела провести спокойный день. Сначала я поехала на метро в музей, но он был закрыт. Потом пошёл дождь, а зонта у меня не было. Я зашла в маленькое кафе, где было много людей. Пожилая дама предложила мне место за своим столиком. Мы два часа говорили о кино. В итоге это был лучший день недели, и я была очень довольна."}},
+{"pts":12,"compose":{"kind":"message","task":"Юго приглашает вас в субботу на свой концерт. Ответьте ему: поблагодарите, объясните, почему не можете прийти, и предложите встретиться в другой день. 60–80 слов.","min":60,"max":110,
+"check":[["Приветствие",["salut","bonjour","cher","coucou"]],["Благодарность",["merci","c'est gentil","ça me fait plaisir"]],["Отказ и причина",["je ne peux pas","impossible","malheureusement","désolé","dommage","parce que","car"]],["Предложение другого дня",["dimanche","lundi","mardi","mercredi","jeudi","vendredi","la semaine prochaine","on peut","si tu veux","ça te dit"]],["Прощание",["à bientôt","bises","bisous","amitiés","à plus","je t'embrasse"]]],
+"self":["Обратились ли вы на «ты» во всём письме?","Понятна ли причина отказа?","Есть ли конкретный день и место?","Есть ли вежливое прощание?"],
+"model":"Salut Hugo ! Merci beaucoup pour ton invitation, c'est très gentil. J'adore ta musique et je voulais vraiment venir. Malheureusement, je ne peux pas samedi parce que ma sœur arrive de Lyon et je dois aller la chercher à la gare. C'est vraiment dommage ! Si tu veux, on peut se voir mardi soir au petit café. Tu me raconteras ton concert et tu me joueras une chanson. Bonne chance pour samedi ! À bientôt, Inès",
+"modelRu":"Привет, Юго! Большое спасибо за приглашение, это очень мило. Я обожаю твою музыку и правда хотела прийти. К сожалению, в субботу не могу: из Лиона приезжает моя сестра, и мне нужно встретить её на вокзале. Очень жаль! Если хочешь, можем увидеться во вторник вечером в маленьком кафе. Расскажешь мне о концерте и сыграешь песню. Удачи в субботу! До скорого, Инес"}}]},
+{"k":"po","fr":"Production orale","ru":"Говорение","pts":25,"blocks":[
+{"speak":{"ru":"Беседа. Представьтесь: имя, город, занятие, семья, чем увлекаетесь и почему учите французский. Говорите около минуты.","points":["Назвал(а) имя, город и занятие","Рассказал(а) о семье или друзьях","Сказал(а), что люблю и почему","Объяснил(а), зачем учу французский","Говорил(а) связно, без долгих пауз"],
+"model":"Je m'appelle Dana, j'ai vingt-quatre ans et j'habite à Tachkent. Je travaille dans une agence de voyages. J'ai un frère qui est plus jeune que moi. Pendant mon temps libre, j'aime dessiner et regarder des films étranges. J'apprends le français parce que je voudrais vivre un an à Paris.","modelRu":"Меня зовут Дана, мне двадцать четыре года, я живу в Ташкенте. Работаю в туристическом агентстве. У меня есть младший брат. В свободное время люблю рисовать и смотреть странные фильмы. Я учу французский, потому что хотела бы год пожить в Париже."}},
+{"speak":{"ru":"Монолог. Расскажите о месте, которое вы любите: где оно, какое оно, что там делают и почему оно вам нравится. Говорите полторы минуты.","points":["Объяснил(а), где это место","Описал(а) его двумя-тремя прилагательными","Рассказал(а), что там делают","Вспомнил(а) случай из прошлого","Объяснил(а), почему люблю его"],
+"model":"Je vais vous parler d'un petit parc près de chez moi. Il est calme et plein de vieux arbres. Le matin, des gens y promènent leurs chiens et, le soir, des étudiants y jouent de la guitare. L'été dernier, j'y ai rencontré ma meilleure amie : elle dessinait un canard ! J'aime cet endroit parce que je m'y sens bien et que personne n'est pressé.","modelRu":"Я расскажу о маленьком парке рядом с домом. Он спокойный, там много старых деревьев. Утром люди гуляют там с собаками, а вечером студенты играют на гитаре. Прошлым летом я встретила там лучшую подругу: она рисовала утку! Я люблю это место, потому что мне там хорошо и никто никуда не спешит."}},
+{"speak":{"ru":"Диалог. Вы хотите пойти с другом в кино, но у вас разные вкусы. Предложите фильм, спросите его мнение, откажитесь от его варианта и договоритесь о времени и месте.","points":["Предложил(а) фильм","Спросил(а) мнение друга","Вежливо отказал(а) и объяснил(а) почему","Предложил(а) компромисс","Договорился(ась) о дне, времени и месте"],
+"model":"Ça te dit d'aller au cinéma samedi ? Il y a un vieux film en noir et blanc qui a l'air drôle. Qu'est-ce que tu en penses ? Un film d'action ? Non, désolée, il y a trop de bruit pour moi. On peut voir une comédie, comme ça on sera contents tous les deux. La séance est à vingt heures. On se retrouve à sept heures et demie devant le cinéma ?","modelRu":"Не хочешь в субботу в кино? Идёт старый чёрно-белый фильм, вроде смешной. Что думаешь? Боевик? Нет, извини, для меня слишком шумно. Можем посмотреть комедию, так будем довольны оба. Сеанс в восемь. Встретимся в половине восьмого у кинотеатра?"}}]}
+]}

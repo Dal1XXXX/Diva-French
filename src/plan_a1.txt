@@ -1,0 +1,199 @@
+@A1 | Montmartre | Монмартр
+# Place des Abbesses | Первые слова
+words | Les salutations | Приветствия | Поздороваться и попрощаться | a1-1
+grammar | Le verbe être | Глагол «быть» | Сказать, кто я и где я | a1-2
+words | L'alphabet et les accents | Алфавит и значки над буквами | Назвать своё имя по буквам
+grammar | Je m'appelle… | Меня зовут… | Представиться и спросить имя
+words | Les nombres 1–10 | Числа 1–10 | Посчитать чашки и назвать номер | a1-n1
+listen | Première rencontre | Первая встреча | Понять, как знакомятся двое в кафе
+grammar | Tu ou vous ? | «Ты» или «вы» | Выбрать вежливую форму обращения
+read | Trois badges | Три бейджа | Найти на бейдже имя, город и занятие
+video | Bonjour, Montmartre ! | Утро на площади | Узнать приветствия в живой сцене
+talk | Se présenter | Представиться вслух | Сказать о себе четыре фразы
+# Rue des Martyrs | Кто вы?
+words | Pays et nationalités | Страны и национальности | Сказать, откуда я
+grammar | Je, tu, il, elle, on… | Кто это делает | Заменить имя местоимением
+words | Les métiers | Профессии | Назвать своё занятие
+grammar | Étudiant, étudiante | Мужской и женский род | Сказать о мужчине и о женщине
+words | Les langues | Языки | Сказать, на каких языках говорю
+grammar | C'est, ce sont | «Это…» | Показать и назвать человека или вещь
+listen | Au cours de français | На курсах французского | Понять рассказ студентов о себе
+read | Le profil de Léa | Профиль Леа | Найти в профиле нужные сведения
+write | Remplir une fiche | Заполняем анкету | Написать о себе в анкете
+talk | D'où venez-vous ? | Откуда вы? | Расспросить собеседника о стране и занятии
+# Rue Lepic | В кафе
+words | Le menu | Меню | Узнать в меню напитки и десерты | a1-3
+grammar | Les articles | Артикли | Выбрать un, une, le, la | a1-4
+words | Commander | Делаем заказ | Заказать кофе и попросить счёт | a1-5
+listen | Au comptoir | У стойки | Понять, что заказывают гости
+grammar | Je voudrais, je prends | «Мне, пожалуйста…» | Вежливо попросить
+words | Chaud, froid, sucré | Какой он на вкус | Описать напиток и десерт
+listen | Ça fait combien ? | Сколько с меня? | Понять цену на слух
+read | La carte du café | Меню на стене | Выбрать по меню напиток и десерт
+write | Un mot pour la barista | Записка бариста | Написать заказ для друзей
+video | Un café, s'il vous plaît ! | Странный заказ | Проследить за заказом в сцене
+# Rue Durantin | Семья
+words | La famille | Семья | Назвать родных | a1-n2
+grammar | Le verbe avoir | Глагол «иметь» | Сказать, что у меня есть | a1-n3
+words | Les nombres de 11 à 69 | Числа до 69 | Назвать номер дома и телефон
+grammar | J'ai vingt ans | Сколько вам лет? | Спросить и назвать возраст
+grammar | Mon, ma, mes | Мой, моя, мои | Сказать, чьё это | a1-n4
+words | Les animaux | Животные | Рассказать о своём питомце
+listen | La photo de famille | Семейное фото | Понять, кто есть кто на фото
+listen | Un coup de fil à mamie | Звонок бабушке | Понять короткий разговор с бабушкой
+write | Ma famille en cinq phrases | Моя семья в пяти фразах | Написать о своей семье
+talk | Voici ma famille | Вот моя семья | Рассказать о семье по фотографии
+# Villa Léandre | Дом
+words | Les pièces de la maison | Комнаты | Назвать комнаты в доме
+grammar | Il y a | «Есть, находится» | Сказать, что где есть
+grammar | Sur, sous, dans | Где это лежит? | Объяснить, где лежит вещь
+words | Les meubles | Мебель | Описать обстановку
+grammar | Un chat, des chats | Один и много | Поставить слова во множественное число
+listen | L'appartement d'Inès | Квартира Инес | Представить квартиру по описанию
+listen | Où sont mes clés ? | Где мои ключи? | Понять, где искать вещь
+read | Appartement à louer | Сдаётся квартира | Понять объявление о жилье
+write | Ma chambre | Моя комната | Описать свою комнату
+talk | Bienvenue chez moi | Добро пожаловать | Показать гостю дом
+# Place Émile-Goudeau | Вещи и цвета
+words | Les couleurs | Цвета | Назвать цвет вещи | a1-n13
+grammar | Grand, grande | Прилагательные и род | Согласовать прилагательное
+words | Dans mon sac | Что у меня в сумке | Назвать вещи, которые ношу с собой
+grammar | Ce, cet, cette, ces | Этот, эта, эти | Указать на вещь
+words | Le matériel de dessin | Всё для рисования | Собрать набор художника
+grammar | Un beau petit tableau | Место прилагательного | Поставить прилагательное до или после слова
+listen | Dans l'atelier d'Inès | В мастерской Инес | Понять, что и какого цвета просит художница
+read | Objets trouvés | Бюро находок | Узнать вещь по описанию
+write | Dictée : le carnet bleu | Диктант: синий блокнот | Записать под диктовку короткий рассказ
+video | Le sac mystérieux | Загадочная сумка | Угадать хозяина сумки
+# Rue Caulaincourt | Портреты
+words | Le visage et les cheveux | Лицо и волосы | Описать лицо
+grammar | Son, sa, ses, leur | Его, её, их | Сказать, чьё это у других
+words | Le corps | Тело | Назвать части тела
+words | Sympa, timide, drôle | Какой это человек | Описать характер
+grammar | Très, trop, assez | Очень, слишком, довольно | Усилить или смягчить слово
+listen | Qui est-ce ? | Кто это? | Узнать человека по описанию
+listen | Le portrait de Hugo | Портрет Юго | Понять рассказ о друге
+read | Chat perdu | Пропал кот | Понять объявление о пропаже
+write | Mon meilleur ami | Мой лучший друг | Описать близкого человека
+talk | Décrire une personne | Описываем человека | Рассказать, как выглядит знакомый
+# Avenue Junot | Мой день
+words | Les jours de la semaine | Дни недели | Договориться о дне | a1-n6
+grammar | Quelle heure est-il ? | Который час? | Назвать время | a1-n7
+grammar | Les verbes en -er | Глаголы на -er | Рассказать, что делаю каждый день | a1-n5
+words | Matin, midi et soir | Утро, полдень, вечер | Назвать время суток и дела
+grammar | Ma routine | Моё утро | Рассказать о своём утре | a1-n8
+words | Toujours, souvent, jamais | Как часто? | Сказать, как часто что-то делаю
+listen | La nuit du boulanger | Ночь пекаря | Понять рассказ о необычном распорядке
+listen | L'agenda de Nina | Планы Нины на неделю | Записать дела по дням
+read | Les horaires du musée | Часы работы музея | Понять расписание
+video | En vidéo : une journée | Видео: один день | Понять короткое видео о распорядке дня
+# Place du Tertre | Увлечения
+grammar | J'aime, je préfère | Люблю и предпочитаю | Рассказать о вкусах | a1-n18
+words | Les loisirs | Хобби | Назвать свои увлечения
+grammar | Faire du dessin, jouer du piano | Рисовать, играть | Сказать, чем занимаюсь
+words | Au karaoké | В караоке | Позвать друзей петь | a1-n19
+grammar | Est-ce que… ? | Вопрос с est-ce que | Задать вопрос
+listen | Un sondage dans la rue | Опрос на улице | Понять ответы прохожих
+listen | Le podcast de Nina | Подкаст Нины | Понять начало подкаста
+read | Au programme du ciné-club | Афиша киноклуба | Выбрать фильм по афише
+write | Mes loisirs | Мои увлечения | Написать о себе на форуме
+video | Le peintre pressé | Торопливый художник | Понять, что пошло не так с портретом
+# Rue Norvins | Булочная и рынок
+words | À la boulangerie | В булочной | Купить хлеб и выпечку | a1-n9
+grammar | Du, de la, des | Частичный артикль | Сказать, что ем и пью | a1-n10
+words | Fruits et légumes | Фрукты и овощи | Назвать, что лежит на прилавке
+grammar | Un kilo de, beaucoup de | Сколько? | Назвать количество
+words | Les nombres de 70 à 100 | Числа 70–100 | Понять и назвать цену
+grammar | Acheter, manger, commencer | Глаголы -er с сюрпризом | Правильно писать частые глаголы
+listen | Samedi au marché | Суббота на рынке | Понять, что и почём покупают
+read | La recette des crêpes | Рецепт блинчиков | Понять рецепт по шагам
+write | La liste de courses | Список покупок | Написать список и записку
+talk | Au marché | На рынке | Купить продукты вслух
+# Moulin de la Galette | В ресторане
+words | Au restaurant | В ресторане | Заказать обед | a1-n11
+grammar | Dire non | Отрицание | Отказаться и возразить | a1-n12
+words | Mettre la table | Накрываем на стол | Назвать посуду и приборы
+grammar | Prendre et boire | Глаголы prendre и boire | Сказать, что беру и пью
+words | Plats et goûts | Блюда и вкусы | Сказать, что нравится, а что нет
+listen | Une table pour deux | Столик на двоих | Понять разговор с официантом
+listen | Paul ne mange pas de… | Поль этого не ест | Понять, что нельзя гостю
+read | Le menu du jour | Меню дня | Выбрать обед по меню
+write | Un avis sur un restaurant | Отзыв о ресторане | Написать короткий отзыв
+video | Une soupe surprise | Суп с сюрпризом | Проследить за спором в ресторане
+# Place Jean-Baptiste-Clément | Город и дорога
+words | En ville | В городе | Назвать места в городе | a1-n14
+grammar | Aller à… | Идти куда-то | Сказать, куда иду | a1-n15
+words | Les magasins | Магазины | Сказать, где что покупают
+grammar | Tournez à gauche ! | Повелительное наклонение | Дать указание
+words | À côté, en face, au bout | Рядом, напротив, в конце | Объяснить, где находится место
+grammar | Où, quand, comment ? | Вопросительные слова | Расспросить о деталях
+listen | C'est loin, la gare ? | Далеко до вокзала? | Понять, как пройти
+listen | Suivez le guide ! | Экскурсия по кварталу | Проследить маршрут на слух
+write | Comment venir chez moi | Как ко мне добраться | Написать другу дорогу
+talk | Pardon, je cherche… | Простите, я ищу… | Спросить дорогу у прохожего
+# Funiculaire de Montmartre | Транспорт и поездки
+words | Les transports | Транспорт | Сказать, на чём еду
+grammar | En France, au Maroc, à Paris | В стране и в городе | Сказать, где живу и куда еду
+grammar | Partir, sortir, venir | Уезжать, выходить, приходить | Рассказать о поездке
+words | Préparer sa valise | Собираем чемодан | Составить список вещей
+grammar | Il faut + verbe | Нужно… | Сказать, что необходимо сделать
+listen | Annonces à la gare | Объявления на вокзале | Уловить номер пути и время
+listen | Un billet pour Nice | Билет до Ниццы | Понять покупку билета
+read | Le métro pour les débutants | Метро для новичков | Понять инструкцию пассажиру
+write | Une carte postale | Открытка из поездки | Написать открытку
+video | En vidéo : Paris en transports | Видео: Париж на колёсах | Понять короткое видео о городе
+# Marché Saint-Pierre | Одежда и покупки
+words | Les vêtements | Одежда | Сказать, что на мне надето | a1-n17
+grammar | Pouvoir et vouloir | Могу и хочу | Попросить и предложить
+words | Tailles, prix, matières | Размер, цена, ткань | Описать вещь в магазине
+grammar | Quel, quelle, quels | Какой, какая, какие | Уточнить, что именно
+words | Bijoux et accessoires | Украшения и мелочи | Назвать аксессуары
+grammar | Finir, choisir, réussir | Глаголы на -ir | Рассказать о выборе
+listen | Dans la cabine d'essayage | В примерочной | Понять, подошла ли вещь
+read | Les soldes d'hiver | Зимняя распродажа | Понять рекламу магазина
+write | Un message à la boutique | Сообщение в магазин | Попросить обменять вещь
+talk | J'achète un manteau | Покупаю пальто | Поговорить с продавцом
+# Vigne de Montmartre | Погода и времена года
+words | Le temps | Погода | Сказать, какая погода | a1-n16
+words | Les mois et les saisons | Месяцы и времена года | Назвать дату
+grammar | En janvier, au printemps | Когда это бывает | Сказать, когда что происходит
+words | Au jardin | В саду | Назвать, что растёт и кто живёт в саду
+grammar | Et, mais, parce que | Связываем мысли | Объяснить причину
+listen | La météo du week-end | Погода на выходные | Понять прогноз
+listen | Promenade sous la pluie | Прогулка под дождём | Понять, почему изменились планы
+read | La fête des vendanges | Праздник винограда | Понять заметку о празднике
+write | Ma saison préférée | Моё любимое время года | Написать о сезоне и объяснить выбор
+talk | La pluie et le beau temps | О погоде | Поддержать лёгкую беседу
+# Square Louise-Michel | Друзья и праздники
+words | L'anniversaire | День рождения | Поздравить и назвать дату
+grammar | Moi, toi, chez nous | Я, ты, у нас | Выделить, о ком речь
+words | Content, triste, fatigué | Настроение | Сказать, как себя чувствую
+grammar | Le verbe devoir | Должен, должна | Сказать, что я должен сделать
+words | Téléphone et messages | Телефон и сообщения | Договориться по телефону
+grammar | Attendre, répondre | Глаголы на -re | Рассказать, что делаю
+listen | Une invitation | Приглашение | Понять, куда и когда зовут
+listen | Le message vocal de Hugo | Голосовое от Юго | Понять сообщение и просьбу
+write | Tu viens à ma fête ? | Приглашаю на праздник | Написать приглашение
+video | Surprise ! | Сюрприз! | Понять, кто что перепутал
+# Rue Cortot | Вчера
+grammar | Hier, j'ai mangé | Прошедшее время: первые шаги | Рассказать, что сделал(а) вчера
+words | Hier, la semaine dernière | Слова о прошлом | Сказать, когда это было
+grammar | J'ai vu, j'ai fait | Причастия-исключения | Рассказать о вчерашнем вечере
+words | La visite du musée | Поход в музей | Рассказать о выставке
+grammar | Je suis allé, elle est venue | Прошедшее с être | Рассказать, куда ходил(а)
+listen | Le week-end de Camille | Выходные Камиллы | Восстановить порядок событий
+listen | Un dimanche raté | Неудачное воскресенье | Понять, что пошло не так
+read | Le journal d'Inès | Дневник Инес | Понять запись из дневника
+video | Le tableau disparu | Пропавшая картина | Раскрыть маленькую тайну музея
+talk | Raconte ta journée | Расскажи о своём дне | Рассказать о вчерашнем дне
+# Sacré-Cœur | Завтра
+grammar | Hier et demain | Вчера и завтра | Рассказать о планах | a1-n20
+words | Les vacances | Каникулы | Рассказать об отпуске
+grammar | Savoir ou connaître ? | Знать или быть знакомым | Сказать, что умею и кого знаю
+words | Paris en dix monuments | Париж в десяти местах | Узнать главные места Парижа
+grammar | Lire, écrire, dire, voir | Читать, писать, говорить, видеть | Рассказать о чтении и письмах
+words | Mes projets et mes envies | Планы и желания | Рассказать, о чём мечтаю
+listen | Les projets d'été | Планы на лето | Понять, кто куда едет
+read | Un courriel de Montréal | Письмо из Монреаля | Понять письмо друга
+write | Trois jours à Paris | Три дня в Париже | Составить план поездки
+video | En vidéo : Paris vu d'en haut | Видео: Париж с высоты | Узнать места в коротком видео
